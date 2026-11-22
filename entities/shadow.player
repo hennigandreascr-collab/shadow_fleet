@@ -422,17 +422,12 @@
     {
         "id": "cruiser",
         "name": "unit_build_group_name.cruiser",
-        "column_count": 3
+        "column_count": 4
     },
     {
         "id": "capital_ship",
         "name": "unit_build_group_name.capital_ship",
         "column_count": 3
-    },
-    {
-        "id": "super_capital_ship",
-        "name": "unit_build_group_name.super_capital_ship",
-        "column_count": 1
     },
     {
         "id": "titan",
@@ -459,13 +454,15 @@
         "trader_carrier_capital_ship",
         "trader_siege_capital_ship",
         "trader_constructor_cruiser",
+        "trader_scout_frigate",
+        "shadow_battle_cruiser",
         "pirate_king_capital_ship",
         "trader_loyalist_titan",
-        "dlc2_trader_loyalist_super_capital_ship"
+        "dlc2_shadow_super_capital_ship"
     ],
     "faction_buildable_units": [
         "trader_loyalist_titan",
-        "dlc2_trader_loyalist_super_capital_ship",
+        "dlc2_shadow_super_capital_ship",
         "pirate_king_capital_ship"
     ],
     "buildable_strikecraft": [
@@ -503,7 +500,7 @@
         "trader_trade_port_structure",
         "shadow_titan_factory_structure",
         "trader_autocannon_defense_structure",
-        "trader_retrofit_bay_structure",
+        "shadow_retrofit_bay_structure",
         "trader_gauss_defense_structure",
         "trader_phase_jump_inhibitor_structure",
         "trader_hangar_defense_structure",

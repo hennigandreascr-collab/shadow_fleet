@@ -1,3 +1,16 @@
+version=2.1.2 (320)
+
+
+The command ship is now a "titan" 
+and leaves space for the wider cruiser tab 
+and the mighty "counter cruiser, 
+a stripped down KOL battleship.
+
+All the ship building structures slim the needed slot cost.
+
+version=2.1.1 (320)
+
+
 trader_teleport_culture_0 --> trader_unlock_culture_center
 trader_teleport_culture_1 --> trader_unlock_media_conglomerate_unit_item
 trader_teleport_culture_2 --> trader_culture_rate_0

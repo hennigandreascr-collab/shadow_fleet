@@ -30,7 +30,7 @@
     "structure":
     {
         "slot_type": "military",
-        "slots_required": 3,
+        "slots_required": 2,
         "roles": [
             "unit_factory"
         ],

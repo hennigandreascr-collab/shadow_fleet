@@ -7,6 +7,8 @@
     "player_faction_name.shadow" : "TAU Árnyék",
     "player_faction_short_name" : "TAU",
     "player_faction_description.shadow" : "Elnyomottak, üldözöttek, mégis talpon maradnak.",
+    "shadow_battle_cruiser_name": "Ellencirkáló",
+    "shadow_battle_cruiser_description": "KOL csatahajó képességek, tapasztalatszerzés és hajófejlesztések nélkül, egzotikus nyersanyagok igénye nélkül.",
     "trader_constructor_cruiser_name": "Konstruktorcirkáló",
     "trader_constructor_cruiser_description": "Nagy erejű cirkáló, amely építmények létrehozására és a közeli bolygó védelmére szolgál.",
     "trader_civil_bunker.name": "Civil bunker",

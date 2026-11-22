@@ -7,6 +7,8 @@
     "player_faction_name.shadow" : "TAU Gölge",
     "player_faction_short_name" : "TAU",
     "player_faction_description.shadow" : "Ezilen, avlanan, yine de ayakta kalan.",
+    "shadow_battle_cruiser_name": "Karşı Kruvazör",
+    "shadow_battle_cruiser_description": "Yetenekleri ve deneyim kazanımı olmayan, gemi yükseltmeleri alamayan ve egzotik kaynak gerektirmeyen bir KOL zırhlısı.",
     "trader_constructor_cruiser_name": "İnşaatçı Kruvazörü",
     "trader_constructor_cruiser_description": "Yapıların inşasından ve yakındaki gezegenin savunmasından sorumlu güçlü bir kruvazör.",
     "trader_civil_bunker.name": "Sivil Sığınak",

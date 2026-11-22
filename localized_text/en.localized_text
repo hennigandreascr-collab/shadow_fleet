@@ -7,6 +7,8 @@
     "player_faction_name.shadow" : "TAU Shadow",
     "player_faction_short_name" : "TAU",
     "player_faction_description.shadow" : "Oppressed, hunted, and still standing.",
+    "shadow_battle_cruiser_name": "Counter-Cruiser",
+    "shadow_battle_cruiser_description": "A KOL battleship with no abilities, experience gain, or ship upgrades, and no need for exotic resources.",
     "trader_constructor_cruiser_name": "Constructor Cruiser",
     "trader_constructor_cruiser_description": "A powerful cruiser responsible for building structures and defending the nearby planet.",
     "trader_civil_bunker.name": "Civilian Bunker",

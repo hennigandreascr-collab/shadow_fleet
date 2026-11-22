@@ -7,6 +7,8 @@
     "player_faction_name.shadow" : "TAUシャドウ",
     "player_faction_short_name" : "TAU",
     "player_faction_description.shadow" : "虐げられ、追われ、それでも立ち上がる。",
+    "shadow_battle_cruiser_name": "迎撃巡洋艦",
+    "shadow_battle_cruiser_description": "能力も経験値獲得もなく、艦船のアップグレードもできず、希少資源も必要としないKOL戦艦。",
     "trader_constructor_cruiser_name": "建造クルーザー",
     "trader_constructor_cruiser_description": "構造物の建設と近隣惑星の防衛を担当する強力なクルーザー。",
     "trader_civil_bunker.name": "民間人用バンカー",

@@ -7,6 +7,8 @@
     "player_faction_name.shadow" : "TAU Bayangan",
     "player_faction_short_name" : "TAU",
     "player_faction_description.shadow" : "Tertindas, diburu, namun tetap bertahan.",
+    "shadow_battle_cruiser_name": "Kapal Penjelajah Penangkal",
+    "shadow_battle_cruiser_description": "Kapal tempur KOL tanpa kemampuan, tanpa perolehan pengalaman maupun peningkatan kapal, dan tidak membutuhkan sumber daya eksotis.",
     "trader_constructor_cruiser_name": "Kapal Konstruktor",
     "trader_constructor_cruiser_description": "Kapal yang kuat dan bertanggung jawab dalam membangun struktur serta membela planet di sekitarnya.",
     "trader_civil_bunker.name": "Bunker Sipil",
