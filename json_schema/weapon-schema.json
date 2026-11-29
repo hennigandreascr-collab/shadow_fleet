@@ -21,10 +21,6 @@
                 "type": "string"
             }
         },
-        "bombing_damage": {
-            "type": "number",
-            "minimum": 0.0
-        },
         "burst_pattern": {
             "type": "array",
             "items": {
@@ -35,7 +31,7 @@
             "type": "number"
         },
         "custom_target_filter": {
-            "$ref": "#/$defs/target_filter"
+            "$ref": "#/definitions/target_filter"
         },
         "damage_affect_type": {
             "type": "string",
@@ -53,7 +49,7 @@
             "type": "object",
             "properties": {
                 "beam_effect": {
-                    "$ref": "#/$defs/effect_alias_name"
+                    "$ref": "#/definitions/effect_alias_name"
                 },
                 "burst_pattern": {
                     "type": "array",
@@ -62,13 +58,13 @@
                     }
                 },
                 "charge_effect": {
-                    "$ref": "#/$defs/effect_alias_name"
+                    "$ref": "#/definitions/effect_alias_name"
                 },
                 "hit_hull_effect": {
-                    "$ref": "#/$defs/effect_alias_name"
+                    "$ref": "#/definitions/effect_alias_name"
                 },
                 "hit_shield_effect": {
-                    "$ref": "#/$defs/effect_alias_name"
+                    "$ref": "#/definitions/effect_alias_name"
                 },
                 "hit_shield_impact_radius_t": {
                     "description": "default=0.5",
@@ -79,7 +75,7 @@
                     "type": "number"
                 },
                 "muzzle_effect": {
-                    "$ref": "#/$defs/effect_alias_name"
+                    "$ref": "#/definitions/effect_alias_name"
                 },
                 "muzzle_picking_behavior": {
                     "description": "default=all",
@@ -116,7 +112,7 @@
                     ]
                 },
                 "projectile_travel_effect": {
-                    "$ref": "#/$defs/effect_alias_name"
+                    "$ref": "#/definitions/effect_alias_name"
                 }
             },
             "unevaluatedProperties": false
@@ -128,6 +124,12 @@
                 "beam_duration": {
                     "type": "number",
                     "minimum": 0.0
+                },
+                "bypass_shields_chance": {
+                    "description": "default=0",
+                    "type": "number",
+                    "minimum": 0.0,
+                    "maximum": 1.0
                 },
                 "charge_duration": {
                     "type": "number",
@@ -148,7 +150,8 @@
                         "bypass_shields_chance": {
                             "description": "default=0",
                             "type": "number",
-                            "minimum": 0.0
+                            "minimum": 0.0,
+                            "maximum": 1.0
                         },
                         "duration": {
                             "type": "number"
@@ -190,13 +193,14 @@
                             "cooldown_duration",
                             "range",
                             "tracking_speed",
-                            "bypass_shields_chance"
+                            "bypass_shields_chance",
+                            "berserk"
                         ]
                     },
                     "prerequisites": {
                         "type": "array",
                         "items": {
-                            "$ref": "#/$defs/research_prerequisites_set"
+                            "$ref": "#/definitions/research_prerequisites_set"
                         }
                     },
                     "value": {
@@ -229,13 +233,17 @@
             "type": "number",
             "minimum": 0.0
         },
+        "population_damage": {
+            "type": "number",
+            "minimum": 0.0
+        },
         "range": {
             "type": "number"
         },
         "tags": {
             "type": "array",
             "items": {
-                "$ref": "#/$defs/weapon_tag"
+                "$ref": "#/definitions/weapon_tag"
             },
             "maxItems": 32
         },
@@ -274,7 +282,7 @@
                             "muzzle_positions": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/float3"
+                                    "$ref": "#/definitions/float3"
                                 }
                             }
                         },
@@ -311,7 +319,7 @@
                             "muzzle_positions": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/float3"
+                                    "$ref": "#/definitions/float3"
                                 }
                             }
                         },
@@ -325,7 +333,7 @@
             "unevaluatedProperties": false
         },
         "uniforms_target_filter_id": {
-            "$ref": "#/$defs/target_filter_id"
+            "$ref": "#/definitions/target_filter_id"
         },
         "version": {
             "type": "integer"
@@ -407,15 +415,10 @@
                             "bombing_damage": {
                                 "type": "number",
                                 "minimum": 0.0
-                            },
-                            "population_damage": {
-                                "type": "number",
-                                "minimum": 0.0
                             }
                         },
                         "required": [
-                            "bombing_damage",
-                            "population_damage"
+                            "bombing_damage"
                         ],
                         "unevaluatedProperties": false
                     }
@@ -424,13 +427,13 @@
         }
     ],
     "unevaluatedProperties": false,
-    "$defs": {
+    "definitions": {
         "has_types_vector": {
             "type": "array",
             "items": {
-                "$ref": "#/$defs/target_filter_unit_type"
+                "$ref": "#/definitions/target_filter_unit_type"
             },
-            "maxItems": 18
+            "maxItems": 20
         },
         "target_filter_id": {
             "type": "string"
@@ -470,6 +473,7 @@
                                     "has_missing_shields",
                                     "has_missing_antimatter",
                                     "has_missing_strikecraft",
+                                    "has_missing_planet_health",
                                     "has_mutation",
                                     "has_orders",
                                     "has_permission",
@@ -485,6 +489,8 @@
                                     "has_unit_level",
                                     "weapon_has_target",
                                     "is_always_a_threat",
+                                    "is_channeling_ability",
+                                    "is_using_ability",
                                     "is_bombing_planet",
                                     "is_carrier",
                                     "is_asteroid",
@@ -511,10 +517,19 @@
                                     "can_ever_hyperspace",
                                     "can_ever_move",
                                     "is_structure_builder",
+                                    "gravity_well_contains_unit_type",
+                                    "is_in_gravity_well_or_adjacent_phase_lane",
                                     "not_self",
+                                    "is_cloaked",
+                                    "cloak_detection_level_at_or_above",
                                     "composite_not",
                                     "composite_and",
-                                    "composite_or"
+                                    "composite_or",
+                                    "has_corruption_at_or_above_threshold",
+                                    "has_hull_above_floor",
+                                    "can_purge_corruption",
+                                    "is_berserk_vulnerable",
+                                    "target_gravity_well_has_available_unit_limit"
                                 ]
                             }
                         },
@@ -533,7 +548,7 @@
                                 "then": {
                                     "properties": {
                                         "unit_definition": {
-                                            "$ref": "#/$defs/unit_definition_ptr"
+                                            "$ref": "#/definitions/unit_definition_ptr"
                                         }
                                     },
                                     "required": [
@@ -720,6 +735,25 @@
                                 "if": {
                                     "properties": {
                                         "constraint_type": {
+                                            "const": "has_missing_planet_health"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "amount_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "percentage_missing_threshold": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
                                             "const": "has_mutation"
                                         }
                                     }
@@ -756,7 +790,7 @@
                                 "then": {
                                     "properties": {
                                         "permission_type": {
-                                            "$ref": "#/$defs/unit_permission_type"
+                                            "$ref": "#/definitions/unit_permission_type"
                                         }
                                     },
                                     "required": [
@@ -786,7 +820,7 @@
                                     "properties": {
                                         "weapon_type": {
                                             "description": "default=normal",
-                                            "$ref": "#/$defs/weapon_type"
+                                            "$ref": "#/definitions/weapon_type"
                                         }
                                     }
                                 }
@@ -832,10 +866,10 @@
                                 "then": {
                                     "properties": {
                                         "tag": {
-                                            "$ref": "#/$defs/weapon_tag"
+                                            "$ref": "#/definitions/weapon_tag"
                                         },
                                         "weapon_type": {
-                                            "$ref": "#/$defs/weapon_type"
+                                            "$ref": "#/definitions/weapon_type"
                                         }
                                     }
                                 }
@@ -863,7 +897,7 @@
                                         "planet_types": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/$defs/planet_type"
+                                                "$ref": "#/definitions/planet_type"
                                             }
                                         }
                                     },
@@ -885,7 +919,7 @@
                                         "ship_roles": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/$defs/ship_role"
+                                                "$ref": "#/definitions/ship_role"
                                             }
                                         }
                                     },
@@ -980,6 +1014,38 @@
                                 "if": {
                                     "properties": {
                                         "constraint_type": {
+                                            "const": "is_channeling_ability"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "ability": {
+                                            "$ref": "#/definitions/ability_definition_ptr"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_using_ability"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "ability": {
+                                            "$ref": "#/definitions/ability_definition_ptr"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
                                             "const": "is_bombing_planet"
                                         }
                                     }
@@ -1007,7 +1073,7 @@
                                 "then": {
                                     "properties": {
                                         "asset_type": {
-                                            "$ref": "#/$defs/asset_type"
+                                            "$ref": "#/definitions/asset_type"
                                         }
                                     },
                                     "required": [
@@ -1128,7 +1194,7 @@
                                 "then": {
                                     "properties": {
                                         "slot_type": {
-                                            "$ref": "#/$defs/structure_slot_type"
+                                            "$ref": "#/definitions/structure_slot_type"
                                         }
                                     },
                                     "required": [
@@ -1262,7 +1328,7 @@
                                             "type": "number"
                                         },
                                         "real_missing_population": {
-                                            "type": "integer"
+                                            "type": "number"
                                         }
                                     }
                                 }
@@ -1281,7 +1347,7 @@
                                             "type": "number"
                                         },
                                         "real_minimum_population": {
-                                            "type": "integer"
+                                            "type": "number"
                                         }
                                     }
                                 }
@@ -1330,11 +1396,76 @@
                                 "if": {
                                     "properties": {
                                         "constraint_type": {
+                                            "const": "gravity_well_contains_unit_type"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "unit_type": {
+                                            "type": "string"
+                                        }
+                                    },
+                                    "required": [
+                                        "unit_type"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_in_gravity_well_or_adjacent_phase_lane"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
                                             "const": "not_self"
                                         }
                                     }
                                 },
                                 "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_cloaked"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "cloak_detection_level_at_or_above"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "minimum_level": {
+                                            "type": "string",
+                                            "enum": [
+                                                "hidden",
+                                                "discovered",
+                                                "detected",
+                                                "located",
+                                                "revealed"
+                                            ]
+                                        }
+                                    },
+                                    "required": [
+                                        "minimum_level"
+                                    ]
+                                }
                             },
                             {
                                 "if": {
@@ -1347,7 +1478,7 @@
                                 "then": {
                                     "properties": {
                                         "constraint": {
-                                            "$ref": "#/$defs/unit_constraint"
+                                            "$ref": "#/definitions/unit_constraint"
                                         }
                                     },
                                     "required": [
@@ -1368,7 +1499,7 @@
                                         "constraints": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/$defs/unit_constraint"
+                                                "$ref": "#/definitions/unit_constraint"
                                             },
                                             "minItems": 2,
                                             "maxItems": 5
@@ -1392,7 +1523,7 @@
                                         "constraints": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/$defs/unit_constraint"
+                                                "$ref": "#/definitions/unit_constraint"
                                             },
                                             "minItems": 2,
                                             "maxItems": 5
@@ -1402,6 +1533,95 @@
                                         "constraints"
                                     ]
                                 }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_corruption_at_or_above_threshold"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "threshold": {
+                                            "description": "raw corruption fraction (0-1); used when threshold_index is not set",
+                                            "type": "number"
+                                        },
+                                        "threshold_index": {
+                                            "description": "gate on the unit's Nth corruption tier instead of a raw fraction",
+                                            "type": "integer"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_hull_above_floor"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "floor_percentage": {
+                                            "type": "number"
+                                        },
+                                        "include_crippled_hull_points": {
+                                            "description": "default=false",
+                                            "type": "boolean"
+                                        }
+                                    },
+                                    "required": [
+                                        "floor_percentage"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "can_purge_corruption"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "minimum_purge_amount": {
+                                            "description": "default=0",
+                                            "type": "number"
+                                        },
+                                        "value_source": {
+                                            "description": "default=internal. constraint_params reads minimum_purge_amount_for_can_purge_corruption_constraint_value from the ability's unit_constraint_params.",
+                                            "type": "string",
+                                            "enum": [
+                                                "constraint_params",
+                                                "internal"
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_berserk_vulnerable"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "target_gravity_well_has_available_unit_limit"
+                                        }
+                                    }
+                                },
+                                "then": {}
                             }
                         ],
                         "unevaluatedProperties": false
@@ -1439,15 +1659,15 @@
                 "unit_definitions": {
                     "type": "array",
                     "items": {
-                        "$ref": "#/$defs/unit_definition_ptr"
+                        "$ref": "#/definitions/unit_definition_ptr"
                     }
                 },
                 "unit_types": {
                     "type": "array",
                     "items": {
-                        "$ref": "#/$defs/target_filter_unit_type"
+                        "$ref": "#/definitions/target_filter_unit_type"
                     },
-                    "maxItems": 18
+                    "maxItems": 20
                 }
             },
             "required": [
@@ -1458,7 +1678,7 @@
         "research_prerequisites_set": {
             "type": "array",
             "items": {
-                "$ref": "#/$defs/research_subject_definition_ptr"
+                "$ref": "#/definitions/research_subject_definition_ptr"
             }
         },
         "effect_alias_name": {
@@ -1501,6 +1721,7 @@
                 "frigate",
                 "cruiser",
                 "capital_ship",
+                "super_capital_ship",
                 "titan",
                 "structure",
                 "starbase",
@@ -1513,8 +1734,12 @@
                 "cannon_shell",
                 "loot",
                 "debris",
+                "uncolonizable",
                 "untargetable"
             ]
+        },
+        "ability_definition_ptr": {
+            "type": "string"
         },
         "unit_constraint": {
             "type": "object",
@@ -1532,6 +1757,7 @@
                         "has_missing_shields",
                         "has_missing_antimatter",
                         "has_missing_strikecraft",
+                        "has_missing_planet_health",
                         "has_mutation",
                         "has_orders",
                         "has_permission",
@@ -1547,6 +1773,8 @@
                         "has_unit_level",
                         "weapon_has_target",
                         "is_always_a_threat",
+                        "is_channeling_ability",
+                        "is_using_ability",
                         "is_bombing_planet",
                         "is_carrier",
                         "is_asteroid",
@@ -1573,10 +1801,19 @@
                         "can_ever_hyperspace",
                         "can_ever_move",
                         "is_structure_builder",
+                        "gravity_well_contains_unit_type",
+                        "is_in_gravity_well_or_adjacent_phase_lane",
                         "not_self",
+                        "is_cloaked",
+                        "cloak_detection_level_at_or_above",
                         "composite_not",
                         "composite_and",
-                        "composite_or"
+                        "composite_or",
+                        "has_corruption_at_or_above_threshold",
+                        "has_hull_above_floor",
+                        "can_purge_corruption",
+                        "is_berserk_vulnerable",
+                        "target_gravity_well_has_available_unit_limit"
                     ]
                 }
             },
@@ -1595,7 +1832,7 @@
                     "then": {
                         "properties": {
                             "unit_definition": {
-                                "$ref": "#/$defs/unit_definition_ptr"
+                                "$ref": "#/definitions/unit_definition_ptr"
                             }
                         },
                         "required": [
@@ -1782,6 +2019,25 @@
                     "if": {
                         "properties": {
                             "constraint_type": {
+                                "const": "has_missing_planet_health"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "amount_missing_threshold": {
+                                "type": "number"
+                            },
+                            "percentage_missing_threshold": {
+                                "type": "number"
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
                                 "const": "has_mutation"
                             }
                         }
@@ -1818,7 +2074,7 @@
                     "then": {
                         "properties": {
                             "permission_type": {
-                                "$ref": "#/$defs/unit_permission_type"
+                                "$ref": "#/definitions/unit_permission_type"
                             }
                         },
                         "required": [
@@ -1848,7 +2104,7 @@
                         "properties": {
                             "weapon_type": {
                                 "description": "default=normal",
-                                "$ref": "#/$defs/weapon_type"
+                                "$ref": "#/definitions/weapon_type"
                             }
                         }
                     }
@@ -1894,10 +2150,10 @@
                     "then": {
                         "properties": {
                             "tag": {
-                                "$ref": "#/$defs/weapon_tag"
+                                "$ref": "#/definitions/weapon_tag"
                             },
                             "weapon_type": {
-                                "$ref": "#/$defs/weapon_type"
+                                "$ref": "#/definitions/weapon_type"
                             }
                         }
                     }
@@ -1925,7 +2181,7 @@
                             "planet_types": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/planet_type"
+                                    "$ref": "#/definitions/planet_type"
                                 }
                             }
                         },
@@ -1947,7 +2203,7 @@
                             "ship_roles": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/ship_role"
+                                    "$ref": "#/definitions/ship_role"
                                 }
                             }
                         },
@@ -2042,6 +2298,38 @@
                     "if": {
                         "properties": {
                             "constraint_type": {
+                                "const": "is_channeling_ability"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "ability": {
+                                "$ref": "#/definitions/ability_definition_ptr"
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "is_using_ability"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "ability": {
+                                "$ref": "#/definitions/ability_definition_ptr"
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
                                 "const": "is_bombing_planet"
                             }
                         }
@@ -2069,7 +2357,7 @@
                     "then": {
                         "properties": {
                             "asset_type": {
-                                "$ref": "#/$defs/asset_type"
+                                "$ref": "#/definitions/asset_type"
                             }
                         },
                         "required": [
@@ -2190,7 +2478,7 @@
                     "then": {
                         "properties": {
                             "slot_type": {
-                                "$ref": "#/$defs/structure_slot_type"
+                                "$ref": "#/definitions/structure_slot_type"
                             }
                         },
                         "required": [
@@ -2324,7 +2612,7 @@
                                 "type": "number"
                             },
                             "real_missing_population": {
-                                "type": "integer"
+                                "type": "number"
                             }
                         }
                     }
@@ -2343,7 +2631,7 @@
                                 "type": "number"
                             },
                             "real_minimum_population": {
-                                "type": "integer"
+                                "type": "number"
                             }
                         }
                     }
@@ -2392,11 +2680,76 @@
                     "if": {
                         "properties": {
                             "constraint_type": {
+                                "const": "gravity_well_contains_unit_type"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "unit_type": {
+                                "type": "string"
+                            }
+                        },
+                        "required": [
+                            "unit_type"
+                        ]
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "is_in_gravity_well_or_adjacent_phase_lane"
+                            }
+                        }
+                    },
+                    "then": {}
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
                                 "const": "not_self"
                             }
                         }
                     },
                     "then": {}
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "is_cloaked"
+                            }
+                        }
+                    },
+                    "then": {}
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "cloak_detection_level_at_or_above"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "minimum_level": {
+                                "type": "string",
+                                "enum": [
+                                    "hidden",
+                                    "discovered",
+                                    "detected",
+                                    "located",
+                                    "revealed"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "minimum_level"
+                        ]
+                    }
                 },
                 {
                     "if": {
@@ -2409,7 +2762,7 @@
                     "then": {
                         "properties": {
                             "constraint": {
-                                "$ref": "#/$defs/unit_constraint"
+                                "$ref": "#/definitions/unit_constraint"
                             }
                         },
                         "required": [
@@ -2430,7 +2783,7 @@
                             "constraints": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/unit_constraint"
+                                    "$ref": "#/definitions/unit_constraint"
                                 },
                                 "minItems": 2,
                                 "maxItems": 5
@@ -2454,7 +2807,7 @@
                             "constraints": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/unit_constraint"
+                                    "$ref": "#/definitions/unit_constraint"
                                 },
                                 "minItems": 2,
                                 "maxItems": 5
@@ -2464,6 +2817,95 @@
                             "constraints"
                         ]
                     }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "has_corruption_at_or_above_threshold"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "threshold": {
+                                "description": "raw corruption fraction (0-1); used when threshold_index is not set",
+                                "type": "number"
+                            },
+                            "threshold_index": {
+                                "description": "gate on the unit's Nth corruption tier instead of a raw fraction",
+                                "type": "integer"
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "has_hull_above_floor"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "floor_percentage": {
+                                "type": "number"
+                            },
+                            "include_crippled_hull_points": {
+                                "description": "default=false",
+                                "type": "boolean"
+                            }
+                        },
+                        "required": [
+                            "floor_percentage"
+                        ]
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "can_purge_corruption"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "minimum_purge_amount": {
+                                "description": "default=0",
+                                "type": "number"
+                            },
+                            "value_source": {
+                                "description": "default=internal. constraint_params reads minimum_purge_amount_for_can_purge_corruption_constraint_value from the ability's unit_constraint_params.",
+                                "type": "string",
+                                "enum": [
+                                    "constraint_params",
+                                    "internal"
+                                ]
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "is_berserk_vulnerable"
+                            }
+                        }
+                    },
+                    "then": {}
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "target_gravity_well_has_available_unit_limit"
+                            }
+                        }
+                    },
+                    "then": {}
                 }
             ],
             "unevaluatedProperties": false
@@ -2501,7 +2943,15 @@
                 "can_have_any_strikecraft_launched",
                 "can_update_unit_production",
                 "can_create_retargeting_torpedoes",
-                "can_update_unit_item_build_progress"
+                "can_update_unit_item_build_progress",
+                "can_scuttle",
+                "can_have_antimatter_restored",
+                "can_passively_regenerate_antimatter",
+                "is_loot_collector",
+                "can_have_corruption_purged",
+                "can_passively_decay_corruption",
+                "can_shields_absorb_damage",
+                "can_auto_acquire_weapon_targets"
             ]
         },
         "weapon_tag": {

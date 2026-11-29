@@ -16,6 +16,9 @@
                 "auto_order_engagement_range": {
                     "type": "number"
                 },
+                "pathfinding_combat_loss_penalty_scalar": {
+                    "type": "number"
+                },
                 "pathfinding_threat_avoidance_base": {
                     "type": "number"
                 },
@@ -25,6 +28,7 @@
             },
             "required": [
                 "auto_order_engagement_range",
+                "pathfinding_combat_loss_penalty_scalar",
                 "pathfinding_threat_avoidance_base",
                 "pathfinding_threat_avoidance_scalar"
             ],
@@ -47,6 +51,9 @@
         },
         "can_build_items_in_combat": {
             "type": "boolean"
+        },
+        "cloak_detection_level_quality_delta_offset": {
+            "type": "integer"
         },
         "culture_provider_buff_agent_unit": {
             "type": "string"
@@ -100,6 +107,7 @@
                     "frigate",
                     "cruiser",
                     "capital_ship",
+                    "super_capital_ship",
                     "titan",
                     "structure",
                     "starbase",
@@ -112,6 +120,7 @@
                     "cannon_shell",
                     "loot",
                     "debris",
+                    "uncolonizable",
                     "untargetable"
                 ]
             }
@@ -120,10 +129,10 @@
             "type": "number"
         },
         "spawn_in_fixture_build_radius_scalars": {
-            "$ref": "#/$defs/float_range"
+            "$ref": "#/definitions/float_range"
         },
         "spawn_in_fixture_move_area_radius_scalars": {
-            "$ref": "#/$defs/float_range"
+            "$ref": "#/definitions/float_range"
         },
         "starbase_tag": {
             "type": "string"
@@ -137,7 +146,7 @@
                         "type": "string"
                     },
                     "localized_text": {
-                        "$ref": "#/$defs/localized_text_group"
+                        "$ref": "#/definitions/localized_text_group"
                     }
                 },
                 "required": [
@@ -178,7 +187,7 @@
         "unit_names"
     ],
     "unevaluatedProperties": false,
-    "$defs": {
+    "definitions": {
         "float_range": {
             "type": "array",
             "items": {

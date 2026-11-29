@@ -25,8 +25,20 @@
                 "aggressive": {
                     "type": "object",
                     "properties": {
+                        "bounty_aggression_multiplier": {
+                            "type": "number"
+                        },
+                        "bounty_attack_priority_per_1000_credits": {
+                            "type": "number"
+                        },
+                        "bounty_placement_probability": {
+                            "type": "number"
+                        },
+                        "bounty_taunt_chance": {
+                            "type": "number"
+                        },
                         "chance_to_ally_with_other_players": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "defense_to_offsense_spend_ratio": {
                             "type": "number"
@@ -86,6 +98,33 @@
                                 }
                             ],
                             "unevaluatedProperties": false
+                        },
+                        "retreat_base_relationship_score_ally": {
+                            "type": "integer"
+                        },
+                        "retreat_base_relationship_score_enemy": {
+                            "type": "integer"
+                        },
+                        "retreat_base_relationship_score_neutral": {
+                            "type": "integer"
+                        },
+                        "retreat_base_relationship_score_self": {
+                            "type": "integer"
+                        },
+                        "retreat_enemy_supply_for_max_penalty": {
+                            "type": "integer"
+                        },
+                        "retreat_enemy_supply_penalty_max": {
+                            "type": "integer"
+                        },
+                        "retreat_flee_away_from_enemy_score_per_jump": {
+                            "type": "integer"
+                        },
+                        "retreat_flee_toward_friendly_score_per_jump": {
+                            "type": "integer"
+                        },
+                        "retreat_jump_node_proximity_bonus_max": {
+                            "type": "integer"
                         },
                         "steal_ships_from_roam_fleets_to_defend_supply_percentage": {
                             "type": "number"
@@ -102,8 +141,20 @@
                 "defensive": {
                     "type": "object",
                     "properties": {
+                        "bounty_aggression_multiplier": {
+                            "type": "number"
+                        },
+                        "bounty_attack_priority_per_1000_credits": {
+                            "type": "number"
+                        },
+                        "bounty_placement_probability": {
+                            "type": "number"
+                        },
+                        "bounty_taunt_chance": {
+                            "type": "number"
+                        },
                         "chance_to_ally_with_other_players": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "defense_to_offsense_spend_ratio": {
                             "type": "number"
@@ -163,6 +214,33 @@
                                 }
                             ],
                             "unevaluatedProperties": false
+                        },
+                        "retreat_base_relationship_score_ally": {
+                            "type": "integer"
+                        },
+                        "retreat_base_relationship_score_enemy": {
+                            "type": "integer"
+                        },
+                        "retreat_base_relationship_score_neutral": {
+                            "type": "integer"
+                        },
+                        "retreat_base_relationship_score_self": {
+                            "type": "integer"
+                        },
+                        "retreat_enemy_supply_for_max_penalty": {
+                            "type": "integer"
+                        },
+                        "retreat_enemy_supply_penalty_max": {
+                            "type": "integer"
+                        },
+                        "retreat_flee_away_from_enemy_score_per_jump": {
+                            "type": "integer"
+                        },
+                        "retreat_flee_toward_friendly_score_per_jump": {
+                            "type": "integer"
+                        },
+                        "retreat_jump_node_proximity_bonus_max": {
+                            "type": "integer"
                         },
                         "steal_ships_from_roam_fleets_to_defend_supply_percentage": {
                             "type": "number"
@@ -220,7 +298,16 @@
                                                     "influence_points_recharge_rate",
                                                     "unity_points",
                                                     "unity_max_mana_points",
-                                                    "unity_mana_restore_rate"
+                                                    "unity_mana_restore_rate",
+                                                    "diplomatic_bonus",
+                                                    "player_intelligence_purchase_influence_point_cost",
+                                                    "player_intelligence_purchase_spool_up_time",
+                                                    "player_intelligence_purchase_cooldown_duration",
+                                                    "npc_bounty_collection_share",
+                                                    "unity_mana_to_credits_conversion_rate",
+                                                    "unity_mana_to_metal_conversion_rate",
+                                                    "unity_mana_to_crystal_conversion_rate",
+                                                    "alliance_offer_asset_transfer_tax_rate"
                                                 ]
                                             },
                                             "value": {
@@ -250,13 +337,14 @@
                                             "exotic_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/exotic_type"
+                                                    "$ref": "#/definitions/exotic_type"
                                                 }
                                             },
                                             "modifier_type": {
                                                 "type": "string",
                                                 "enum": [
-                                                    "build_time"
+                                                    "build_time",
+                                                    "max_concurrent_builds"
                                                 ]
                                             },
                                             "value": {
@@ -293,13 +381,14 @@
                                                     "sell_exotic_credits_received",
                                                     "send_raid_supply",
                                                     "auction_bid_bonus_influence_points",
-                                                    "reputation_ability_cooldown_duration"
+                                                    "reputation_ability_cooldown_duration",
+                                                    "npc_bounty_fee"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/npc_tags"
+                                                    "$ref": "#/definitions/npc_tags"
                                                 }
                                             },
                                             "value": {
@@ -348,6 +437,8 @@
                                                     "orbital_extraction_crystal_income_rate",
                                                     "civilian_research_points",
                                                     "military_research_points",
+                                                    "civilian_research_points_per_population",
+                                                    "military_research_points_per_population",
                                                     "civilian_research_rate",
                                                     "military_research_rate",
                                                     "civilian_research_rate_per_population",
@@ -359,6 +450,8 @@
                                                     "health_points_restore_rate",
                                                     "max_shield_points",
                                                     "shield_points_restore_rate",
+                                                    "planet_shield_burst_restore",
+                                                    "planet_shield_burst_cooldown",
                                                     "max_population_points",
                                                     "population_growth_rate",
                                                     "max_allied_population_factor",
@@ -379,6 +472,18 @@
                                                     "mining_track_build_time",
                                                     "research_track_build_price",
                                                     "research_track_build_time",
+                                                    "focus_track_build_price",
+                                                    "focus_track_build_time",
+                                                    "corruption_track_build_price",
+                                                    "corruption_track_build_time",
+                                                    "industry_track_build_price",
+                                                    "industry_track_build_time",
+                                                    "influence_track_build_price",
+                                                    "influence_track_build_time",
+                                                    "culture_track_build_price",
+                                                    "culture_track_build_time",
+                                                    "population_track_build_price",
+                                                    "population_track_build_time",
                                                     "surveying_track_build_price",
                                                     "surveying_track_build_time",
                                                     "structure_build_price",
@@ -390,13 +495,27 @@
                                                     "bombing_population_damage_taken",
                                                     "planet_component_price",
                                                     "max_planet_component_slots",
-                                                    "max_influence_points"
+                                                    "max_influence_points",
+                                                    "mana_restore_rate",
+                                                    "bonus_max_mana",
+                                                    "mana_restore_rate_per_population",
+                                                    "bonus_max_mana_per_population",
+                                                    "planet_corruption_strength",
+                                                    "planet_corruption_speed",
+                                                    "ignore_shroud_limit",
+                                                    "max_corruption",
+                                                    "corruption_mode_level",
+                                                    "influence_points_recharge_rate",
+                                                    "non_trade_credits_income_rate_scalar",
+                                                    "non_trade_metal_income_rate_scalar",
+                                                    "non_trade_crystal_income_rate_scalar",
+                                                    "planet_corruption_debuff_strength"
                                                 ]
                                             },
                                             "planet_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/planet_type"
+                                                    "$ref": "#/definitions/planet_type"
                                                 }
                                             },
                                             "value": {
@@ -432,7 +551,7 @@
                                             "strikecraft_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/strikecraft_types"
+                                                    "$ref": "#/definitions/strikecraft_types"
                                                 }
                                             },
                                             "value": {
@@ -462,7 +581,7 @@
                                             "build_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_build_kind_name"
+                                                    "$ref": "#/definitions/unit_build_kind_name"
                                                 }
                                             },
                                             "modifier_type": {
@@ -533,6 +652,7 @@
                                                     "experience_gained_from_loot_collection",
                                                     "experience_given_on_death",
                                                     "max_squadron_capacity",
+                                                    "max_squadron_capacity_per_kind",
                                                     "strikecraft_build_time",
                                                     "credit_income_rate",
                                                     "metal_income_rate",
@@ -553,13 +673,28 @@
                                                     "trade_export_metal_points",
                                                     "trade_export_crystal_points",
                                                     "loot_collection_duration",
-                                                    "phase_resonance_bonus_duration"
+                                                    "phase_resonance_bonus_duration",
+                                                    "unit_capture_points",
+                                                    "max_corruption",
+                                                    "corruption_decay_rate",
+                                                    "corruption_decay_delay_duration_after_gain",
+                                                    "planet_corruption_strength",
+                                                    "raise_cloak_speed",
+                                                    "lower_cloak_speed",
+                                                    "cloak_quality",
+                                                    "detection_range",
+                                                    "detection_quality",
+                                                    "min_detection_level",
+                                                    "overflow_shield_points_per_corruption",
+                                                    "overflow_armor_points_per_corruption",
+                                                    "overflow_hull_points_per_corruption",
+                                                    "corruption_overflow_threshold"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_tag"
+                                                    "$ref": "#/definitions/unit_tag"
                                                 }
                                             },
                                             "value": {
@@ -571,6 +706,14 @@
                                                     "additive",
                                                     "scalar"
                                                 ]
+                                            },
+                                            "value_filter_key": {
+                                                "description": "Filter key for matching specific modifier targets (e.g., strikecraft kind name)",
+                                                "type": "string"
+                                            },
+                                            "value_name": {
+                                                "description": "Localized text ID for display name",
+                                                "type": "string"
                                             }
                                         },
                                         "required": [
@@ -594,11 +737,12 @@
                                                     "cooldown_duration",
                                                     "range",
                                                     "tracking_speed",
-                                                    "bypass_shields_chance"
+                                                    "bypass_shields_chance",
+                                                    "berserk"
                                                 ]
                                             },
                                             "tags": {
-                                                "$ref": "#/$defs/weapon_tag_set"
+                                                "$ref": "#/definitions/weapon_tag_set"
                                             },
                                             "value": {
                                                 "type": "number"
@@ -628,14 +772,56 @@
                             },
                             "unevaluatedProperties": false
                         },
+                        "bounty_check_interval_seconds": {
+                            "type": "number"
+                        },
+                        "bounty_dominance_threshold_percentage": {
+                            "description": "If a planet already has the top bounty by this percentage above second place, AI will pick a different target",
+                            "type": "number"
+                        },
+                        "bounty_max_budget_percentage": {
+                            "type": "number"
+                        },
+                        "bounty_min_bank_threshold": {
+                            "type": "number"
+                        },
+                        "bounty_size_percentage_range": {
+                            "$ref": "#/definitions/float_range"
+                        },
                         "chance_for_full_bid_on_auctions": {
                             "type": "number"
                         },
                         "chaos_factor_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "chaos_factor_update_interval": {
                             "type": "number"
+                        },
+                        "corruption_mode_check_interval_in_minutes": {
+                            "description": "How often the AI reevaluates owned shrouded planets for strategic corruption mode changes",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_mode_min_runway_in_minutes": {
+                            "description": "Authored minimum upkeep runway; the effective runway is at least the Spread cooldown plus one AI update, in addition to the emergency Spread reserve",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shroud_min_balance_multiplier": {
+                            "description": "Minimum multiple of the shrouding price held before the AI pays it",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shrouding_check_interval_in_minutes": {
+                            "description": "How often the AI checks for owned planets that can begin shrouding",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_first_check_interval_in_minutes": {
+                            "description": "First reservoir check interval",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_next_check_interval_in_minutes": {
+                            "description": "Subsequent reservoir check interval",
+                            "$ref": "#/definitions/float_range"
                         },
                         "description": {
                             "type": "string"
@@ -643,29 +829,106 @@
                         "fleet_attack_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_colonize_mission_backstop_in_minutes": {
+                            "description": "Difficulty override for the global colonization mission backstop",
+                            "type": "number"
+                        },
                         "fleet_colonize_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_regroup_await_units_time_in_minutes": {
+                            "type": "number"
+                        },
+                        "fleet_retreat_recovery_backstop_in_minutes": {
+                            "description": "Difficulty override for the global retreat recovery backstop",
+                            "type": "number"
+                        },
                         "fleet_will_probably_defeat_ratio_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "home_defense_max_mobile_fleet_supply_fraction": {
+                            "description": "Difficulty override for the maximum mobile fleet fraction reserved for home defense",
+                            "type": "number"
                         },
                         "icon": {
                             "type": "string"
                         },
+                        "max_concurrent_surveying_upgrade_requests": {
+                            "description": "Maximum number of concurrent surveying upgrade purchase requests",
+                            "type": "integer"
+                        },
+                        "max_corruption_mode_changes_per_update": {
+                            "description": "Maximum successful strategic corruption mode changes per reevaluation; safety recovery and initial assignment are exempt",
+                            "type": "integer"
+                        },
                         "max_fleet_capital_ship_count": {
                             "type": "integer"
+                        },
+                        "max_fleet_super_capital_ship_count": {
+                            "type": "integer"
+                        },
+                        "max_pending_corruption_structure_requests": {
+                            "description": "Maximum pending corruption-structure request count (must be at least the minimum)",
+                            "type": "integer",
+                            "minimum": 0
                         },
                         "max_supply_percentage_relative_to_human_players": {
                             "type": "number"
                         },
+                        "min_corruption_spread_planet_count": {
+                            "description": "Minimum number of Spread planets when an eligible source can reach a known planet that still needs corruption",
+                            "type": "integer",
+                            "minimum": 0
+                        },
+                        "min_pending_corruption_structure_requests": {
+                            "description": "Minimum pending corruption-structure request count",
+                            "type": "integer",
+                            "minimum": 0
+                        },
                         "name": {
                             "type": "string"
+                        },
+                        "owned_planets_per_pending_corruption_structure_request": {
+                            "description": "Owned planets per allowed pending corruption-structure request",
+                            "type": "integer",
+                            "minimum": 1
+                        },
+                        "ownership_time_in_minutes_before_static_defenses": {
+                            "description": "Time after an AI gets ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_reference_supply_fraction": {
+                            "description": "Difficulty override for the global projected-garrison supply scaling fraction",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_supply_floor": {
+                            "description": "Difficulty override for the global projected-garrison actionable supply floor",
+                            "type": "integer"
+                        },
+                        "random_research_check_interval_in_minutes": {
+                            "description": "How often the AI selects a general research subject; absent uses 1.5-3 minutes on Easy and 2-5 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "research_tier_increase_check_interval_in_minutes": {
+                            "description": "How often the AI expands the tiers considered for general research; absent uses 12-20 minutes on Easy and 15-30 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "surveying_upgrade_check_interval_in_minutes": {
+                            "description": "How often the AI checks for surveying track upgrades",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "time_after_game_start_allowing_static_defenses_in_minutes": {
+                            "description": "Time after game start when a an AI gains ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "unit_pathfinding_danger_weight_scalar": {
+                            "type": "number"
                         },
                         "update_interval": {
                             "type": "number"
                         },
                         "when_build_titan_in_minutes": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "will_attack_other_ai_before_human_players": {
                             "type": "boolean"
@@ -674,6 +937,9 @@
                             "type": "boolean"
                         },
                         "will_fleet_retreat": {
+                            "type": "boolean"
+                        },
+                        "will_regroup_on_losing_engagement": {
                             "type": "boolean"
                         }
                     },
@@ -720,7 +986,16 @@
                                                     "influence_points_recharge_rate",
                                                     "unity_points",
                                                     "unity_max_mana_points",
-                                                    "unity_mana_restore_rate"
+                                                    "unity_mana_restore_rate",
+                                                    "diplomatic_bonus",
+                                                    "player_intelligence_purchase_influence_point_cost",
+                                                    "player_intelligence_purchase_spool_up_time",
+                                                    "player_intelligence_purchase_cooldown_duration",
+                                                    "npc_bounty_collection_share",
+                                                    "unity_mana_to_credits_conversion_rate",
+                                                    "unity_mana_to_metal_conversion_rate",
+                                                    "unity_mana_to_crystal_conversion_rate",
+                                                    "alliance_offer_asset_transfer_tax_rate"
                                                 ]
                                             },
                                             "value": {
@@ -750,13 +1025,14 @@
                                             "exotic_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/exotic_type"
+                                                    "$ref": "#/definitions/exotic_type"
                                                 }
                                             },
                                             "modifier_type": {
                                                 "type": "string",
                                                 "enum": [
-                                                    "build_time"
+                                                    "build_time",
+                                                    "max_concurrent_builds"
                                                 ]
                                             },
                                             "value": {
@@ -793,13 +1069,14 @@
                                                     "sell_exotic_credits_received",
                                                     "send_raid_supply",
                                                     "auction_bid_bonus_influence_points",
-                                                    "reputation_ability_cooldown_duration"
+                                                    "reputation_ability_cooldown_duration",
+                                                    "npc_bounty_fee"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/npc_tags"
+                                                    "$ref": "#/definitions/npc_tags"
                                                 }
                                             },
                                             "value": {
@@ -848,6 +1125,8 @@
                                                     "orbital_extraction_crystal_income_rate",
                                                     "civilian_research_points",
                                                     "military_research_points",
+                                                    "civilian_research_points_per_population",
+                                                    "military_research_points_per_population",
                                                     "civilian_research_rate",
                                                     "military_research_rate",
                                                     "civilian_research_rate_per_population",
@@ -859,6 +1138,8 @@
                                                     "health_points_restore_rate",
                                                     "max_shield_points",
                                                     "shield_points_restore_rate",
+                                                    "planet_shield_burst_restore",
+                                                    "planet_shield_burst_cooldown",
                                                     "max_population_points",
                                                     "population_growth_rate",
                                                     "max_allied_population_factor",
@@ -879,6 +1160,18 @@
                                                     "mining_track_build_time",
                                                     "research_track_build_price",
                                                     "research_track_build_time",
+                                                    "focus_track_build_price",
+                                                    "focus_track_build_time",
+                                                    "corruption_track_build_price",
+                                                    "corruption_track_build_time",
+                                                    "industry_track_build_price",
+                                                    "industry_track_build_time",
+                                                    "influence_track_build_price",
+                                                    "influence_track_build_time",
+                                                    "culture_track_build_price",
+                                                    "culture_track_build_time",
+                                                    "population_track_build_price",
+                                                    "population_track_build_time",
                                                     "surveying_track_build_price",
                                                     "surveying_track_build_time",
                                                     "structure_build_price",
@@ -890,13 +1183,27 @@
                                                     "bombing_population_damage_taken",
                                                     "planet_component_price",
                                                     "max_planet_component_slots",
-                                                    "max_influence_points"
+                                                    "max_influence_points",
+                                                    "mana_restore_rate",
+                                                    "bonus_max_mana",
+                                                    "mana_restore_rate_per_population",
+                                                    "bonus_max_mana_per_population",
+                                                    "planet_corruption_strength",
+                                                    "planet_corruption_speed",
+                                                    "ignore_shroud_limit",
+                                                    "max_corruption",
+                                                    "corruption_mode_level",
+                                                    "influence_points_recharge_rate",
+                                                    "non_trade_credits_income_rate_scalar",
+                                                    "non_trade_metal_income_rate_scalar",
+                                                    "non_trade_crystal_income_rate_scalar",
+                                                    "planet_corruption_debuff_strength"
                                                 ]
                                             },
                                             "planet_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/planet_type"
+                                                    "$ref": "#/definitions/planet_type"
                                                 }
                                             },
                                             "value": {
@@ -932,7 +1239,7 @@
                                             "strikecraft_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/strikecraft_types"
+                                                    "$ref": "#/definitions/strikecraft_types"
                                                 }
                                             },
                                             "value": {
@@ -962,7 +1269,7 @@
                                             "build_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_build_kind_name"
+                                                    "$ref": "#/definitions/unit_build_kind_name"
                                                 }
                                             },
                                             "modifier_type": {
@@ -1033,6 +1340,7 @@
                                                     "experience_gained_from_loot_collection",
                                                     "experience_given_on_death",
                                                     "max_squadron_capacity",
+                                                    "max_squadron_capacity_per_kind",
                                                     "strikecraft_build_time",
                                                     "credit_income_rate",
                                                     "metal_income_rate",
@@ -1053,13 +1361,28 @@
                                                     "trade_export_metal_points",
                                                     "trade_export_crystal_points",
                                                     "loot_collection_duration",
-                                                    "phase_resonance_bonus_duration"
+                                                    "phase_resonance_bonus_duration",
+                                                    "unit_capture_points",
+                                                    "max_corruption",
+                                                    "corruption_decay_rate",
+                                                    "corruption_decay_delay_duration_after_gain",
+                                                    "planet_corruption_strength",
+                                                    "raise_cloak_speed",
+                                                    "lower_cloak_speed",
+                                                    "cloak_quality",
+                                                    "detection_range",
+                                                    "detection_quality",
+                                                    "min_detection_level",
+                                                    "overflow_shield_points_per_corruption",
+                                                    "overflow_armor_points_per_corruption",
+                                                    "overflow_hull_points_per_corruption",
+                                                    "corruption_overflow_threshold"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_tag"
+                                                    "$ref": "#/definitions/unit_tag"
                                                 }
                                             },
                                             "value": {
@@ -1071,6 +1394,14 @@
                                                     "additive",
                                                     "scalar"
                                                 ]
+                                            },
+                                            "value_filter_key": {
+                                                "description": "Filter key for matching specific modifier targets (e.g., strikecraft kind name)",
+                                                "type": "string"
+                                            },
+                                            "value_name": {
+                                                "description": "Localized text ID for display name",
+                                                "type": "string"
                                             }
                                         },
                                         "required": [
@@ -1094,11 +1425,12 @@
                                                     "cooldown_duration",
                                                     "range",
                                                     "tracking_speed",
-                                                    "bypass_shields_chance"
+                                                    "bypass_shields_chance",
+                                                    "berserk"
                                                 ]
                                             },
                                             "tags": {
-                                                "$ref": "#/$defs/weapon_tag_set"
+                                                "$ref": "#/definitions/weapon_tag_set"
                                             },
                                             "value": {
                                                 "type": "number"
@@ -1128,14 +1460,56 @@
                             },
                             "unevaluatedProperties": false
                         },
+                        "bounty_check_interval_seconds": {
+                            "type": "number"
+                        },
+                        "bounty_dominance_threshold_percentage": {
+                            "description": "If a planet already has the top bounty by this percentage above second place, AI will pick a different target",
+                            "type": "number"
+                        },
+                        "bounty_max_budget_percentage": {
+                            "type": "number"
+                        },
+                        "bounty_min_bank_threshold": {
+                            "type": "number"
+                        },
+                        "bounty_size_percentage_range": {
+                            "$ref": "#/definitions/float_range"
+                        },
                         "chance_for_full_bid_on_auctions": {
                             "type": "number"
                         },
                         "chaos_factor_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "chaos_factor_update_interval": {
                             "type": "number"
+                        },
+                        "corruption_mode_check_interval_in_minutes": {
+                            "description": "How often the AI reevaluates owned shrouded planets for strategic corruption mode changes",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_mode_min_runway_in_minutes": {
+                            "description": "Authored minimum upkeep runway; the effective runway is at least the Spread cooldown plus one AI update, in addition to the emergency Spread reserve",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shroud_min_balance_multiplier": {
+                            "description": "Minimum multiple of the shrouding price held before the AI pays it",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shrouding_check_interval_in_minutes": {
+                            "description": "How often the AI checks for owned planets that can begin shrouding",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_first_check_interval_in_minutes": {
+                            "description": "First reservoir check interval",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_next_check_interval_in_minutes": {
+                            "description": "Subsequent reservoir check interval",
+                            "$ref": "#/definitions/float_range"
                         },
                         "description": {
                             "type": "string"
@@ -1143,29 +1517,106 @@
                         "fleet_attack_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_colonize_mission_backstop_in_minutes": {
+                            "description": "Difficulty override for the global colonization mission backstop",
+                            "type": "number"
+                        },
                         "fleet_colonize_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_regroup_await_units_time_in_minutes": {
+                            "type": "number"
+                        },
+                        "fleet_retreat_recovery_backstop_in_minutes": {
+                            "description": "Difficulty override for the global retreat recovery backstop",
+                            "type": "number"
+                        },
                         "fleet_will_probably_defeat_ratio_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "home_defense_max_mobile_fleet_supply_fraction": {
+                            "description": "Difficulty override for the maximum mobile fleet fraction reserved for home defense",
+                            "type": "number"
                         },
                         "icon": {
                             "type": "string"
                         },
+                        "max_concurrent_surveying_upgrade_requests": {
+                            "description": "Maximum number of concurrent surveying upgrade purchase requests",
+                            "type": "integer"
+                        },
+                        "max_corruption_mode_changes_per_update": {
+                            "description": "Maximum successful strategic corruption mode changes per reevaluation; safety recovery and initial assignment are exempt",
+                            "type": "integer"
+                        },
                         "max_fleet_capital_ship_count": {
                             "type": "integer"
+                        },
+                        "max_fleet_super_capital_ship_count": {
+                            "type": "integer"
+                        },
+                        "max_pending_corruption_structure_requests": {
+                            "description": "Maximum pending corruption-structure request count (must be at least the minimum)",
+                            "type": "integer",
+                            "minimum": 0
                         },
                         "max_supply_percentage_relative_to_human_players": {
                             "type": "number"
                         },
+                        "min_corruption_spread_planet_count": {
+                            "description": "Minimum number of Spread planets when an eligible source can reach a known planet that still needs corruption",
+                            "type": "integer",
+                            "minimum": 0
+                        },
+                        "min_pending_corruption_structure_requests": {
+                            "description": "Minimum pending corruption-structure request count",
+                            "type": "integer",
+                            "minimum": 0
+                        },
                         "name": {
                             "type": "string"
+                        },
+                        "owned_planets_per_pending_corruption_structure_request": {
+                            "description": "Owned planets per allowed pending corruption-structure request",
+                            "type": "integer",
+                            "minimum": 1
+                        },
+                        "ownership_time_in_minutes_before_static_defenses": {
+                            "description": "Time after an AI gets ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_reference_supply_fraction": {
+                            "description": "Difficulty override for the global projected-garrison supply scaling fraction",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_supply_floor": {
+                            "description": "Difficulty override for the global projected-garrison actionable supply floor",
+                            "type": "integer"
+                        },
+                        "random_research_check_interval_in_minutes": {
+                            "description": "How often the AI selects a general research subject; absent uses 1.5-3 minutes on Easy and 2-5 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "research_tier_increase_check_interval_in_minutes": {
+                            "description": "How often the AI expands the tiers considered for general research; absent uses 12-20 minutes on Easy and 15-30 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "surveying_upgrade_check_interval_in_minutes": {
+                            "description": "How often the AI checks for surveying track upgrades",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "time_after_game_start_allowing_static_defenses_in_minutes": {
+                            "description": "Time after game start when a an AI gains ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "unit_pathfinding_danger_weight_scalar": {
+                            "type": "number"
                         },
                         "update_interval": {
                             "type": "number"
                         },
                         "when_build_titan_in_minutes": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "will_attack_other_ai_before_human_players": {
                             "type": "boolean"
@@ -1174,6 +1625,9 @@
                             "type": "boolean"
                         },
                         "will_fleet_retreat": {
+                            "type": "boolean"
+                        },
+                        "will_regroup_on_losing_engagement": {
                             "type": "boolean"
                         }
                     },
@@ -1220,7 +1674,16 @@
                                                     "influence_points_recharge_rate",
                                                     "unity_points",
                                                     "unity_max_mana_points",
-                                                    "unity_mana_restore_rate"
+                                                    "unity_mana_restore_rate",
+                                                    "diplomatic_bonus",
+                                                    "player_intelligence_purchase_influence_point_cost",
+                                                    "player_intelligence_purchase_spool_up_time",
+                                                    "player_intelligence_purchase_cooldown_duration",
+                                                    "npc_bounty_collection_share",
+                                                    "unity_mana_to_credits_conversion_rate",
+                                                    "unity_mana_to_metal_conversion_rate",
+                                                    "unity_mana_to_crystal_conversion_rate",
+                                                    "alliance_offer_asset_transfer_tax_rate"
                                                 ]
                                             },
                                             "value": {
@@ -1250,13 +1713,14 @@
                                             "exotic_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/exotic_type"
+                                                    "$ref": "#/definitions/exotic_type"
                                                 }
                                             },
                                             "modifier_type": {
                                                 "type": "string",
                                                 "enum": [
-                                                    "build_time"
+                                                    "build_time",
+                                                    "max_concurrent_builds"
                                                 ]
                                             },
                                             "value": {
@@ -1293,13 +1757,14 @@
                                                     "sell_exotic_credits_received",
                                                     "send_raid_supply",
                                                     "auction_bid_bonus_influence_points",
-                                                    "reputation_ability_cooldown_duration"
+                                                    "reputation_ability_cooldown_duration",
+                                                    "npc_bounty_fee"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/npc_tags"
+                                                    "$ref": "#/definitions/npc_tags"
                                                 }
                                             },
                                             "value": {
@@ -1348,6 +1813,8 @@
                                                     "orbital_extraction_crystal_income_rate",
                                                     "civilian_research_points",
                                                     "military_research_points",
+                                                    "civilian_research_points_per_population",
+                                                    "military_research_points_per_population",
                                                     "civilian_research_rate",
                                                     "military_research_rate",
                                                     "civilian_research_rate_per_population",
@@ -1359,6 +1826,8 @@
                                                     "health_points_restore_rate",
                                                     "max_shield_points",
                                                     "shield_points_restore_rate",
+                                                    "planet_shield_burst_restore",
+                                                    "planet_shield_burst_cooldown",
                                                     "max_population_points",
                                                     "population_growth_rate",
                                                     "max_allied_population_factor",
@@ -1379,6 +1848,18 @@
                                                     "mining_track_build_time",
                                                     "research_track_build_price",
                                                     "research_track_build_time",
+                                                    "focus_track_build_price",
+                                                    "focus_track_build_time",
+                                                    "corruption_track_build_price",
+                                                    "corruption_track_build_time",
+                                                    "industry_track_build_price",
+                                                    "industry_track_build_time",
+                                                    "influence_track_build_price",
+                                                    "influence_track_build_time",
+                                                    "culture_track_build_price",
+                                                    "culture_track_build_time",
+                                                    "population_track_build_price",
+                                                    "population_track_build_time",
                                                     "surveying_track_build_price",
                                                     "surveying_track_build_time",
                                                     "structure_build_price",
@@ -1390,13 +1871,27 @@
                                                     "bombing_population_damage_taken",
                                                     "planet_component_price",
                                                     "max_planet_component_slots",
-                                                    "max_influence_points"
+                                                    "max_influence_points",
+                                                    "mana_restore_rate",
+                                                    "bonus_max_mana",
+                                                    "mana_restore_rate_per_population",
+                                                    "bonus_max_mana_per_population",
+                                                    "planet_corruption_strength",
+                                                    "planet_corruption_speed",
+                                                    "ignore_shroud_limit",
+                                                    "max_corruption",
+                                                    "corruption_mode_level",
+                                                    "influence_points_recharge_rate",
+                                                    "non_trade_credits_income_rate_scalar",
+                                                    "non_trade_metal_income_rate_scalar",
+                                                    "non_trade_crystal_income_rate_scalar",
+                                                    "planet_corruption_debuff_strength"
                                                 ]
                                             },
                                             "planet_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/planet_type"
+                                                    "$ref": "#/definitions/planet_type"
                                                 }
                                             },
                                             "value": {
@@ -1432,7 +1927,7 @@
                                             "strikecraft_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/strikecraft_types"
+                                                    "$ref": "#/definitions/strikecraft_types"
                                                 }
                                             },
                                             "value": {
@@ -1462,7 +1957,7 @@
                                             "build_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_build_kind_name"
+                                                    "$ref": "#/definitions/unit_build_kind_name"
                                                 }
                                             },
                                             "modifier_type": {
@@ -1533,6 +2028,7 @@
                                                     "experience_gained_from_loot_collection",
                                                     "experience_given_on_death",
                                                     "max_squadron_capacity",
+                                                    "max_squadron_capacity_per_kind",
                                                     "strikecraft_build_time",
                                                     "credit_income_rate",
                                                     "metal_income_rate",
@@ -1553,13 +2049,28 @@
                                                     "trade_export_metal_points",
                                                     "trade_export_crystal_points",
                                                     "loot_collection_duration",
-                                                    "phase_resonance_bonus_duration"
+                                                    "phase_resonance_bonus_duration",
+                                                    "unit_capture_points",
+                                                    "max_corruption",
+                                                    "corruption_decay_rate",
+                                                    "corruption_decay_delay_duration_after_gain",
+                                                    "planet_corruption_strength",
+                                                    "raise_cloak_speed",
+                                                    "lower_cloak_speed",
+                                                    "cloak_quality",
+                                                    "detection_range",
+                                                    "detection_quality",
+                                                    "min_detection_level",
+                                                    "overflow_shield_points_per_corruption",
+                                                    "overflow_armor_points_per_corruption",
+                                                    "overflow_hull_points_per_corruption",
+                                                    "corruption_overflow_threshold"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_tag"
+                                                    "$ref": "#/definitions/unit_tag"
                                                 }
                                             },
                                             "value": {
@@ -1571,6 +2082,14 @@
                                                     "additive",
                                                     "scalar"
                                                 ]
+                                            },
+                                            "value_filter_key": {
+                                                "description": "Filter key for matching specific modifier targets (e.g., strikecraft kind name)",
+                                                "type": "string"
+                                            },
+                                            "value_name": {
+                                                "description": "Localized text ID for display name",
+                                                "type": "string"
                                             }
                                         },
                                         "required": [
@@ -1594,11 +2113,12 @@
                                                     "cooldown_duration",
                                                     "range",
                                                     "tracking_speed",
-                                                    "bypass_shields_chance"
+                                                    "bypass_shields_chance",
+                                                    "berserk"
                                                 ]
                                             },
                                             "tags": {
-                                                "$ref": "#/$defs/weapon_tag_set"
+                                                "$ref": "#/definitions/weapon_tag_set"
                                             },
                                             "value": {
                                                 "type": "number"
@@ -1628,14 +2148,56 @@
                             },
                             "unevaluatedProperties": false
                         },
+                        "bounty_check_interval_seconds": {
+                            "type": "number"
+                        },
+                        "bounty_dominance_threshold_percentage": {
+                            "description": "If a planet already has the top bounty by this percentage above second place, AI will pick a different target",
+                            "type": "number"
+                        },
+                        "bounty_max_budget_percentage": {
+                            "type": "number"
+                        },
+                        "bounty_min_bank_threshold": {
+                            "type": "number"
+                        },
+                        "bounty_size_percentage_range": {
+                            "$ref": "#/definitions/float_range"
+                        },
                         "chance_for_full_bid_on_auctions": {
                             "type": "number"
                         },
                         "chaos_factor_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "chaos_factor_update_interval": {
                             "type": "number"
+                        },
+                        "corruption_mode_check_interval_in_minutes": {
+                            "description": "How often the AI reevaluates owned shrouded planets for strategic corruption mode changes",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_mode_min_runway_in_minutes": {
+                            "description": "Authored minimum upkeep runway; the effective runway is at least the Spread cooldown plus one AI update, in addition to the emergency Spread reserve",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shroud_min_balance_multiplier": {
+                            "description": "Minimum multiple of the shrouding price held before the AI pays it",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shrouding_check_interval_in_minutes": {
+                            "description": "How often the AI checks for owned planets that can begin shrouding",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_first_check_interval_in_minutes": {
+                            "description": "First reservoir check interval",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_next_check_interval_in_minutes": {
+                            "description": "Subsequent reservoir check interval",
+                            "$ref": "#/definitions/float_range"
                         },
                         "description": {
                             "type": "string"
@@ -1643,29 +2205,106 @@
                         "fleet_attack_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_colonize_mission_backstop_in_minutes": {
+                            "description": "Difficulty override for the global colonization mission backstop",
+                            "type": "number"
+                        },
                         "fleet_colonize_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_regroup_await_units_time_in_minutes": {
+                            "type": "number"
+                        },
+                        "fleet_retreat_recovery_backstop_in_minutes": {
+                            "description": "Difficulty override for the global retreat recovery backstop",
+                            "type": "number"
+                        },
                         "fleet_will_probably_defeat_ratio_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "home_defense_max_mobile_fleet_supply_fraction": {
+                            "description": "Difficulty override for the maximum mobile fleet fraction reserved for home defense",
+                            "type": "number"
                         },
                         "icon": {
                             "type": "string"
                         },
+                        "max_concurrent_surveying_upgrade_requests": {
+                            "description": "Maximum number of concurrent surveying upgrade purchase requests",
+                            "type": "integer"
+                        },
+                        "max_corruption_mode_changes_per_update": {
+                            "description": "Maximum successful strategic corruption mode changes per reevaluation; safety recovery and initial assignment are exempt",
+                            "type": "integer"
+                        },
                         "max_fleet_capital_ship_count": {
                             "type": "integer"
+                        },
+                        "max_fleet_super_capital_ship_count": {
+                            "type": "integer"
+                        },
+                        "max_pending_corruption_structure_requests": {
+                            "description": "Maximum pending corruption-structure request count (must be at least the minimum)",
+                            "type": "integer",
+                            "minimum": 0
                         },
                         "max_supply_percentage_relative_to_human_players": {
                             "type": "number"
                         },
+                        "min_corruption_spread_planet_count": {
+                            "description": "Minimum number of Spread planets when an eligible source can reach a known planet that still needs corruption",
+                            "type": "integer",
+                            "minimum": 0
+                        },
+                        "min_pending_corruption_structure_requests": {
+                            "description": "Minimum pending corruption-structure request count",
+                            "type": "integer",
+                            "minimum": 0
+                        },
                         "name": {
                             "type": "string"
+                        },
+                        "owned_planets_per_pending_corruption_structure_request": {
+                            "description": "Owned planets per allowed pending corruption-structure request",
+                            "type": "integer",
+                            "minimum": 1
+                        },
+                        "ownership_time_in_minutes_before_static_defenses": {
+                            "description": "Time after an AI gets ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_reference_supply_fraction": {
+                            "description": "Difficulty override for the global projected-garrison supply scaling fraction",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_supply_floor": {
+                            "description": "Difficulty override for the global projected-garrison actionable supply floor",
+                            "type": "integer"
+                        },
+                        "random_research_check_interval_in_minutes": {
+                            "description": "How often the AI selects a general research subject; absent uses 1.5-3 minutes on Easy and 2-5 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "research_tier_increase_check_interval_in_minutes": {
+                            "description": "How often the AI expands the tiers considered for general research; absent uses 12-20 minutes on Easy and 15-30 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "surveying_upgrade_check_interval_in_minutes": {
+                            "description": "How often the AI checks for surveying track upgrades",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "time_after_game_start_allowing_static_defenses_in_minutes": {
+                            "description": "Time after game start when a an AI gains ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "unit_pathfinding_danger_weight_scalar": {
+                            "type": "number"
                         },
                         "update_interval": {
                             "type": "number"
                         },
                         "when_build_titan_in_minutes": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "will_attack_other_ai_before_human_players": {
                             "type": "boolean"
@@ -1674,6 +2313,9 @@
                             "type": "boolean"
                         },
                         "will_fleet_retreat": {
+                            "type": "boolean"
+                        },
+                        "will_regroup_on_losing_engagement": {
                             "type": "boolean"
                         }
                     },
@@ -1720,7 +2362,16 @@
                                                     "influence_points_recharge_rate",
                                                     "unity_points",
                                                     "unity_max_mana_points",
-                                                    "unity_mana_restore_rate"
+                                                    "unity_mana_restore_rate",
+                                                    "diplomatic_bonus",
+                                                    "player_intelligence_purchase_influence_point_cost",
+                                                    "player_intelligence_purchase_spool_up_time",
+                                                    "player_intelligence_purchase_cooldown_duration",
+                                                    "npc_bounty_collection_share",
+                                                    "unity_mana_to_credits_conversion_rate",
+                                                    "unity_mana_to_metal_conversion_rate",
+                                                    "unity_mana_to_crystal_conversion_rate",
+                                                    "alliance_offer_asset_transfer_tax_rate"
                                                 ]
                                             },
                                             "value": {
@@ -1750,13 +2401,14 @@
                                             "exotic_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/exotic_type"
+                                                    "$ref": "#/definitions/exotic_type"
                                                 }
                                             },
                                             "modifier_type": {
                                                 "type": "string",
                                                 "enum": [
-                                                    "build_time"
+                                                    "build_time",
+                                                    "max_concurrent_builds"
                                                 ]
                                             },
                                             "value": {
@@ -1793,13 +2445,14 @@
                                                     "sell_exotic_credits_received",
                                                     "send_raid_supply",
                                                     "auction_bid_bonus_influence_points",
-                                                    "reputation_ability_cooldown_duration"
+                                                    "reputation_ability_cooldown_duration",
+                                                    "npc_bounty_fee"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/npc_tags"
+                                                    "$ref": "#/definitions/npc_tags"
                                                 }
                                             },
                                             "value": {
@@ -1848,6 +2501,8 @@
                                                     "orbital_extraction_crystal_income_rate",
                                                     "civilian_research_points",
                                                     "military_research_points",
+                                                    "civilian_research_points_per_population",
+                                                    "military_research_points_per_population",
                                                     "civilian_research_rate",
                                                     "military_research_rate",
                                                     "civilian_research_rate_per_population",
@@ -1859,6 +2514,8 @@
                                                     "health_points_restore_rate",
                                                     "max_shield_points",
                                                     "shield_points_restore_rate",
+                                                    "planet_shield_burst_restore",
+                                                    "planet_shield_burst_cooldown",
                                                     "max_population_points",
                                                     "population_growth_rate",
                                                     "max_allied_population_factor",
@@ -1879,6 +2536,18 @@
                                                     "mining_track_build_time",
                                                     "research_track_build_price",
                                                     "research_track_build_time",
+                                                    "focus_track_build_price",
+                                                    "focus_track_build_time",
+                                                    "corruption_track_build_price",
+                                                    "corruption_track_build_time",
+                                                    "industry_track_build_price",
+                                                    "industry_track_build_time",
+                                                    "influence_track_build_price",
+                                                    "influence_track_build_time",
+                                                    "culture_track_build_price",
+                                                    "culture_track_build_time",
+                                                    "population_track_build_price",
+                                                    "population_track_build_time",
                                                     "surveying_track_build_price",
                                                     "surveying_track_build_time",
                                                     "structure_build_price",
@@ -1890,13 +2559,27 @@
                                                     "bombing_population_damage_taken",
                                                     "planet_component_price",
                                                     "max_planet_component_slots",
-                                                    "max_influence_points"
+                                                    "max_influence_points",
+                                                    "mana_restore_rate",
+                                                    "bonus_max_mana",
+                                                    "mana_restore_rate_per_population",
+                                                    "bonus_max_mana_per_population",
+                                                    "planet_corruption_strength",
+                                                    "planet_corruption_speed",
+                                                    "ignore_shroud_limit",
+                                                    "max_corruption",
+                                                    "corruption_mode_level",
+                                                    "influence_points_recharge_rate",
+                                                    "non_trade_credits_income_rate_scalar",
+                                                    "non_trade_metal_income_rate_scalar",
+                                                    "non_trade_crystal_income_rate_scalar",
+                                                    "planet_corruption_debuff_strength"
                                                 ]
                                             },
                                             "planet_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/planet_type"
+                                                    "$ref": "#/definitions/planet_type"
                                                 }
                                             },
                                             "value": {
@@ -1932,7 +2615,7 @@
                                             "strikecraft_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/strikecraft_types"
+                                                    "$ref": "#/definitions/strikecraft_types"
                                                 }
                                             },
                                             "value": {
@@ -1962,7 +2645,7 @@
                                             "build_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_build_kind_name"
+                                                    "$ref": "#/definitions/unit_build_kind_name"
                                                 }
                                             },
                                             "modifier_type": {
@@ -2033,6 +2716,7 @@
                                                     "experience_gained_from_loot_collection",
                                                     "experience_given_on_death",
                                                     "max_squadron_capacity",
+                                                    "max_squadron_capacity_per_kind",
                                                     "strikecraft_build_time",
                                                     "credit_income_rate",
                                                     "metal_income_rate",
@@ -2053,13 +2737,28 @@
                                                     "trade_export_metal_points",
                                                     "trade_export_crystal_points",
                                                     "loot_collection_duration",
-                                                    "phase_resonance_bonus_duration"
+                                                    "phase_resonance_bonus_duration",
+                                                    "unit_capture_points",
+                                                    "max_corruption",
+                                                    "corruption_decay_rate",
+                                                    "corruption_decay_delay_duration_after_gain",
+                                                    "planet_corruption_strength",
+                                                    "raise_cloak_speed",
+                                                    "lower_cloak_speed",
+                                                    "cloak_quality",
+                                                    "detection_range",
+                                                    "detection_quality",
+                                                    "min_detection_level",
+                                                    "overflow_shield_points_per_corruption",
+                                                    "overflow_armor_points_per_corruption",
+                                                    "overflow_hull_points_per_corruption",
+                                                    "corruption_overflow_threshold"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_tag"
+                                                    "$ref": "#/definitions/unit_tag"
                                                 }
                                             },
                                             "value": {
@@ -2071,6 +2770,14 @@
                                                     "additive",
                                                     "scalar"
                                                 ]
+                                            },
+                                            "value_filter_key": {
+                                                "description": "Filter key for matching specific modifier targets (e.g., strikecraft kind name)",
+                                                "type": "string"
+                                            },
+                                            "value_name": {
+                                                "description": "Localized text ID for display name",
+                                                "type": "string"
                                             }
                                         },
                                         "required": [
@@ -2094,11 +2801,12 @@
                                                     "cooldown_duration",
                                                     "range",
                                                     "tracking_speed",
-                                                    "bypass_shields_chance"
+                                                    "bypass_shields_chance",
+                                                    "berserk"
                                                 ]
                                             },
                                             "tags": {
-                                                "$ref": "#/$defs/weapon_tag_set"
+                                                "$ref": "#/definitions/weapon_tag_set"
                                             },
                                             "value": {
                                                 "type": "number"
@@ -2128,14 +2836,56 @@
                             },
                             "unevaluatedProperties": false
                         },
+                        "bounty_check_interval_seconds": {
+                            "type": "number"
+                        },
+                        "bounty_dominance_threshold_percentage": {
+                            "description": "If a planet already has the top bounty by this percentage above second place, AI will pick a different target",
+                            "type": "number"
+                        },
+                        "bounty_max_budget_percentage": {
+                            "type": "number"
+                        },
+                        "bounty_min_bank_threshold": {
+                            "type": "number"
+                        },
+                        "bounty_size_percentage_range": {
+                            "$ref": "#/definitions/float_range"
+                        },
                         "chance_for_full_bid_on_auctions": {
                             "type": "number"
                         },
                         "chaos_factor_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "chaos_factor_update_interval": {
                             "type": "number"
+                        },
+                        "corruption_mode_check_interval_in_minutes": {
+                            "description": "How often the AI reevaluates owned shrouded planets for strategic corruption mode changes",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_mode_min_runway_in_minutes": {
+                            "description": "Authored minimum upkeep runway; the effective runway is at least the Spread cooldown plus one AI update, in addition to the emergency Spread reserve",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shroud_min_balance_multiplier": {
+                            "description": "Minimum multiple of the shrouding price held before the AI pays it",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shrouding_check_interval_in_minutes": {
+                            "description": "How often the AI checks for owned planets that can begin shrouding",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_first_check_interval_in_minutes": {
+                            "description": "First reservoir check interval",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_next_check_interval_in_minutes": {
+                            "description": "Subsequent reservoir check interval",
+                            "$ref": "#/definitions/float_range"
                         },
                         "description": {
                             "type": "string"
@@ -2143,29 +2893,106 @@
                         "fleet_attack_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_colonize_mission_backstop_in_minutes": {
+                            "description": "Difficulty override for the global colonization mission backstop",
+                            "type": "number"
+                        },
                         "fleet_colonize_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_regroup_await_units_time_in_minutes": {
+                            "type": "number"
+                        },
+                        "fleet_retreat_recovery_backstop_in_minutes": {
+                            "description": "Difficulty override for the global retreat recovery backstop",
+                            "type": "number"
+                        },
                         "fleet_will_probably_defeat_ratio_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "home_defense_max_mobile_fleet_supply_fraction": {
+                            "description": "Difficulty override for the maximum mobile fleet fraction reserved for home defense",
+                            "type": "number"
                         },
                         "icon": {
                             "type": "string"
                         },
+                        "max_concurrent_surveying_upgrade_requests": {
+                            "description": "Maximum number of concurrent surveying upgrade purchase requests",
+                            "type": "integer"
+                        },
+                        "max_corruption_mode_changes_per_update": {
+                            "description": "Maximum successful strategic corruption mode changes per reevaluation; safety recovery and initial assignment are exempt",
+                            "type": "integer"
+                        },
                         "max_fleet_capital_ship_count": {
                             "type": "integer"
+                        },
+                        "max_fleet_super_capital_ship_count": {
+                            "type": "integer"
+                        },
+                        "max_pending_corruption_structure_requests": {
+                            "description": "Maximum pending corruption-structure request count (must be at least the minimum)",
+                            "type": "integer",
+                            "minimum": 0
                         },
                         "max_supply_percentage_relative_to_human_players": {
                             "type": "number"
                         },
+                        "min_corruption_spread_planet_count": {
+                            "description": "Minimum number of Spread planets when an eligible source can reach a known planet that still needs corruption",
+                            "type": "integer",
+                            "minimum": 0
+                        },
+                        "min_pending_corruption_structure_requests": {
+                            "description": "Minimum pending corruption-structure request count",
+                            "type": "integer",
+                            "minimum": 0
+                        },
                         "name": {
                             "type": "string"
+                        },
+                        "owned_planets_per_pending_corruption_structure_request": {
+                            "description": "Owned planets per allowed pending corruption-structure request",
+                            "type": "integer",
+                            "minimum": 1
+                        },
+                        "ownership_time_in_minutes_before_static_defenses": {
+                            "description": "Time after an AI gets ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_reference_supply_fraction": {
+                            "description": "Difficulty override for the global projected-garrison supply scaling fraction",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_supply_floor": {
+                            "description": "Difficulty override for the global projected-garrison actionable supply floor",
+                            "type": "integer"
+                        },
+                        "random_research_check_interval_in_minutes": {
+                            "description": "How often the AI selects a general research subject; absent uses 1.5-3 minutes on Easy and 2-5 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "research_tier_increase_check_interval_in_minutes": {
+                            "description": "How often the AI expands the tiers considered for general research; absent uses 12-20 minutes on Easy and 15-30 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "surveying_upgrade_check_interval_in_minutes": {
+                            "description": "How often the AI checks for surveying track upgrades",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "time_after_game_start_allowing_static_defenses_in_minutes": {
+                            "description": "Time after game start when a an AI gains ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "unit_pathfinding_danger_weight_scalar": {
+                            "type": "number"
                         },
                         "update_interval": {
                             "type": "number"
                         },
                         "when_build_titan_in_minutes": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "will_attack_other_ai_before_human_players": {
                             "type": "boolean"
@@ -2174,6 +3001,9 @@
                             "type": "boolean"
                         },
                         "will_fleet_retreat": {
+                            "type": "boolean"
+                        },
+                        "will_regroup_on_losing_engagement": {
                             "type": "boolean"
                         }
                     },
@@ -2220,7 +3050,16 @@
                                                     "influence_points_recharge_rate",
                                                     "unity_points",
                                                     "unity_max_mana_points",
-                                                    "unity_mana_restore_rate"
+                                                    "unity_mana_restore_rate",
+                                                    "diplomatic_bonus",
+                                                    "player_intelligence_purchase_influence_point_cost",
+                                                    "player_intelligence_purchase_spool_up_time",
+                                                    "player_intelligence_purchase_cooldown_duration",
+                                                    "npc_bounty_collection_share",
+                                                    "unity_mana_to_credits_conversion_rate",
+                                                    "unity_mana_to_metal_conversion_rate",
+                                                    "unity_mana_to_crystal_conversion_rate",
+                                                    "alliance_offer_asset_transfer_tax_rate"
                                                 ]
                                             },
                                             "value": {
@@ -2250,13 +3089,14 @@
                                             "exotic_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/exotic_type"
+                                                    "$ref": "#/definitions/exotic_type"
                                                 }
                                             },
                                             "modifier_type": {
                                                 "type": "string",
                                                 "enum": [
-                                                    "build_time"
+                                                    "build_time",
+                                                    "max_concurrent_builds"
                                                 ]
                                             },
                                             "value": {
@@ -2293,13 +3133,14 @@
                                                     "sell_exotic_credits_received",
                                                     "send_raid_supply",
                                                     "auction_bid_bonus_influence_points",
-                                                    "reputation_ability_cooldown_duration"
+                                                    "reputation_ability_cooldown_duration",
+                                                    "npc_bounty_fee"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/npc_tags"
+                                                    "$ref": "#/definitions/npc_tags"
                                                 }
                                             },
                                             "value": {
@@ -2348,6 +3189,8 @@
                                                     "orbital_extraction_crystal_income_rate",
                                                     "civilian_research_points",
                                                     "military_research_points",
+                                                    "civilian_research_points_per_population",
+                                                    "military_research_points_per_population",
                                                     "civilian_research_rate",
                                                     "military_research_rate",
                                                     "civilian_research_rate_per_population",
@@ -2359,6 +3202,8 @@
                                                     "health_points_restore_rate",
                                                     "max_shield_points",
                                                     "shield_points_restore_rate",
+                                                    "planet_shield_burst_restore",
+                                                    "planet_shield_burst_cooldown",
                                                     "max_population_points",
                                                     "population_growth_rate",
                                                     "max_allied_population_factor",
@@ -2379,6 +3224,18 @@
                                                     "mining_track_build_time",
                                                     "research_track_build_price",
                                                     "research_track_build_time",
+                                                    "focus_track_build_price",
+                                                    "focus_track_build_time",
+                                                    "corruption_track_build_price",
+                                                    "corruption_track_build_time",
+                                                    "industry_track_build_price",
+                                                    "industry_track_build_time",
+                                                    "influence_track_build_price",
+                                                    "influence_track_build_time",
+                                                    "culture_track_build_price",
+                                                    "culture_track_build_time",
+                                                    "population_track_build_price",
+                                                    "population_track_build_time",
                                                     "surveying_track_build_price",
                                                     "surveying_track_build_time",
                                                     "structure_build_price",
@@ -2390,13 +3247,27 @@
                                                     "bombing_population_damage_taken",
                                                     "planet_component_price",
                                                     "max_planet_component_slots",
-                                                    "max_influence_points"
+                                                    "max_influence_points",
+                                                    "mana_restore_rate",
+                                                    "bonus_max_mana",
+                                                    "mana_restore_rate_per_population",
+                                                    "bonus_max_mana_per_population",
+                                                    "planet_corruption_strength",
+                                                    "planet_corruption_speed",
+                                                    "ignore_shroud_limit",
+                                                    "max_corruption",
+                                                    "corruption_mode_level",
+                                                    "influence_points_recharge_rate",
+                                                    "non_trade_credits_income_rate_scalar",
+                                                    "non_trade_metal_income_rate_scalar",
+                                                    "non_trade_crystal_income_rate_scalar",
+                                                    "planet_corruption_debuff_strength"
                                                 ]
                                             },
                                             "planet_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/planet_type"
+                                                    "$ref": "#/definitions/planet_type"
                                                 }
                                             },
                                             "value": {
@@ -2432,7 +3303,7 @@
                                             "strikecraft_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/strikecraft_types"
+                                                    "$ref": "#/definitions/strikecraft_types"
                                                 }
                                             },
                                             "value": {
@@ -2462,7 +3333,7 @@
                                             "build_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_build_kind_name"
+                                                    "$ref": "#/definitions/unit_build_kind_name"
                                                 }
                                             },
                                             "modifier_type": {
@@ -2533,6 +3404,7 @@
                                                     "experience_gained_from_loot_collection",
                                                     "experience_given_on_death",
                                                     "max_squadron_capacity",
+                                                    "max_squadron_capacity_per_kind",
                                                     "strikecraft_build_time",
                                                     "credit_income_rate",
                                                     "metal_income_rate",
@@ -2553,13 +3425,28 @@
                                                     "trade_export_metal_points",
                                                     "trade_export_crystal_points",
                                                     "loot_collection_duration",
-                                                    "phase_resonance_bonus_duration"
+                                                    "phase_resonance_bonus_duration",
+                                                    "unit_capture_points",
+                                                    "max_corruption",
+                                                    "corruption_decay_rate",
+                                                    "corruption_decay_delay_duration_after_gain",
+                                                    "planet_corruption_strength",
+                                                    "raise_cloak_speed",
+                                                    "lower_cloak_speed",
+                                                    "cloak_quality",
+                                                    "detection_range",
+                                                    "detection_quality",
+                                                    "min_detection_level",
+                                                    "overflow_shield_points_per_corruption",
+                                                    "overflow_armor_points_per_corruption",
+                                                    "overflow_hull_points_per_corruption",
+                                                    "corruption_overflow_threshold"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_tag"
+                                                    "$ref": "#/definitions/unit_tag"
                                                 }
                                             },
                                             "value": {
@@ -2571,6 +3458,14 @@
                                                     "additive",
                                                     "scalar"
                                                 ]
+                                            },
+                                            "value_filter_key": {
+                                                "description": "Filter key for matching specific modifier targets (e.g., strikecraft kind name)",
+                                                "type": "string"
+                                            },
+                                            "value_name": {
+                                                "description": "Localized text ID for display name",
+                                                "type": "string"
                                             }
                                         },
                                         "required": [
@@ -2594,11 +3489,12 @@
                                                     "cooldown_duration",
                                                     "range",
                                                     "tracking_speed",
-                                                    "bypass_shields_chance"
+                                                    "bypass_shields_chance",
+                                                    "berserk"
                                                 ]
                                             },
                                             "tags": {
-                                                "$ref": "#/$defs/weapon_tag_set"
+                                                "$ref": "#/definitions/weapon_tag_set"
                                             },
                                             "value": {
                                                 "type": "number"
@@ -2628,14 +3524,56 @@
                             },
                             "unevaluatedProperties": false
                         },
+                        "bounty_check_interval_seconds": {
+                            "type": "number"
+                        },
+                        "bounty_dominance_threshold_percentage": {
+                            "description": "If a planet already has the top bounty by this percentage above second place, AI will pick a different target",
+                            "type": "number"
+                        },
+                        "bounty_max_budget_percentage": {
+                            "type": "number"
+                        },
+                        "bounty_min_bank_threshold": {
+                            "type": "number"
+                        },
+                        "bounty_size_percentage_range": {
+                            "$ref": "#/definitions/float_range"
+                        },
                         "chance_for_full_bid_on_auctions": {
                             "type": "number"
                         },
                         "chaos_factor_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "chaos_factor_update_interval": {
                             "type": "number"
+                        },
+                        "corruption_mode_check_interval_in_minutes": {
+                            "description": "How often the AI reevaluates owned shrouded planets for strategic corruption mode changes",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_mode_min_runway_in_minutes": {
+                            "description": "Authored minimum upkeep runway; the effective runway is at least the Spread cooldown plus one AI update, in addition to the emergency Spread reserve",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shroud_min_balance_multiplier": {
+                            "description": "Minimum multiple of the shrouding price held before the AI pays it",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shrouding_check_interval_in_minutes": {
+                            "description": "How often the AI checks for owned planets that can begin shrouding",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_first_check_interval_in_minutes": {
+                            "description": "First reservoir check interval",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_next_check_interval_in_minutes": {
+                            "description": "Subsequent reservoir check interval",
+                            "$ref": "#/definitions/float_range"
                         },
                         "description": {
                             "type": "string"
@@ -2643,29 +3581,106 @@
                         "fleet_attack_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_colonize_mission_backstop_in_minutes": {
+                            "description": "Difficulty override for the global colonization mission backstop",
+                            "type": "number"
+                        },
                         "fleet_colonize_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_regroup_await_units_time_in_minutes": {
+                            "type": "number"
+                        },
+                        "fleet_retreat_recovery_backstop_in_minutes": {
+                            "description": "Difficulty override for the global retreat recovery backstop",
+                            "type": "number"
+                        },
                         "fleet_will_probably_defeat_ratio_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "home_defense_max_mobile_fleet_supply_fraction": {
+                            "description": "Difficulty override for the maximum mobile fleet fraction reserved for home defense",
+                            "type": "number"
                         },
                         "icon": {
                             "type": "string"
                         },
+                        "max_concurrent_surveying_upgrade_requests": {
+                            "description": "Maximum number of concurrent surveying upgrade purchase requests",
+                            "type": "integer"
+                        },
+                        "max_corruption_mode_changes_per_update": {
+                            "description": "Maximum successful strategic corruption mode changes per reevaluation; safety recovery and initial assignment are exempt",
+                            "type": "integer"
+                        },
                         "max_fleet_capital_ship_count": {
                             "type": "integer"
+                        },
+                        "max_fleet_super_capital_ship_count": {
+                            "type": "integer"
+                        },
+                        "max_pending_corruption_structure_requests": {
+                            "description": "Maximum pending corruption-structure request count (must be at least the minimum)",
+                            "type": "integer",
+                            "minimum": 0
                         },
                         "max_supply_percentage_relative_to_human_players": {
                             "type": "number"
                         },
+                        "min_corruption_spread_planet_count": {
+                            "description": "Minimum number of Spread planets when an eligible source can reach a known planet that still needs corruption",
+                            "type": "integer",
+                            "minimum": 0
+                        },
+                        "min_pending_corruption_structure_requests": {
+                            "description": "Minimum pending corruption-structure request count",
+                            "type": "integer",
+                            "minimum": 0
+                        },
                         "name": {
                             "type": "string"
+                        },
+                        "owned_planets_per_pending_corruption_structure_request": {
+                            "description": "Owned planets per allowed pending corruption-structure request",
+                            "type": "integer",
+                            "minimum": 1
+                        },
+                        "ownership_time_in_minutes_before_static_defenses": {
+                            "description": "Time after an AI gets ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_reference_supply_fraction": {
+                            "description": "Difficulty override for the global projected-garrison supply scaling fraction",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_supply_floor": {
+                            "description": "Difficulty override for the global projected-garrison actionable supply floor",
+                            "type": "integer"
+                        },
+                        "random_research_check_interval_in_minutes": {
+                            "description": "How often the AI selects a general research subject; absent uses 1.5-3 minutes on Easy and 2-5 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "research_tier_increase_check_interval_in_minutes": {
+                            "description": "How often the AI expands the tiers considered for general research; absent uses 12-20 minutes on Easy and 15-30 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "surveying_upgrade_check_interval_in_minutes": {
+                            "description": "How often the AI checks for surveying track upgrades",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "time_after_game_start_allowing_static_defenses_in_minutes": {
+                            "description": "Time after game start when a an AI gains ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "unit_pathfinding_danger_weight_scalar": {
+                            "type": "number"
                         },
                         "update_interval": {
                             "type": "number"
                         },
                         "when_build_titan_in_minutes": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "will_attack_other_ai_before_human_players": {
                             "type": "boolean"
@@ -2674,6 +3689,9 @@
                             "type": "boolean"
                         },
                         "will_fleet_retreat": {
+                            "type": "boolean"
+                        },
+                        "will_regroup_on_losing_engagement": {
                             "type": "boolean"
                         }
                     },
@@ -2720,7 +3738,16 @@
                                                     "influence_points_recharge_rate",
                                                     "unity_points",
                                                     "unity_max_mana_points",
-                                                    "unity_mana_restore_rate"
+                                                    "unity_mana_restore_rate",
+                                                    "diplomatic_bonus",
+                                                    "player_intelligence_purchase_influence_point_cost",
+                                                    "player_intelligence_purchase_spool_up_time",
+                                                    "player_intelligence_purchase_cooldown_duration",
+                                                    "npc_bounty_collection_share",
+                                                    "unity_mana_to_credits_conversion_rate",
+                                                    "unity_mana_to_metal_conversion_rate",
+                                                    "unity_mana_to_crystal_conversion_rate",
+                                                    "alliance_offer_asset_transfer_tax_rate"
                                                 ]
                                             },
                                             "value": {
@@ -2750,13 +3777,14 @@
                                             "exotic_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/exotic_type"
+                                                    "$ref": "#/definitions/exotic_type"
                                                 }
                                             },
                                             "modifier_type": {
                                                 "type": "string",
                                                 "enum": [
-                                                    "build_time"
+                                                    "build_time",
+                                                    "max_concurrent_builds"
                                                 ]
                                             },
                                             "value": {
@@ -2793,13 +3821,14 @@
                                                     "sell_exotic_credits_received",
                                                     "send_raid_supply",
                                                     "auction_bid_bonus_influence_points",
-                                                    "reputation_ability_cooldown_duration"
+                                                    "reputation_ability_cooldown_duration",
+                                                    "npc_bounty_fee"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/npc_tags"
+                                                    "$ref": "#/definitions/npc_tags"
                                                 }
                                             },
                                             "value": {
@@ -2848,6 +3877,8 @@
                                                     "orbital_extraction_crystal_income_rate",
                                                     "civilian_research_points",
                                                     "military_research_points",
+                                                    "civilian_research_points_per_population",
+                                                    "military_research_points_per_population",
                                                     "civilian_research_rate",
                                                     "military_research_rate",
                                                     "civilian_research_rate_per_population",
@@ -2859,6 +3890,8 @@
                                                     "health_points_restore_rate",
                                                     "max_shield_points",
                                                     "shield_points_restore_rate",
+                                                    "planet_shield_burst_restore",
+                                                    "planet_shield_burst_cooldown",
                                                     "max_population_points",
                                                     "population_growth_rate",
                                                     "max_allied_population_factor",
@@ -2879,6 +3912,18 @@
                                                     "mining_track_build_time",
                                                     "research_track_build_price",
                                                     "research_track_build_time",
+                                                    "focus_track_build_price",
+                                                    "focus_track_build_time",
+                                                    "corruption_track_build_price",
+                                                    "corruption_track_build_time",
+                                                    "industry_track_build_price",
+                                                    "industry_track_build_time",
+                                                    "influence_track_build_price",
+                                                    "influence_track_build_time",
+                                                    "culture_track_build_price",
+                                                    "culture_track_build_time",
+                                                    "population_track_build_price",
+                                                    "population_track_build_time",
                                                     "surveying_track_build_price",
                                                     "surveying_track_build_time",
                                                     "structure_build_price",
@@ -2890,13 +3935,27 @@
                                                     "bombing_population_damage_taken",
                                                     "planet_component_price",
                                                     "max_planet_component_slots",
-                                                    "max_influence_points"
+                                                    "max_influence_points",
+                                                    "mana_restore_rate",
+                                                    "bonus_max_mana",
+                                                    "mana_restore_rate_per_population",
+                                                    "bonus_max_mana_per_population",
+                                                    "planet_corruption_strength",
+                                                    "planet_corruption_speed",
+                                                    "ignore_shroud_limit",
+                                                    "max_corruption",
+                                                    "corruption_mode_level",
+                                                    "influence_points_recharge_rate",
+                                                    "non_trade_credits_income_rate_scalar",
+                                                    "non_trade_metal_income_rate_scalar",
+                                                    "non_trade_crystal_income_rate_scalar",
+                                                    "planet_corruption_debuff_strength"
                                                 ]
                                             },
                                             "planet_types": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/planet_type"
+                                                    "$ref": "#/definitions/planet_type"
                                                 }
                                             },
                                             "value": {
@@ -2932,7 +3991,7 @@
                                             "strikecraft_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/strikecraft_types"
+                                                    "$ref": "#/definitions/strikecraft_types"
                                                 }
                                             },
                                             "value": {
@@ -2962,7 +4021,7 @@
                                             "build_kinds": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_build_kind_name"
+                                                    "$ref": "#/definitions/unit_build_kind_name"
                                                 }
                                             },
                                             "modifier_type": {
@@ -3033,6 +4092,7 @@
                                                     "experience_gained_from_loot_collection",
                                                     "experience_given_on_death",
                                                     "max_squadron_capacity",
+                                                    "max_squadron_capacity_per_kind",
                                                     "strikecraft_build_time",
                                                     "credit_income_rate",
                                                     "metal_income_rate",
@@ -3053,13 +4113,28 @@
                                                     "trade_export_metal_points",
                                                     "trade_export_crystal_points",
                                                     "loot_collection_duration",
-                                                    "phase_resonance_bonus_duration"
+                                                    "phase_resonance_bonus_duration",
+                                                    "unit_capture_points",
+                                                    "max_corruption",
+                                                    "corruption_decay_rate",
+                                                    "corruption_decay_delay_duration_after_gain",
+                                                    "planet_corruption_strength",
+                                                    "raise_cloak_speed",
+                                                    "lower_cloak_speed",
+                                                    "cloak_quality",
+                                                    "detection_range",
+                                                    "detection_quality",
+                                                    "min_detection_level",
+                                                    "overflow_shield_points_per_corruption",
+                                                    "overflow_armor_points_per_corruption",
+                                                    "overflow_hull_points_per_corruption",
+                                                    "corruption_overflow_threshold"
                                                 ]
                                             },
                                             "tags": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/unit_tag"
+                                                    "$ref": "#/definitions/unit_tag"
                                                 }
                                             },
                                             "value": {
@@ -3071,6 +4146,14 @@
                                                     "additive",
                                                     "scalar"
                                                 ]
+                                            },
+                                            "value_filter_key": {
+                                                "description": "Filter key for matching specific modifier targets (e.g., strikecraft kind name)",
+                                                "type": "string"
+                                            },
+                                            "value_name": {
+                                                "description": "Localized text ID for display name",
+                                                "type": "string"
                                             }
                                         },
                                         "required": [
@@ -3094,11 +4177,12 @@
                                                     "cooldown_duration",
                                                     "range",
                                                     "tracking_speed",
-                                                    "bypass_shields_chance"
+                                                    "bypass_shields_chance",
+                                                    "berserk"
                                                 ]
                                             },
                                             "tags": {
-                                                "$ref": "#/$defs/weapon_tag_set"
+                                                "$ref": "#/definitions/weapon_tag_set"
                                             },
                                             "value": {
                                                 "type": "number"
@@ -3128,14 +4212,56 @@
                             },
                             "unevaluatedProperties": false
                         },
+                        "bounty_check_interval_seconds": {
+                            "type": "number"
+                        },
+                        "bounty_dominance_threshold_percentage": {
+                            "description": "If a planet already has the top bounty by this percentage above second place, AI will pick a different target",
+                            "type": "number"
+                        },
+                        "bounty_max_budget_percentage": {
+                            "type": "number"
+                        },
+                        "bounty_min_bank_threshold": {
+                            "type": "number"
+                        },
+                        "bounty_size_percentage_range": {
+                            "$ref": "#/definitions/float_range"
+                        },
                         "chance_for_full_bid_on_auctions": {
                             "type": "number"
                         },
                         "chaos_factor_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "chaos_factor_update_interval": {
                             "type": "number"
+                        },
+                        "corruption_mode_check_interval_in_minutes": {
+                            "description": "How often the AI reevaluates owned shrouded planets for strategic corruption mode changes",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_mode_min_runway_in_minutes": {
+                            "description": "Authored minimum upkeep runway; the effective runway is at least the Spread cooldown plus one AI update, in addition to the emergency Spread reserve",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shroud_min_balance_multiplier": {
+                            "description": "Minimum multiple of the shrouding price held before the AI pays it",
+                            "type": "number",
+                            "minimum": 0.0
+                        },
+                        "corruption_shrouding_check_interval_in_minutes": {
+                            "description": "How often the AI checks for owned planets that can begin shrouding",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_first_check_interval_in_minutes": {
+                            "description": "First reservoir check interval",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "corruption_structure_next_check_interval_in_minutes": {
+                            "description": "Subsequent reservoir check interval",
+                            "$ref": "#/definitions/float_range"
                         },
                         "description": {
                             "type": "string"
@@ -3143,29 +4269,106 @@
                         "fleet_attack_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_colonize_mission_backstop_in_minutes": {
+                            "description": "Difficulty override for the global colonization mission backstop",
+                            "type": "number"
+                        },
                         "fleet_colonize_timeout_duration_in_minutes": {
                             "type": "number"
                         },
+                        "fleet_regroup_await_units_time_in_minutes": {
+                            "type": "number"
+                        },
+                        "fleet_retreat_recovery_backstop_in_minutes": {
+                            "description": "Difficulty override for the global retreat recovery backstop",
+                            "type": "number"
+                        },
                         "fleet_will_probably_defeat_ratio_range": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "home_defense_max_mobile_fleet_supply_fraction": {
+                            "description": "Difficulty override for the maximum mobile fleet fraction reserved for home defense",
+                            "type": "number"
                         },
                         "icon": {
                             "type": "string"
                         },
+                        "max_concurrent_surveying_upgrade_requests": {
+                            "description": "Maximum number of concurrent surveying upgrade purchase requests",
+                            "type": "integer"
+                        },
+                        "max_corruption_mode_changes_per_update": {
+                            "description": "Maximum successful strategic corruption mode changes per reevaluation; safety recovery and initial assignment are exempt",
+                            "type": "integer"
+                        },
                         "max_fleet_capital_ship_count": {
                             "type": "integer"
+                        },
+                        "max_fleet_super_capital_ship_count": {
+                            "type": "integer"
+                        },
+                        "max_pending_corruption_structure_requests": {
+                            "description": "Maximum pending corruption-structure request count (must be at least the minimum)",
+                            "type": "integer",
+                            "minimum": 0
                         },
                         "max_supply_percentage_relative_to_human_players": {
                             "type": "number"
                         },
+                        "min_corruption_spread_planet_count": {
+                            "description": "Minimum number of Spread planets when an eligible source can reach a known planet that still needs corruption",
+                            "type": "integer",
+                            "minimum": 0
+                        },
+                        "min_pending_corruption_structure_requests": {
+                            "description": "Minimum pending corruption-structure request count",
+                            "type": "integer",
+                            "minimum": 0
+                        },
                         "name": {
                             "type": "string"
+                        },
+                        "owned_planets_per_pending_corruption_structure_request": {
+                            "description": "Owned planets per allowed pending corruption-structure request",
+                            "type": "integer",
+                            "minimum": 1
+                        },
+                        "ownership_time_in_minutes_before_static_defenses": {
+                            "description": "Time after an AI gets ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_reference_supply_fraction": {
+                            "description": "Difficulty override for the global projected-garrison supply scaling fraction",
+                            "type": "number"
+                        },
+                        "projected_garrison_actionable_supply_floor": {
+                            "description": "Difficulty override for the global projected-garrison actionable supply floor",
+                            "type": "integer"
+                        },
+                        "random_research_check_interval_in_minutes": {
+                            "description": "How often the AI selects a general research subject; absent uses 1.5-3 minutes on Easy and 2-5 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "research_tier_increase_check_interval_in_minutes": {
+                            "description": "How often the AI expands the tiers considered for general research; absent uses 12-20 minutes on Easy and 15-30 minutes otherwise",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "surveying_upgrade_check_interval_in_minutes": {
+                            "description": "How often the AI checks for surveying track upgrades",
+                            "$ref": "#/definitions/float_range"
+                        },
+                        "time_after_game_start_allowing_static_defenses_in_minutes": {
+                            "description": "Time after game start when a an AI gains ownership of a world before they build static defenses in minutes",
+                            "type": "number"
+                        },
+                        "unit_pathfinding_danger_weight_scalar": {
+                            "type": "number"
                         },
                         "update_interval": {
                             "type": "number"
                         },
                         "when_build_titan_in_minutes": {
-                            "$ref": "#/$defs/float_range"
+                            "$ref": "#/definitions/float_range"
                         },
                         "will_attack_other_ai_before_human_players": {
                             "type": "boolean"
@@ -3174,6 +4377,9 @@
                             "type": "boolean"
                         },
                         "will_fleet_retreat": {
+                            "type": "boolean"
+                        },
+                        "will_regroup_on_losing_engagement": {
                             "type": "boolean"
                         }
                     },
@@ -3188,6 +4394,64 @@
             },
             "unevaluatedProperties": false
         },
+        "fleet_colonize_mission_backstop_in_minutes": {
+            "description": "Maximum lifetime of a colonization mission when its difficulty does not define an override",
+            "type": "number"
+        },
+        "fleet_retreat_recovery_backstop_in_minutes": {
+            "description": "Maximum time a fleet remains in retreat recovery when returning to the abandoned gravity well still looks unsafe",
+            "type": "number"
+        },
+        "home_defense_max_mobile_fleet_supply_fraction": {
+            "description": "Maximum fraction of mobile fleet supply that may be reserved for home defense",
+            "type": "number"
+        },
+        "loadout": {
+            "type": "object",
+            "properties": {
+                "max_pending_exotic_stalled_loadout_requests": {
+                    "type": "integer",
+                    "minimum": 0
+                },
+                "max_pending_loadout_requests_per_ship": {
+                    "type": "integer",
+                    "minimum": 0
+                },
+                "max_pending_total_loadout_requests": {
+                    "type": "integer",
+                    "minimum": 0
+                },
+                "refresh_interval_in_minutes_range": {
+                    "type": "array",
+                    "items": {
+                        "type": "number"
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                }
+            },
+            "unevaluatedProperties": false
+        },
+        "long_range_research_remaining_colonization_threshold": {
+            "description": "Maximum colonization targets that may remain before the AI researches star-lane or wormhole travel",
+            "type": "integer"
+        },
+        "max_concurrent_planet_development_requests": {
+            "description": "Maximum combined pending economic track, extractor, and recovery development requests",
+            "type": "integer"
+        },
+        "proactive_supply_research_utilization": {
+            "description": "Current supply utilization at which the AI proactively researches its next supply level",
+            "type": "number"
+        },
+        "projected_garrison_actionable_reference_supply_fraction": {
+            "description": "Fraction of current used supply used to scale the projected-garrison actionable threshold",
+            "type": "number"
+        },
+        "projected_garrison_actionable_supply_floor": {
+            "description": "Minimum projected-garrison combat supply considered actionable by fleet and defense policy",
+            "type": "integer"
+        },
         "random_exotics": {
             "type": "array",
             "items": {
@@ -3200,8 +4464,15 @@
                 "type": "string"
             }
         },
+        "super_capital_ship_build_kind": {
+            "type": "string"
+        },
         "titan_build_kind": {
             "type": "string"
+        },
+        "useful_economic_research_weight_multiplier": {
+            "description": "Weight multiplier for civilian research that directly improves income, population, culture, research capacity, or unlocks an economic structure",
+            "type": "number"
         },
         "version": {
             "type": "integer"
@@ -3214,10 +4485,11 @@
         "difficulties",
         "random_exotics",
         "ship_factory_build_kinds",
+        "super_capital_ship_build_kind",
         "titan_build_kind"
     ],
     "unevaluatedProperties": false,
-    "$defs": {
+    "definitions": {
         "unit_tag": {
             "type": "string"
         },

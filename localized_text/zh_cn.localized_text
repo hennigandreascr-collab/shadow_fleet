@@ -13,6 +13,8 @@
     "trader_constructor_cruiser_description": "一种强大的巡洋舰，负责建造结构和保护附近的行星。",
     "trader_civil_bunker.name": "民用掩体",
     "trader_civil_bunker.description": "一座临时防御掩体，保护附近行星的居民。",
+    "shadow_unlock_build_constructor_research_subject_name": "平民动员",
+    "shadow_unlock_build_constructor_research_subject_name_uppercase": "平民动员",
 
     "end": "结束"
 }

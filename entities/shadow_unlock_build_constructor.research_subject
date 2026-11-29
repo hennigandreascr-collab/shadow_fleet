@@ -1,0 +1,21 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 0,
+    "field": "civilian_policy",
+    "field_coord": [0, 3],
+    "research_time": 75.0,
+    "price":
+    {
+        "credits": 450.0,
+        "metal": 50.0,
+        "crystal": 75.0
+    },
+    "name": "shadow_unlock_build_constructor_research_subject_name",
+    "name_uppercase": "shadow_unlock_build_constructor_research_subject_name_uppercase",
+    "hud_icon": "trader_unlock_human_doctrine_center_unit_item_research_subject_hud_icon",
+    "tooltip_picture": "trader_unlock_human_doctrine_center_unit_item_research_subject_tooltip_picture",
+    "extra_text_filter_strings": [
+        "research_text_filter_faction",
+        "research_text_filter_rebel"]
+}

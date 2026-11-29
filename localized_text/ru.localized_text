@@ -13,6 +13,8 @@
     "trader_constructor_cruiser_description": "Мощный крейсер, ответственный за строительство структур и защиту ближайшей планеты.",
     "trader_civil_bunker.name": "Гражданский бункер",
     "trader_civil_bunker.description": "Временный оборонительный бункер, защищающий население ближайшей планеты.",
+    "shadow_unlock_build_constructor_research_subject_name": "Гражданская мобилизация",
+    "shadow_unlock_build_constructor_research_subject_name_uppercase": "ГРАЖДАНСКАЯ МОБИЛИЗАЦИЯ",
 
     "end": "Конец"
 }

@@ -13,5 +13,7 @@
     "trader_constructor_cruiser_description": "Ein mächtiger Kreuzer, der für den Bau von Strukturen und die Verteidigung des naheliegenden Planeten zuständig ist.",
     "trader_civil_bunker.name": "Zivilbunker",
     "trader_civil_bunker.description": "Ein provisorischer Verteidigungsbunker, der die Bevölkerung des naheliegenden Planeten abschirmt.",
+    "shadow_unlock_build_constructor_research_subject_name": "Zivile Mobilisierung",
+    "shadow_unlock_build_constructor_research_subject_name_uppercase": "ZIVILE MOBILISIERUNG",
     "end": "Das Ende"
 }

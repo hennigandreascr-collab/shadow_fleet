@@ -13,6 +13,8 @@
     "trader_constructor_cruiser_description": "A powerful cruiser responsible for building structures and defending the nearby planet.",
     "trader_civil_bunker.name": "Civilian Bunker",
     "trader_civil_bunker.description": "A makeshift defensive bunker that shields the population of the nearby planet.",
+    "shadow_unlock_build_constructor_research_subject_name": "Civil Mobilization",
+    "shadow_unlock_build_constructor_research_subject_name_uppercase": "CIVIL MOBILIZATION",
 
    "end": "The End"
 }

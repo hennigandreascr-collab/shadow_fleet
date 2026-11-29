@@ -4,23 +4,38 @@
     "description": "",
     "type": "object",
     "properties": {
+        "ancient_starbase_id": {
+            "type": "string"
+        },
         "base_fillings": {
-            "$ref": "#/$defs/galaxy_chart_fillings"
+            "$ref": "#/definitions/galaxy_chart_fillings"
+        },
+        "capturable_units": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
         },
         "combined_fillings": {
-            "$ref": "#/$defs/galaxy_chart_fillings"
+            "$ref": "#/definitions/galaxy_chart_fillings"
         },
         "gravity_well_orbit_durations_by_hierarchy_depth": {
             "type": "array",
             "items": {
-                "$ref": "#/$defs/gravity_well_orbit_duration_min_max"
+                "$ref": "#/definitions/gravity_well_orbit_duration_min_max"
             }
         },
         "gravity_well_y_offsets_by_hierarchy_depth": {
             "type": "array",
             "items": {
-                "$ref": "#/$defs/float_range"
+                "$ref": "#/definitions/float_range"
             }
+        },
+        "max_ancient_starbases": {
+            "type": "integer"
+        },
+        "max_capturable_units": {
+            "type": "integer"
         },
         "min_jumps_to_any_home_planet_for_loot_level": {
             "type": "array",
@@ -41,34 +56,30 @@
             }
         },
         "secondary_fixture_y_offset": {
-            "$ref": "#/$defs/float_range"
+            "$ref": "#/definitions/float_range"
         },
         "version": {
             "type": "integer"
         }
     },
     "unevaluatedProperties": false,
-    "$defs": {
-        "float_range": {
-            "type": "array",
-            "items": {
-                "type": "number"
-            },
-            "maxItems": 2
+    "definitions": {
+        "ability_definition_ptr": {
+            "type": "string"
         },
         "gravity_well_filling_socket": {
             "type": "object",
             "properties": {
                 "angle": {
-                    "$ref": "#/$defs/float_range"
+                    "$ref": "#/definitions/float_range"
                 },
                 "distance_as_percent_of_parent_inner_move_radius": {
-                    "$ref": "#/$defs/float_range"
+                    "$ref": "#/definitions/float_range"
                 },
                 "socket_children": {
                     "type": "array",
                     "items": {
-                        "$ref": "#/$defs/gravity_well_filling_socket"
+                        "$ref": "#/definitions/gravity_well_filling_socket"
                     }
                 }
             },
@@ -86,14 +97,27 @@
             },
             "unevaluatedProperties": false
         },
+        "unit_definition_ptr": {
+            "type": "string"
+        },
+        "unit_item_definition_ptr": {
+            "type": "string"
+        },
+        "float_range": {
+            "type": "array",
+            "items": {
+                "type": "number"
+            },
+            "maxItems": 2
+        },
         "gravity_well_orbit_duration_min_max": {
             "type": "object",
             "properties": {
                 "max": {
-                    "$ref": "#/$defs/gravity_well_orbit_duration"
+                    "$ref": "#/definitions/gravity_well_orbit_duration"
                 },
                 "min": {
-                    "$ref": "#/$defs/gravity_well_orbit_duration"
+                    "$ref": "#/definitions/gravity_well_orbit_duration"
                 }
             },
             "unevaluatedProperties": false
@@ -115,7 +139,19 @@
                             "filling": {
                                 "type": "object",
                                 "properties": {
+                                    "crystal_asteroid_extractor": {
+                                        "description": "extractor unit spawned on crystal asteroids when gravity well has no planet fixtures",
+                                        "type": "string"
+                                    },
                                     "entity_definition": {
+                                        "type": "string"
+                                    },
+                                    "max_capturable_units": {
+                                        "description": "max capturable units (e.g. extractors) spawned per gravity well with this fixture type. 0 = no limit",
+                                        "type": "integer"
+                                    },
+                                    "metal_asteroid_extractor": {
+                                        "description": "extractor unit spawned on metal asteroids when gravity well has no planet fixtures",
                                         "type": "string"
                                     },
                                     "militia_supply": {
@@ -126,11 +162,187 @@
                                         "minItems": 2,
                                         "maxItems": 2
                                     },
+                                    "neutral_unit_spawn_chance": {
+                                        "description": "probability (0 to 1) of spawning neutral units in a gravity well with this fixture type",
+                                        "type": "number"
+                                    },
+                                    "random_crystal_asteroids": {
+                                        "description": "crystal asteroids spawned when gravity well has no planet fixtures",
+                                        "type": "object",
+                                        "properties": {
+                                            "tiers": {
+                                                "type": "array",
+                                                "items": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "count": {
+                                                            "description": "how many asteroids?",
+                                                            "type": "array",
+                                                            "items": {
+                                                                "type": "integer"
+                                                            },
+                                                            "minItems": 2,
+                                                            "maxItems": 2
+                                                        },
+                                                        "tier": {
+                                                            "description": "binding to specific asteroid type in planet.uniforms",
+                                                            "type": "integer"
+                                                        }
+                                                    },
+                                                    "unevaluatedProperties": false
+                                                }
+                                            }
+                                        },
+                                        "unevaluatedProperties": false
+                                    },
+                                    "random_metal_asteroids": {
+                                        "description": "metal asteroids spawned when gravity well has no planet fixtures",
+                                        "type": "object",
+                                        "properties": {
+                                            "tiers": {
+                                                "type": "array",
+                                                "items": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "count": {
+                                                            "description": "how many asteroids?",
+                                                            "type": "array",
+                                                            "items": {
+                                                                "type": "integer"
+                                                            },
+                                                            "minItems": 2,
+                                                            "maxItems": 2
+                                                        },
+                                                        "tier": {
+                                                            "description": "binding to specific asteroid type in planet.uniforms",
+                                                            "type": "integer"
+                                                        }
+                                                    },
+                                                    "unevaluatedProperties": false
+                                                }
+                                            }
+                                        },
+                                        "unevaluatedProperties": false
+                                    },
                                     "required_planet_bonuses": {
                                         "type": "array",
                                         "items": {
                                             "type": "string"
                                         }
+                                    },
+                                    "spawn_unit_buff": {
+                                        "description": "buff applied to units spawned via spawn_unit_definitions",
+                                        "type": "string"
+                                    },
+                                    "spawn_unit_buff_data_source": {
+                                        "description": "action data source for spawn_unit_buff",
+                                        "type": "string"
+                                    },
+                                    "spawn_unit_definitions": {
+                                        "description": "unowned units spawned in gravity wells with this fixture type when neutral_unit_spawn_chance succeeds",
+                                        "type": "object",
+                                        "properties": {
+                                            "formation_type": {
+                                                "$ref": "#/definitions/formation_type"
+                                            },
+                                            "random_units": {
+                                                "type": "array",
+                                                "items": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "options": {
+                                                            "type": "object",
+                                                            "properties": {
+                                                                "forced_leveled_up_abilities": {
+                                                                    "type": "array",
+                                                                    "items": {
+                                                                        "$ref": "#/definitions/ability_definition_ptr"
+                                                                    }
+                                                                },
+                                                                "forced_strikecraft_index": {
+                                                                    "type": "integer"
+                                                                },
+                                                                "is_temporary_ruler_ship": {
+                                                                    "type": "boolean"
+                                                                },
+                                                                "items": {
+                                                                    "type": "array",
+                                                                    "items": {
+                                                                        "$ref": "#/definitions/unit_item_definition_ptr"
+                                                                    }
+                                                                },
+                                                                "level": {
+                                                                    "type": "integer"
+                                                                }
+                                                            },
+                                                            "unevaluatedProperties": false
+                                                        },
+                                                        "unit": {
+                                                            "$ref": "#/definitions/unit_definition_ptr"
+                                                        },
+                                                        "weight": {
+                                                            "type": "number"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "unit",
+                                                        "weight"
+                                                    ],
+                                                    "unevaluatedProperties": false
+                                                }
+                                            },
+                                            "required_units": {
+                                                "type": "array",
+                                                "items": {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "count": {
+                                                            "type": "array",
+                                                            "items": {
+                                                                "type": "integer"
+                                                            },
+                                                            "minItems": 2,
+                                                            "maxItems": 2
+                                                        },
+                                                        "options": {
+                                                            "type": "object",
+                                                            "properties": {
+                                                                "forced_leveled_up_abilities": {
+                                                                    "type": "array",
+                                                                    "items": {
+                                                                        "$ref": "#/definitions/ability_definition_ptr"
+                                                                    }
+                                                                },
+                                                                "forced_strikecraft_index": {
+                                                                    "type": "integer"
+                                                                },
+                                                                "is_temporary_ruler_ship": {
+                                                                    "type": "boolean"
+                                                                },
+                                                                "items": {
+                                                                    "type": "array",
+                                                                    "items": {
+                                                                        "$ref": "#/definitions/unit_item_definition_ptr"
+                                                                    }
+                                                                },
+                                                                "level": {
+                                                                    "type": "integer"
+                                                                }
+                                                            },
+                                                            "unevaluatedProperties": false
+                                                        },
+                                                        "unit": {
+                                                            "$ref": "#/definitions/unit_definition_ptr"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "unit"
+                                                    ],
+                                                    "unevaluatedProperties": false
+                                                }
+                                            }
+                                        },
+                                        "unevaluatedProperties": false
                                     }
                                 },
                                 "unevaluatedProperties": false
@@ -154,15 +366,15 @@
                                         "type": "object",
                                         "properties": {
                                             "angle": {
-                                                "$ref": "#/$defs/float_range"
+                                                "$ref": "#/definitions/float_range"
                                             },
                                             "distance_as_percent_of_parent_inner_move_radius": {
-                                                "$ref": "#/$defs/float_range"
+                                                "$ref": "#/definitions/float_range"
                                             },
                                             "socket_children": {
                                                 "type": "array",
                                                 "items": {
-                                                    "$ref": "#/$defs/gravity_well_filling_socket"
+                                                    "$ref": "#/definitions/gravity_well_filling_socket"
                                                 }
                                             }
                                         },
@@ -234,7 +446,7 @@
                                                     "type": "number"
                                                 },
                                                 "planet_offset": {
-                                                    "$ref": "#/$defs/float_range"
+                                                    "$ref": "#/definitions/float_range"
                                                 },
                                                 "sync_orbit_to_parent": {
                                                     "type": "boolean"
@@ -264,6 +476,9 @@
                             "filling": {
                                 "type": "object",
                                 "properties": {
+                                    "display_name": {
+                                        "type": "string"
+                                    },
                                     "editor_color": {
                                         "type": "string"
                                     },
@@ -495,6 +710,13 @@
                 }
             },
             "unevaluatedProperties": false
+        },
+        "formation_type": {
+            "type": "string",
+            "enum": [
+                "ships_and_structures",
+                "strikecraft_only"
+            ]
         }
     }
 }

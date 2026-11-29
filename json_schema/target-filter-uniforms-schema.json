@@ -10,7 +10,7 @@
                 "type": "object",
                 "properties": {
                     "target_filter": {
-                        "$ref": "#/$defs/target_filter"
+                        "$ref": "#/definitions/target_filter"
                     },
                     "target_filter_id": {
                         "type": "string"
@@ -50,6 +50,7 @@
                                     "has_missing_shields",
                                     "has_missing_antimatter",
                                     "has_missing_strikecraft",
+                                    "has_missing_planet_health",
                                     "has_mutation",
                                     "has_orders",
                                     "has_permission",
@@ -65,6 +66,8 @@
                                     "has_unit_level",
                                     "weapon_has_target",
                                     "is_always_a_threat",
+                                    "is_channeling_ability",
+                                    "is_using_ability",
                                     "is_bombing_planet",
                                     "is_carrier",
                                     "is_asteroid",
@@ -91,10 +94,19 @@
                                     "can_ever_hyperspace",
                                     "can_ever_move",
                                     "is_structure_builder",
+                                    "gravity_well_contains_unit_type",
+                                    "is_in_gravity_well_or_adjacent_phase_lane",
                                     "not_self",
+                                    "is_cloaked",
+                                    "cloak_detection_level_at_or_above",
                                     "composite_not",
                                     "composite_and",
-                                    "composite_or"
+                                    "composite_or",
+                                    "has_corruption_at_or_above_threshold",
+                                    "has_hull_above_floor",
+                                    "can_purge_corruption",
+                                    "is_berserk_vulnerable",
+                                    "target_gravity_well_has_available_unit_limit"
                                 ]
                             }
                         },
@@ -113,7 +125,7 @@
                                 "then": {
                                     "properties": {
                                         "unit_definition": {
-                                            "$ref": "#/$defs/unit_definition_ptr"
+                                            "$ref": "#/definitions/unit_definition_ptr"
                                         }
                                     },
                                     "required": [
@@ -300,6 +312,25 @@
                                 "if": {
                                     "properties": {
                                         "constraint_type": {
+                                            "const": "has_missing_planet_health"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "amount_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "percentage_missing_threshold": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
                                             "const": "has_mutation"
                                         }
                                     }
@@ -336,7 +367,7 @@
                                 "then": {
                                     "properties": {
                                         "permission_type": {
-                                            "$ref": "#/$defs/unit_permission_type"
+                                            "$ref": "#/definitions/unit_permission_type"
                                         }
                                     },
                                     "required": [
@@ -366,7 +397,7 @@
                                     "properties": {
                                         "weapon_type": {
                                             "description": "default=normal",
-                                            "$ref": "#/$defs/weapon_type"
+                                            "$ref": "#/definitions/weapon_type"
                                         }
                                     }
                                 }
@@ -412,10 +443,10 @@
                                 "then": {
                                     "properties": {
                                         "tag": {
-                                            "$ref": "#/$defs/weapon_tag"
+                                            "$ref": "#/definitions/weapon_tag"
                                         },
                                         "weapon_type": {
-                                            "$ref": "#/$defs/weapon_type"
+                                            "$ref": "#/definitions/weapon_type"
                                         }
                                     }
                                 }
@@ -443,7 +474,7 @@
                                         "planet_types": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/$defs/planet_type"
+                                                "$ref": "#/definitions/planet_type"
                                             }
                                         }
                                     },
@@ -465,7 +496,7 @@
                                         "ship_roles": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/$defs/ship_role"
+                                                "$ref": "#/definitions/ship_role"
                                             }
                                         }
                                     },
@@ -560,6 +591,38 @@
                                 "if": {
                                     "properties": {
                                         "constraint_type": {
+                                            "const": "is_channeling_ability"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "ability": {
+                                            "$ref": "#/definitions/ability_definition_ptr"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_using_ability"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "ability": {
+                                            "$ref": "#/definitions/ability_definition_ptr"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
                                             "const": "is_bombing_planet"
                                         }
                                     }
@@ -587,7 +650,7 @@
                                 "then": {
                                     "properties": {
                                         "asset_type": {
-                                            "$ref": "#/$defs/asset_type"
+                                            "$ref": "#/definitions/asset_type"
                                         }
                                     },
                                     "required": [
@@ -708,7 +771,7 @@
                                 "then": {
                                     "properties": {
                                         "slot_type": {
-                                            "$ref": "#/$defs/structure_slot_type"
+                                            "$ref": "#/definitions/structure_slot_type"
                                         }
                                     },
                                     "required": [
@@ -842,7 +905,7 @@
                                             "type": "number"
                                         },
                                         "real_missing_population": {
-                                            "type": "integer"
+                                            "type": "number"
                                         }
                                     }
                                 }
@@ -861,7 +924,7 @@
                                             "type": "number"
                                         },
                                         "real_minimum_population": {
-                                            "type": "integer"
+                                            "type": "number"
                                         }
                                     }
                                 }
@@ -910,11 +973,76 @@
                                 "if": {
                                     "properties": {
                                         "constraint_type": {
+                                            "const": "gravity_well_contains_unit_type"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "unit_type": {
+                                            "type": "string"
+                                        }
+                                    },
+                                    "required": [
+                                        "unit_type"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_in_gravity_well_or_adjacent_phase_lane"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
                                             "const": "not_self"
                                         }
                                     }
                                 },
                                 "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_cloaked"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "cloak_detection_level_at_or_above"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "minimum_level": {
+                                            "type": "string",
+                                            "enum": [
+                                                "hidden",
+                                                "discovered",
+                                                "detected",
+                                                "located",
+                                                "revealed"
+                                            ]
+                                        }
+                                    },
+                                    "required": [
+                                        "minimum_level"
+                                    ]
+                                }
                             },
                             {
                                 "if": {
@@ -927,7 +1055,7 @@
                                 "then": {
                                     "properties": {
                                         "constraint": {
-                                            "$ref": "#/$defs/unit_constraint"
+                                            "$ref": "#/definitions/unit_constraint"
                                         }
                                     },
                                     "required": [
@@ -948,7 +1076,7 @@
                                         "constraints": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/$defs/unit_constraint"
+                                                "$ref": "#/definitions/unit_constraint"
                                             },
                                             "minItems": 2,
                                             "maxItems": 5
@@ -972,7 +1100,7 @@
                                         "constraints": {
                                             "type": "array",
                                             "items": {
-                                                "$ref": "#/$defs/unit_constraint"
+                                                "$ref": "#/definitions/unit_constraint"
                                             },
                                             "minItems": 2,
                                             "maxItems": 5
@@ -982,6 +1110,95 @@
                                         "constraints"
                                     ]
                                 }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_corruption_at_or_above_threshold"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "threshold": {
+                                            "description": "raw corruption fraction (0-1); used when threshold_index is not set",
+                                            "type": "number"
+                                        },
+                                        "threshold_index": {
+                                            "description": "gate on the unit's Nth corruption tier instead of a raw fraction",
+                                            "type": "integer"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_hull_above_floor"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "floor_percentage": {
+                                            "type": "number"
+                                        },
+                                        "include_crippled_hull_points": {
+                                            "description": "default=false",
+                                            "type": "boolean"
+                                        }
+                                    },
+                                    "required": [
+                                        "floor_percentage"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "can_purge_corruption"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "minimum_purge_amount": {
+                                            "description": "default=0",
+                                            "type": "number"
+                                        },
+                                        "value_source": {
+                                            "description": "default=internal. constraint_params reads minimum_purge_amount_for_can_purge_corruption_constraint_value from the ability's unit_constraint_params.",
+                                            "type": "string",
+                                            "enum": [
+                                                "constraint_params",
+                                                "internal"
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_berserk_vulnerable"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "target_gravity_well_has_available_unit_limit"
+                                        }
+                                    }
+                                },
+                                "then": {}
                             }
                         ],
                         "unevaluatedProperties": false
@@ -1019,15 +1236,15 @@
                 "unit_definitions": {
                     "type": "array",
                     "items": {
-                        "$ref": "#/$defs/unit_definition_ptr"
+                        "$ref": "#/definitions/unit_definition_ptr"
                     }
                 },
                 "unit_types": {
                     "type": "array",
                     "items": {
-                        "$ref": "#/$defs/target_filter_unit_type"
+                        "$ref": "#/definitions/target_filter_unit_type"
                     },
-                    "maxItems": 18
+                    "maxItems": 20
                 }
             },
             "required": [
@@ -1045,7 +1262,10 @@
         "torpedo_target_filter"
     ],
     "unevaluatedProperties": false,
-    "$defs": {
+    "definitions": {
+        "ability_definition_ptr": {
+            "type": "string"
+        },
         "planet_type": {
             "type": "string"
         },
@@ -1081,6 +1301,1254 @@
                 "raid"
             ]
         },
+        "target_filter": {
+            "type": "object",
+            "properties": {
+                "constraints": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "constraint_type": {
+                                "type": "string",
+                                "enum": [
+                                    "has_definition",
+                                    "has_ability",
+                                    "has_adjacent_planet_with_ownership",
+                                    "has_antimatter",
+                                    "has_buff",
+                                    "has_missing_hull",
+                                    "has_missing_armor",
+                                    "has_missing_shields",
+                                    "has_missing_antimatter",
+                                    "has_missing_strikecraft",
+                                    "has_missing_planet_health",
+                                    "has_mutation",
+                                    "has_orders",
+                                    "has_permission",
+                                    "has_recently_been_damaged",
+                                    "has_recently_fired_weapon",
+                                    "has_build_price",
+                                    "has_health",
+                                    "has_shields",
+                                    "has_weapon",
+                                    "has_experience",
+                                    "has_planet_type",
+                                    "has_ship_role",
+                                    "has_unit_level",
+                                    "weapon_has_target",
+                                    "is_always_a_threat",
+                                    "is_channeling_ability",
+                                    "is_using_ability",
+                                    "is_bombing_planet",
+                                    "is_carrier",
+                                    "is_asteroid",
+                                    "is_colonizable_planet",
+                                    "is_culture_provider",
+                                    "is_explored_planet",
+                                    "is_fully_built",
+                                    "is_home_planet",
+                                    "is_unit_factory",
+                                    "is_unit_factory_building_units",
+                                    "is_structure_with_slot_type",
+                                    "is_structure_plate_spin_changing",
+                                    "is_building_structures",
+                                    "is_detected",
+                                    "is_dead_soon",
+                                    "is_friendly",
+                                    "is_in_fleet",
+                                    "is_in_current_gravity_well",
+                                    "is_in_dominant_culture",
+                                    "has_allied_population_amount",
+                                    "has_missing_population_amount",
+                                    "has_minimum_population_amount",
+                                    "is_inner_planet",
+                                    "can_ever_hyperspace",
+                                    "can_ever_move",
+                                    "is_structure_builder",
+                                    "gravity_well_contains_unit_type",
+                                    "is_in_gravity_well_or_adjacent_phase_lane",
+                                    "not_self",
+                                    "is_cloaked",
+                                    "cloak_detection_level_at_or_above",
+                                    "composite_not",
+                                    "composite_and",
+                                    "composite_or",
+                                    "has_corruption_at_or_above_threshold",
+                                    "has_hull_above_floor",
+                                    "can_purge_corruption",
+                                    "is_berserk_vulnerable",
+                                    "target_gravity_well_has_available_unit_limit"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "constraint_type"
+                        ],
+                        "allOf": [
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_definition"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "unit_definition": {
+                                            "$ref": "#/definitions/unit_definition_ptr"
+                                        }
+                                    },
+                                    "required": [
+                                        "unit_definition"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_ability"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_adjacent_planet_with_ownership"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "max_jump_distance": {
+                                            "description": "how many jumps to consider as adjacent. Must be > 0. Default = 1",
+                                            "type": "integer",
+                                            "minimum": 1
+                                        },
+                                        "targeter_relationship_type": {
+                                            "type": "string",
+                                            "enum": [
+                                                "self",
+                                                "ally",
+                                                "enemy",
+                                                "none"
+                                            ]
+                                        }
+                                    },
+                                    "required": [
+                                        "targeter_relationship_type"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_antimatter"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_buff"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "buff": {
+                                            "type": "string"
+                                        },
+                                        "include_pending_buffs": {
+                                            "description": "default=false",
+                                            "type": "boolean"
+                                        }
+                                    },
+                                    "required": [
+                                        "buff"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_missing_hull"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "amount_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "include_crippled_hull_points": {
+                                            "description": "default=false",
+                                            "type": "boolean"
+                                        },
+                                        "percentage_missing_threshold": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_missing_armor"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "amount_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "percentage_missing_threshold": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_missing_shields"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "amount_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "percentage_missing_threshold": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_missing_antimatter"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "amount_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "percentage_missing_threshold": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_missing_strikecraft"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "amount_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "percentage_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "strikecraft_kind": {
+                                            "type": "string"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_missing_planet_health"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "amount_missing_threshold": {
+                                            "type": "number"
+                                        },
+                                        "percentage_missing_threshold": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_mutation"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "mutation": {
+                                            "type": "string"
+                                        }
+                                    },
+                                    "required": [
+                                        "mutation"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_orders"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_permission"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "permission_type": {
+                                            "$ref": "#/definitions/unit_permission_type"
+                                        }
+                                    },
+                                    "required": [
+                                        "permission_type"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_recently_been_damaged"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_recently_fired_weapon"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "weapon_type": {
+                                            "description": "default=normal",
+                                            "$ref": "#/definitions/weapon_type"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_build_price"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_health"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_shields"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_weapon"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "tag": {
+                                            "$ref": "#/definitions/weapon_tag"
+                                        },
+                                        "weapon_type": {
+                                            "$ref": "#/definitions/weapon_type"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_experience"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_planet_type"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "planet_types": {
+                                            "type": "array",
+                                            "items": {
+                                                "$ref": "#/definitions/planet_type"
+                                            }
+                                        }
+                                    },
+                                    "required": [
+                                        "planet_types"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_ship_role"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "ship_roles": {
+                                            "type": "array",
+                                            "items": {
+                                                "$ref": "#/definitions/ship_role"
+                                            }
+                                        }
+                                    },
+                                    "required": [
+                                        "ship_roles"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_unit_level"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "comparison_type": {
+                                            "type": "string",
+                                            "enum": [
+                                                "less_than",
+                                                "less_than_equal_to",
+                                                "equal_to",
+                                                "equal_to_less_one",
+                                                "greater_than_equal_to",
+                                                "greater_than"
+                                            ]
+                                        },
+                                        "value_source": {
+                                            "type": "string",
+                                            "enum": [
+                                                "constraint_params",
+                                                "internal"
+                                            ]
+                                        }
+                                    },
+                                    "required": [
+                                        "comparison_type",
+                                        "value_source"
+                                    ],
+                                    "if": {
+                                        "properties": {
+                                            "value_source": {
+                                                "const": "internal"
+                                            }
+                                        }
+                                    },
+                                    "then": {
+                                        "properties": {
+                                            "internal_level": {
+                                                "type": "integer"
+                                            }
+                                        },
+                                        "required": [
+                                            "internal_level"
+                                        ]
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "weapon_has_target"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "weapon_type": {
+                                            "type": "string",
+                                            "enum": [
+                                                "normal",
+                                                "planet_bombing"
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_always_a_threat"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_channeling_ability"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "ability": {
+                                            "$ref": "#/definitions/ability_definition_ptr"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_using_ability"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "ability": {
+                                            "$ref": "#/definitions/ability_definition_ptr"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_bombing_planet"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_carrier"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_asteroid"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "asset_type": {
+                                            "$ref": "#/definitions/asset_type"
+                                        }
+                                    },
+                                    "required": [
+                                        "asset_type"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_colonizable_planet"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "ignore_current_ownership": {
+                                            "description": "default=false",
+                                            "type": "boolean"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_culture_provider"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "has_base_culture_rate": {
+                                            "type": "boolean"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_explored_planet"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_fully_built"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_home_planet"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "targeter_relationship_type": {
+                                            "type": "string",
+                                            "enum": [
+                                                "self",
+                                                "ally",
+                                                "enemy",
+                                                "none"
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_unit_factory"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "must_be_functional": {
+                                            "description": "default=false",
+                                            "type": "boolean"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_unit_factory_building_units"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_structure_with_slot_type"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "slot_type": {
+                                            "$ref": "#/definitions/structure_slot_type"
+                                        }
+                                    },
+                                    "required": [
+                                        "slot_type"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_structure_plate_spin_changing"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_building_structures"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_detected"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_dead_soon"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_friendly"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_in_fleet"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_in_current_gravity_well"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_in_dominant_culture"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "dominant_culture_player_relationship": {
+                                            "description": "relationship between targeter player and culture player",
+                                            "type": "string",
+                                            "enum": [
+                                                "self",
+                                                "ally",
+                                                "enemy",
+                                                "none"
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_allied_population_amount"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "percentage_of_current_pop": {
+                                            "type": "number"
+                                        },
+                                        "real_population_number": {
+                                            "type": "integer"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_missing_population_amount"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "missing_population_percent_of_maximum": {
+                                            "type": "number"
+                                        },
+                                        "real_missing_population": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_minimum_population_amount"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "minimum_population_percent_of_maximum": {
+                                            "type": "number"
+                                        },
+                                        "real_minimum_population": {
+                                            "type": "number"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_inner_planet"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "can_ever_hyperspace"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "can_ever_move"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_structure_builder"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "gravity_well_contains_unit_type"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "unit_type": {
+                                            "type": "string"
+                                        }
+                                    },
+                                    "required": [
+                                        "unit_type"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_in_gravity_well_or_adjacent_phase_lane"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "not_self"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_cloaked"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "cloak_detection_level_at_or_above"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "minimum_level": {
+                                            "type": "string",
+                                            "enum": [
+                                                "hidden",
+                                                "discovered",
+                                                "detected",
+                                                "located",
+                                                "revealed"
+                                            ]
+                                        }
+                                    },
+                                    "required": [
+                                        "minimum_level"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "composite_not"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "constraint": {
+                                            "$ref": "#/definitions/unit_constraint"
+                                        }
+                                    },
+                                    "required": [
+                                        "constraint"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "composite_and"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "constraints": {
+                                            "type": "array",
+                                            "items": {
+                                                "$ref": "#/definitions/unit_constraint"
+                                            },
+                                            "minItems": 2,
+                                            "maxItems": 5
+                                        }
+                                    },
+                                    "required": [
+                                        "constraints"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "composite_or"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "constraints": {
+                                            "type": "array",
+                                            "items": {
+                                                "$ref": "#/definitions/unit_constraint"
+                                            },
+                                            "minItems": 2,
+                                            "maxItems": 5
+                                        }
+                                    },
+                                    "required": [
+                                        "constraints"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_corruption_at_or_above_threshold"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "threshold": {
+                                            "description": "raw corruption fraction (0-1); used when threshold_index is not set",
+                                            "type": "number"
+                                        },
+                                        "threshold_index": {
+                                            "description": "gate on the unit's Nth corruption tier instead of a raw fraction",
+                                            "type": "integer"
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "has_hull_above_floor"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "floor_percentage": {
+                                            "type": "number"
+                                        },
+                                        "include_crippled_hull_points": {
+                                            "description": "default=false",
+                                            "type": "boolean"
+                                        }
+                                    },
+                                    "required": [
+                                        "floor_percentage"
+                                    ]
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "can_purge_corruption"
+                                        }
+                                    }
+                                },
+                                "then": {
+                                    "properties": {
+                                        "minimum_purge_amount": {
+                                            "description": "default=0",
+                                            "type": "number"
+                                        },
+                                        "value_source": {
+                                            "description": "default=internal. constraint_params reads minimum_purge_amount_for_can_purge_corruption_constraint_value from the ability's unit_constraint_params.",
+                                            "type": "string",
+                                            "enum": [
+                                                "constraint_params",
+                                                "internal"
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "is_berserk_vulnerable"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            },
+                            {
+                                "if": {
+                                    "properties": {
+                                        "constraint_type": {
+                                            "const": "target_gravity_well_has_available_unit_limit"
+                                        }
+                                    }
+                                },
+                                "then": {}
+                            }
+                        ],
+                        "unevaluatedProperties": false
+                    }
+                },
+                "exemptions": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "enum": [
+                            "is_dead",
+                            "is_fully_unbuilt",
+                            "is_not_explored",
+                            "is_in_phase_space"
+                        ]
+                    }
+                },
+                "ownerships": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "enum": [
+                            "none",
+                            "self",
+                            "ally",
+                            "friendly",
+                            "enemy"
+                        ]
+                    }
+                },
+                "respect_can_be_targeted_permissions": {
+                    "description": "default=true",
+                    "type": "boolean"
+                },
+                "unit_definitions": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/unit_definition_ptr"
+                    }
+                },
+                "unit_types": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/target_filter_unit_type"
+                    },
+                    "maxItems": 20
+                }
+            },
+            "required": [
+                "ownerships"
+            ],
+            "unevaluatedProperties": false
+        },
+        "target_filter_unit_type": {
+            "type": "string",
+            "enum": [
+                "strikecraft",
+                "corvette",
+                "frigate",
+                "cruiser",
+                "capital_ship",
+                "super_capital_ship",
+                "titan",
+                "structure",
+                "starbase",
+                "planet",
+                "star",
+                "gravity_well",
+                "phase_lane",
+                "asteroid",
+                "torpedo",
+                "cannon_shell",
+                "loot",
+                "debris",
+                "uncolonizable",
+                "untargetable"
+            ]
+        },
         "unit_constraint": {
             "type": "object",
             "properties": {
@@ -1097,6 +2565,7 @@
                         "has_missing_shields",
                         "has_missing_antimatter",
                         "has_missing_strikecraft",
+                        "has_missing_planet_health",
                         "has_mutation",
                         "has_orders",
                         "has_permission",
@@ -1112,6 +2581,8 @@
                         "has_unit_level",
                         "weapon_has_target",
                         "is_always_a_threat",
+                        "is_channeling_ability",
+                        "is_using_ability",
                         "is_bombing_planet",
                         "is_carrier",
                         "is_asteroid",
@@ -1138,10 +2609,19 @@
                         "can_ever_hyperspace",
                         "can_ever_move",
                         "is_structure_builder",
+                        "gravity_well_contains_unit_type",
+                        "is_in_gravity_well_or_adjacent_phase_lane",
                         "not_self",
+                        "is_cloaked",
+                        "cloak_detection_level_at_or_above",
                         "composite_not",
                         "composite_and",
-                        "composite_or"
+                        "composite_or",
+                        "has_corruption_at_or_above_threshold",
+                        "has_hull_above_floor",
+                        "can_purge_corruption",
+                        "is_berserk_vulnerable",
+                        "target_gravity_well_has_available_unit_limit"
                     ]
                 }
             },
@@ -1160,7 +2640,7 @@
                     "then": {
                         "properties": {
                             "unit_definition": {
-                                "$ref": "#/$defs/unit_definition_ptr"
+                                "$ref": "#/definitions/unit_definition_ptr"
                             }
                         },
                         "required": [
@@ -1347,6 +2827,25 @@
                     "if": {
                         "properties": {
                             "constraint_type": {
+                                "const": "has_missing_planet_health"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "amount_missing_threshold": {
+                                "type": "number"
+                            },
+                            "percentage_missing_threshold": {
+                                "type": "number"
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
                                 "const": "has_mutation"
                             }
                         }
@@ -1383,7 +2882,7 @@
                     "then": {
                         "properties": {
                             "permission_type": {
-                                "$ref": "#/$defs/unit_permission_type"
+                                "$ref": "#/definitions/unit_permission_type"
                             }
                         },
                         "required": [
@@ -1413,7 +2912,7 @@
                         "properties": {
                             "weapon_type": {
                                 "description": "default=normal",
-                                "$ref": "#/$defs/weapon_type"
+                                "$ref": "#/definitions/weapon_type"
                             }
                         }
                     }
@@ -1459,10 +2958,10 @@
                     "then": {
                         "properties": {
                             "tag": {
-                                "$ref": "#/$defs/weapon_tag"
+                                "$ref": "#/definitions/weapon_tag"
                             },
                             "weapon_type": {
-                                "$ref": "#/$defs/weapon_type"
+                                "$ref": "#/definitions/weapon_type"
                             }
                         }
                     }
@@ -1490,7 +2989,7 @@
                             "planet_types": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/planet_type"
+                                    "$ref": "#/definitions/planet_type"
                                 }
                             }
                         },
@@ -1512,7 +3011,7 @@
                             "ship_roles": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/ship_role"
+                                    "$ref": "#/definitions/ship_role"
                                 }
                             }
                         },
@@ -1607,6 +3106,38 @@
                     "if": {
                         "properties": {
                             "constraint_type": {
+                                "const": "is_channeling_ability"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "ability": {
+                                "$ref": "#/definitions/ability_definition_ptr"
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "is_using_ability"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "ability": {
+                                "$ref": "#/definitions/ability_definition_ptr"
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
                                 "const": "is_bombing_planet"
                             }
                         }
@@ -1634,7 +3165,7 @@
                     "then": {
                         "properties": {
                             "asset_type": {
-                                "$ref": "#/$defs/asset_type"
+                                "$ref": "#/definitions/asset_type"
                             }
                         },
                         "required": [
@@ -1755,7 +3286,7 @@
                     "then": {
                         "properties": {
                             "slot_type": {
-                                "$ref": "#/$defs/structure_slot_type"
+                                "$ref": "#/definitions/structure_slot_type"
                             }
                         },
                         "required": [
@@ -1889,7 +3420,7 @@
                                 "type": "number"
                             },
                             "real_missing_population": {
-                                "type": "integer"
+                                "type": "number"
                             }
                         }
                     }
@@ -1908,7 +3439,7 @@
                                 "type": "number"
                             },
                             "real_minimum_population": {
-                                "type": "integer"
+                                "type": "number"
                             }
                         }
                     }
@@ -1957,11 +3488,76 @@
                     "if": {
                         "properties": {
                             "constraint_type": {
+                                "const": "gravity_well_contains_unit_type"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "unit_type": {
+                                "type": "string"
+                            }
+                        },
+                        "required": [
+                            "unit_type"
+                        ]
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "is_in_gravity_well_or_adjacent_phase_lane"
+                            }
+                        }
+                    },
+                    "then": {}
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
                                 "const": "not_self"
                             }
                         }
                     },
                     "then": {}
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "is_cloaked"
+                            }
+                        }
+                    },
+                    "then": {}
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "cloak_detection_level_at_or_above"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "minimum_level": {
+                                "type": "string",
+                                "enum": [
+                                    "hidden",
+                                    "discovered",
+                                    "detected",
+                                    "located",
+                                    "revealed"
+                                ]
+                            }
+                        },
+                        "required": [
+                            "minimum_level"
+                        ]
+                    }
                 },
                 {
                     "if": {
@@ -1974,7 +3570,7 @@
                     "then": {
                         "properties": {
                             "constraint": {
-                                "$ref": "#/$defs/unit_constraint"
+                                "$ref": "#/definitions/unit_constraint"
                             }
                         },
                         "required": [
@@ -1995,7 +3591,7 @@
                             "constraints": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/unit_constraint"
+                                    "$ref": "#/definitions/unit_constraint"
                                 },
                                 "minItems": 2,
                                 "maxItems": 5
@@ -2019,7 +3615,7 @@
                             "constraints": {
                                 "type": "array",
                                 "items": {
-                                    "$ref": "#/$defs/unit_constraint"
+                                    "$ref": "#/definitions/unit_constraint"
                                 },
                                 "minItems": 2,
                                 "maxItems": 5
@@ -2029,1038 +3625,98 @@
                             "constraints"
                         ]
                     }
-                }
-            ],
-            "unevaluatedProperties": false
-        },
-        "target_filter": {
-            "type": "object",
-            "properties": {
-                "constraints": {
-                    "type": "array",
-                    "items": {
-                        "type": "object",
+                },
+                {
+                    "if": {
                         "properties": {
                             "constraint_type": {
-                                "type": "string",
-                                "enum": [
-                                    "has_definition",
-                                    "has_ability",
-                                    "has_adjacent_planet_with_ownership",
-                                    "has_antimatter",
-                                    "has_buff",
-                                    "has_missing_hull",
-                                    "has_missing_armor",
-                                    "has_missing_shields",
-                                    "has_missing_antimatter",
-                                    "has_missing_strikecraft",
-                                    "has_mutation",
-                                    "has_orders",
-                                    "has_permission",
-                                    "has_recently_been_damaged",
-                                    "has_recently_fired_weapon",
-                                    "has_build_price",
-                                    "has_health",
-                                    "has_shields",
-                                    "has_weapon",
-                                    "has_experience",
-                                    "has_planet_type",
-                                    "has_ship_role",
-                                    "has_unit_level",
-                                    "weapon_has_target",
-                                    "is_always_a_threat",
-                                    "is_bombing_planet",
-                                    "is_carrier",
-                                    "is_asteroid",
-                                    "is_colonizable_planet",
-                                    "is_culture_provider",
-                                    "is_explored_planet",
-                                    "is_fully_built",
-                                    "is_home_planet",
-                                    "is_unit_factory",
-                                    "is_unit_factory_building_units",
-                                    "is_structure_with_slot_type",
-                                    "is_structure_plate_spin_changing",
-                                    "is_building_structures",
-                                    "is_detected",
-                                    "is_dead_soon",
-                                    "is_friendly",
-                                    "is_in_fleet",
-                                    "is_in_current_gravity_well",
-                                    "is_in_dominant_culture",
-                                    "has_allied_population_amount",
-                                    "has_missing_population_amount",
-                                    "has_minimum_population_amount",
-                                    "is_inner_planet",
-                                    "can_ever_hyperspace",
-                                    "can_ever_move",
-                                    "is_structure_builder",
-                                    "not_self",
-                                    "composite_not",
-                                    "composite_and",
-                                    "composite_or"
-                                ]
+                                "const": "has_corruption_at_or_above_threshold"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "threshold": {
+                                "description": "raw corruption fraction (0-1); used when threshold_index is not set",
+                                "type": "number"
+                            },
+                            "threshold_index": {
+                                "description": "gate on the unit's Nth corruption tier instead of a raw fraction",
+                                "type": "integer"
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "has_hull_above_floor"
+                            }
+                        }
+                    },
+                    "then": {
+                        "properties": {
+                            "floor_percentage": {
+                                "type": "number"
+                            },
+                            "include_crippled_hull_points": {
+                                "description": "default=false",
+                                "type": "boolean"
                             }
                         },
                         "required": [
-                            "constraint_type"
-                        ],
-                        "allOf": [
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_definition"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "unit_definition": {
-                                            "$ref": "#/$defs/unit_definition_ptr"
-                                        }
-                                    },
-                                    "required": [
-                                        "unit_definition"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_ability"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_adjacent_planet_with_ownership"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "max_jump_distance": {
-                                            "description": "how many jumps to consider as adjacent. Must be > 0. Default = 1",
-                                            "type": "integer",
-                                            "minimum": 1
-                                        },
-                                        "targeter_relationship_type": {
-                                            "type": "string",
-                                            "enum": [
-                                                "self",
-                                                "ally",
-                                                "enemy",
-                                                "none"
-                                            ]
-                                        }
-                                    },
-                                    "required": [
-                                        "targeter_relationship_type"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_antimatter"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_buff"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "buff": {
-                                            "type": "string"
-                                        },
-                                        "include_pending_buffs": {
-                                            "description": "default=false",
-                                            "type": "boolean"
-                                        }
-                                    },
-                                    "required": [
-                                        "buff"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_missing_hull"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "amount_missing_threshold": {
-                                            "type": "number"
-                                        },
-                                        "include_crippled_hull_points": {
-                                            "description": "default=false",
-                                            "type": "boolean"
-                                        },
-                                        "percentage_missing_threshold": {
-                                            "type": "number"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_missing_armor"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "amount_missing_threshold": {
-                                            "type": "number"
-                                        },
-                                        "percentage_missing_threshold": {
-                                            "type": "number"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_missing_shields"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "amount_missing_threshold": {
-                                            "type": "number"
-                                        },
-                                        "percentage_missing_threshold": {
-                                            "type": "number"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_missing_antimatter"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "amount_missing_threshold": {
-                                            "type": "number"
-                                        },
-                                        "percentage_missing_threshold": {
-                                            "type": "number"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_missing_strikecraft"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "amount_missing_threshold": {
-                                            "type": "number"
-                                        },
-                                        "percentage_missing_threshold": {
-                                            "type": "number"
-                                        },
-                                        "strikecraft_kind": {
-                                            "type": "string"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_mutation"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "mutation": {
-                                            "type": "string"
-                                        }
-                                    },
-                                    "required": [
-                                        "mutation"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_orders"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_permission"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "permission_type": {
-                                            "$ref": "#/$defs/unit_permission_type"
-                                        }
-                                    },
-                                    "required": [
-                                        "permission_type"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_recently_been_damaged"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_recently_fired_weapon"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "weapon_type": {
-                                            "description": "default=normal",
-                                            "$ref": "#/$defs/weapon_type"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_build_price"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_health"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_shields"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_weapon"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "tag": {
-                                            "$ref": "#/$defs/weapon_tag"
-                                        },
-                                        "weapon_type": {
-                                            "$ref": "#/$defs/weapon_type"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_experience"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_planet_type"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "planet_types": {
-                                            "type": "array",
-                                            "items": {
-                                                "$ref": "#/$defs/planet_type"
-                                            }
-                                        }
-                                    },
-                                    "required": [
-                                        "planet_types"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_ship_role"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "ship_roles": {
-                                            "type": "array",
-                                            "items": {
-                                                "$ref": "#/$defs/ship_role"
-                                            }
-                                        }
-                                    },
-                                    "required": [
-                                        "ship_roles"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_unit_level"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "comparison_type": {
-                                            "type": "string",
-                                            "enum": [
-                                                "less_than",
-                                                "less_than_equal_to",
-                                                "equal_to",
-                                                "equal_to_less_one",
-                                                "greater_than_equal_to",
-                                                "greater_than"
-                                            ]
-                                        },
-                                        "value_source": {
-                                            "type": "string",
-                                            "enum": [
-                                                "constraint_params",
-                                                "internal"
-                                            ]
-                                        }
-                                    },
-                                    "required": [
-                                        "comparison_type",
-                                        "value_source"
-                                    ],
-                                    "if": {
-                                        "properties": {
-                                            "value_source": {
-                                                "const": "internal"
-                                            }
-                                        }
-                                    },
-                                    "then": {
-                                        "properties": {
-                                            "internal_level": {
-                                                "type": "integer"
-                                            }
-                                        },
-                                        "required": [
-                                            "internal_level"
-                                        ]
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "weapon_has_target"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "weapon_type": {
-                                            "type": "string",
-                                            "enum": [
-                                                "normal",
-                                                "planet_bombing"
-                                            ]
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_always_a_threat"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_bombing_planet"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_carrier"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_asteroid"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "asset_type": {
-                                            "$ref": "#/$defs/asset_type"
-                                        }
-                                    },
-                                    "required": [
-                                        "asset_type"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_colonizable_planet"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "ignore_current_ownership": {
-                                            "description": "default=false",
-                                            "type": "boolean"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_culture_provider"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "has_base_culture_rate": {
-                                            "type": "boolean"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_explored_planet"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_fully_built"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_home_planet"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "targeter_relationship_type": {
-                                            "type": "string",
-                                            "enum": [
-                                                "self",
-                                                "ally",
-                                                "enemy",
-                                                "none"
-                                            ]
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_unit_factory"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "must_be_functional": {
-                                            "description": "default=false",
-                                            "type": "boolean"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_unit_factory_building_units"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_structure_with_slot_type"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "slot_type": {
-                                            "$ref": "#/$defs/structure_slot_type"
-                                        }
-                                    },
-                                    "required": [
-                                        "slot_type"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_structure_plate_spin_changing"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_building_structures"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_detected"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_dead_soon"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_friendly"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_in_fleet"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_in_current_gravity_well"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_in_dominant_culture"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "dominant_culture_player_relationship": {
-                                            "description": "relationship between targeter player and culture player",
-                                            "type": "string",
-                                            "enum": [
-                                                "self",
-                                                "ally",
-                                                "enemy",
-                                                "none"
-                                            ]
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_allied_population_amount"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "percentage_of_current_pop": {
-                                            "type": "number"
-                                        },
-                                        "real_population_number": {
-                                            "type": "integer"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_missing_population_amount"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "missing_population_percent_of_maximum": {
-                                            "type": "number"
-                                        },
-                                        "real_missing_population": {
-                                            "type": "integer"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "has_minimum_population_amount"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "minimum_population_percent_of_maximum": {
-                                            "type": "number"
-                                        },
-                                        "real_minimum_population": {
-                                            "type": "integer"
-                                        }
-                                    }
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_inner_planet"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "can_ever_hyperspace"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "can_ever_move"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "is_structure_builder"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "not_self"
-                                        }
-                                    }
-                                },
-                                "then": {}
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "composite_not"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "constraint": {
-                                            "$ref": "#/$defs/unit_constraint"
-                                        }
-                                    },
-                                    "required": [
-                                        "constraint"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "composite_and"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "constraints": {
-                                            "type": "array",
-                                            "items": {
-                                                "$ref": "#/$defs/unit_constraint"
-                                            },
-                                            "minItems": 2,
-                                            "maxItems": 5
-                                        }
-                                    },
-                                    "required": [
-                                        "constraints"
-                                    ]
-                                }
-                            },
-                            {
-                                "if": {
-                                    "properties": {
-                                        "constraint_type": {
-                                            "const": "composite_or"
-                                        }
-                                    }
-                                },
-                                "then": {
-                                    "properties": {
-                                        "constraints": {
-                                            "type": "array",
-                                            "items": {
-                                                "$ref": "#/$defs/unit_constraint"
-                                            },
-                                            "minItems": 2,
-                                            "maxItems": 5
-                                        }
-                                    },
-                                    "required": [
-                                        "constraints"
-                                    ]
-                                }
+                            "floor_percentage"
+                        ]
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "can_purge_corruption"
                             }
-                        ],
-                        "unevaluatedProperties": false
-                    }
-                },
-                "exemptions": {
-                    "type": "array",
-                    "items": {
-                        "type": "string",
-                        "enum": [
-                            "is_dead",
-                            "is_fully_unbuilt",
-                            "is_not_explored",
-                            "is_in_phase_space"
-                        ]
-                    }
-                },
-                "ownerships": {
-                    "type": "array",
-                    "items": {
-                        "type": "string",
-                        "enum": [
-                            "none",
-                            "self",
-                            "ally",
-                            "friendly",
-                            "enemy"
-                        ]
-                    }
-                },
-                "respect_can_be_targeted_permissions": {
-                    "description": "default=true",
-                    "type": "boolean"
-                },
-                "unit_definitions": {
-                    "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/unit_definition_ptr"
-                    }
-                },
-                "unit_types": {
-                    "type": "array",
-                    "items": {
-                        "$ref": "#/$defs/target_filter_unit_type"
+                        }
                     },
-                    "maxItems": 18
+                    "then": {
+                        "properties": {
+                            "minimum_purge_amount": {
+                                "description": "default=0",
+                                "type": "number"
+                            },
+                            "value_source": {
+                                "description": "default=internal. constraint_params reads minimum_purge_amount_for_can_purge_corruption_constraint_value from the ability's unit_constraint_params.",
+                                "type": "string",
+                                "enum": [
+                                    "constraint_params",
+                                    "internal"
+                                ]
+                            }
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "is_berserk_vulnerable"
+                            }
+                        }
+                    },
+                    "then": {}
+                },
+                {
+                    "if": {
+                        "properties": {
+                            "constraint_type": {
+                                "const": "target_gravity_well_has_available_unit_limit"
+                            }
+                        }
+                    },
+                    "then": {}
                 }
-            },
-            "required": [
-                "ownerships"
             ],
             "unevaluatedProperties": false
-        },
-        "target_filter_unit_type": {
-            "type": "string",
-            "enum": [
-                "strikecraft",
-                "corvette",
-                "frigate",
-                "cruiser",
-                "capital_ship",
-                "titan",
-                "structure",
-                "starbase",
-                "planet",
-                "star",
-                "gravity_well",
-                "phase_lane",
-                "asteroid",
-                "torpedo",
-                "cannon_shell",
-                "loot",
-                "debris",
-                "untargetable"
-            ]
         },
         "unit_definition_ptr": {
             "type": "string"
@@ -3095,7 +3751,15 @@
                 "can_have_any_strikecraft_launched",
                 "can_update_unit_production",
                 "can_create_retargeting_torpedoes",
-                "can_update_unit_item_build_progress"
+                "can_update_unit_item_build_progress",
+                "can_scuttle",
+                "can_have_antimatter_restored",
+                "can_passively_regenerate_antimatter",
+                "is_loot_collector",
+                "can_have_corruption_purged",
+                "can_passively_decay_corruption",
+                "can_shields_absorb_damage",
+                "can_auto_acquire_weapon_targets"
             ]
         },
         "weapon_type": {

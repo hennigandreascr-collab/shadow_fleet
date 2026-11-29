@@ -13,6 +13,8 @@
     "trader_constructor_cruiser_description": "Yapıların inşasından ve yakındaki gezegenin savunmasından sorumlu güçlü bir kruvazör.",
     "trader_civil_bunker.name": "Sivil Sığınak",
     "trader_civil_bunker.description": "Yakındaki gezegenin nüfusunu koruyan geçici bir savunma sığınağı.",
+    "shadow_unlock_build_constructor_research_subject_name": "Sivil Seferberlik",
+    "shadow_unlock_build_constructor_research_subject_name_uppercase": "SİVİL SEFERBERLİK",
 
     "end": "Das Ende"
 }

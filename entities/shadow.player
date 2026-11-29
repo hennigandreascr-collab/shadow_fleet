@@ -1097,6 +1097,7 @@
             "trader_enemy_culture_suppression",
             "trader_wormhole_travel",
             "trader_unlock_commodity_exchange_unit_item",
+            "shadow_unlock_build_constructor",
             "trader_unlock_population_growth_ability"
         ],
         "faction_research_subjects": [

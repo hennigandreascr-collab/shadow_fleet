@@ -13,6 +13,8 @@
     "trader_constructor_cruiser_description": "Nagy erejű cirkáló, amely építmények létrehozására és a közeli bolygó védelmére szolgál.",
     "trader_civil_bunker.name": "Civil bunker",
     "trader_civil_bunker.description": "Ideiglenes védelmi bunker, amely megóvja a közeli bolygó lakosságát.",
+    "shadow_unlock_build_constructor_research_subject_name": "Polgári mozgósítás",
+    "shadow_unlock_build_constructor_research_subject_name_uppercase": "POLGÁRI MOZGÓSÍTÁS",
 
     "end": "Vége"
 }
