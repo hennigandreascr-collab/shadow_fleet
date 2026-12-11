@@ -1,5 +1,5 @@
 {
-    "version": 0,
+    "version": 2,
     "spatial":
     {
         "radius": 435.347107,
@@ -356,6 +356,11 @@
         "corruption_decay_rate": 25.0,
         "corruption_decay_delay_duration_after_gain": 60.0
     },
+    "antimatter":
+    {
+        "max_antimatter": 0.0,
+        "antimatter_restore_rate": 0.0
+    },
     "build":
     {
         "build_time": 75.0,
@@ -375,6 +380,15 @@
     ],
     "is_loot_collector": true,
     "capture_points": 2,
+    "abilities": [
+    {
+        "abilities": [
+            "shadow_battle_cruiser_experimental_beam",
+            "shadow_battle_cruiser_fusillade",
+            "shadow_battle_cruiser_adaptive_force_field",
+            "shadow_battle_cruiser_finest_hour"
+        ]
+    }],
     "ship_roles": [
         "attack_ship",
         "bomb_planet"

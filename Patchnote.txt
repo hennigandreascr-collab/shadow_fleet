@@ -1,3 +1,19 @@
+Found errors for C:\Users\a_hen\AppData\Local\sins2\mods\shadow_fleet\entities\shadow_battle_cruiser_finest_hour.ability
+
+- shadow_battle_cruiser_finest_hour : 
+trader_battle_capital_ship_finest_hour_on_self : 
+buff_unit_modifier_id 'antimatter_restore_rate' 
+is not declared in action_data_source 'shadow_battle_cruiser_finest_hour' buff_unit_modifiers
+- shadow_battle_cruiser_finest_hour : trader_battle_capital_ship_finest_hour_on_self : buff_unit_modifier_id 'antimatter_restore_rate' is not declared in action_data_source 'shadow_battle_cruiser_finest_hour' buff_unit_modifiers
+
+shadow_battle_cruiser_finest_hour
+
+shadow_battle_cruiser_experimental_beam.ability
+shadow_battle_cruiser_experimental_beam.action_data_source
+shadow_battle_cruiser_experimental_beam_on_self.buff
+
+version=2.20.0 (333)
+log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_25824.txt
 version=2.1.2 (320)
 
 
