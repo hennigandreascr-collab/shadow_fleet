@@ -15,5 +15,12 @@
     "trader_civil_bunker.description": "Ein provisorischer Verteidigungsbunker, der die Bevölkerung des naheliegenden Planeten abschirmt.",
     "shadow_unlock_build_constructor_research_subject_name": "Zivile Mobilisierung",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "ZIVILE MOBILISIERUNG",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name" : "erweiterte Bereitschaft",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "ERWEITERTE BEREITSCHAFT",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name" : "starke Bereitschaft",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "STARKE BEREITSCHAFT",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name" : "extreme Bereitschaft",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EXTREME BEREITSCHAFT",
+
     "end": "Das Ende"
 }

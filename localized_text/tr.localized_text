@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "Yakındaki gezegenin nüfusunu koruyan geçici bir savunma sığınağı.",
     "shadow_unlock_build_constructor_research_subject_name": "Sivil Seferberlik",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "SİVİL SEFERBERLİK",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "Gelişmiş Hazırlık",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "GELİŞMİŞ HAZIRLIK",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "Güçlü Hazırlık",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "GÜÇLÜ HAZIRLIK",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Ekstrem Hazırlık",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EKSTREM HAZIRLIK",
 
     "end": "Das Ende"
 }

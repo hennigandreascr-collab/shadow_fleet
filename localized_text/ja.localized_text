@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "近隣惑星の住民を守るための仮設防衛バンカー。",
     "shadow_unlock_build_constructor_research_subject_name": "市民動員",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "市民動員",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "高度な準備態勢",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "高度な準備態勢",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "強化準備態勢",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "強化準備態勢",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "究極の準備態勢",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "究極の準備態勢",
 
     "end": "終了"
 }

@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "บังเกอร์ป้องกันชั่วคราวที่คุ้มครองประชากรของดาวเคราะห์ใกล้เคียง",
     "shadow_unlock_build_constructor_research_subject_name": "การระดมพลพลเรือน",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "การระดมพลพลเรือน",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "ความพร้อมขั้นสูง",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "ความพร้อมขั้นสูง",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "ความพร้อมขั้นเข้มแข็ง",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "ความพร้อมขั้นเข้มแข็ง",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "ความพร้อมขั้นสุดขีด",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "ความพร้อมขั้นสุดขีด",
 
     "end": "สิ้นสุด"
 }

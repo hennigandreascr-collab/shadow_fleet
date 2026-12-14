@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "Um bunker de defesa improvisado que protege a população do planeta próximo.",
     "shadow_unlock_build_constructor_research_subject_name": "Mobilização Civil",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "MOBILIZAÇÃO CIVIL",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "Prontidão avançada",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "PRONTIDÃO AVANÇADA",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "Prontidão reforçada",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "PRONTIDÃO REFORÇADA",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Prontidão extrema",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PRONTIDÃO EXTREMA",
 
     "end": "Fim"
 }

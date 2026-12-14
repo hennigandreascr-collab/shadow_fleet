@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "Un búnker de defensa provisional que protege a la población del planeta cercano.",
     "shadow_unlock_build_constructor_research_subject_name": "Movilización civil",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "MOVILIZACIÓN CIVIL",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "Preparación avanzada",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "PREPARACIÓN AVANZADA",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "Preparación reforzada",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "PREPARACIÓN REFORZADA",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Preparación extrema",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PREPARACIÓN EXTREMA",
 
     "end": "El Fin"
 }

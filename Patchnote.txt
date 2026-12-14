@@ -1,3 +1,38 @@
+2.1.4
+Found errors for C:\Users\a_hen\AppData\Local\sins2\mods\shadow_fleet\entities\shadow.player
+
+- Overlapping field_coord found. 'dlc3_trader_shroud_reduction_0' and 'shadow_upgrade_build_constructor_count_2' both use 3, 9.
+- research_subject(trader_unlock_culture_ship_max_linear_speed_bonus.research_subject) not found in player(shadow)
+- research_subject(trader_upgrade_culture_ship_max_linear_speed_bonus.research_subject) not found in player(shadow)
+
+Found errors for C:\Users\a_hen\AppData\Local\sins2\mods\shadow_fleet\entities\shadow.player
+
+- Overlapping field_coord found. 'dlc3_trader_shroud_reduction_0' and 'shadow_upgrade_build_constructor_count_2' both use 3, 9.
+
+
+
+
+version=2.20.0 (333)
+log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_18940.txt
+
+
+
+version=2.20.0 (333)
+log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_18940.txt
+
+
+"structure_builder_count"
++
+shadow_upgrade_build_constructor_count_0
+shadow_upgrade_build_constructor_count_1
+shadow_upgrade_build_constructor_count_2
+
+-
+trader_unlock_culture_ship_max_linear_speed_bonus
+trader_upgrade_culture_ship_max_linear_speed_bonus
+trader_defense_structure_culture_resistance
+
+
 Found errors for C:\Users\a_hen\AppData\Local\sins2\mods\shadow_fleet\entities\shadow_battle_cruiser_finest_hour.ability
 
 - shadow_battle_cruiser_finest_hour : 

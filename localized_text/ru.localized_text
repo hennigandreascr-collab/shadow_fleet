@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "Временный оборонительный бункер, защищающий население ближайшей планеты.",
     "shadow_unlock_build_constructor_research_subject_name": "Гражданская мобилизация",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "ГРАЖДАНСКАЯ МОБИЛИЗАЦИЯ",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "Повышенная готовность",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "ПОВЫШЕННАЯ ГОТОВНОСТЬ",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "Сильная готовность",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "СИЛЬНАЯ ГОТОВНОСТЬ",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Экстремальная готовность",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "ЭКСТРЕМАЛЬНАЯ ГОТОВНОСТЬ",
 
     "end": "Конец"
 }

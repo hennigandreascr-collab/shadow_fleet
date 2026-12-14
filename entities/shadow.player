@@ -901,7 +901,6 @@
             "trader_counter_deployment",
             "trader_culture_rate_0",
             "trader_culture_rate_1",
-            "trader_defense_structure_culture_resistance",
             "trader_find_npc_explore",
             "trader_fortification_specialist",
             "trader_garrison_max_supply",
@@ -978,7 +977,6 @@
             "trader_unlock_crystal_synthesizer_unit_item",
             "trader_unlock_crystalline_biosphere",
             "trader_unlock_culture_center",
-            "trader_unlock_culture_ship_max_linear_speed_bonus",
             "trader_unlock_culture_unit_factory_production_penalty",
             "trader_unlock_deploy_starbase_unit_item",
             "trader_unlock_desert_biosphere",
@@ -1069,7 +1067,6 @@
             "trader_upgrade_consumables_1",
             "trader_upgrade_crystalline_biosphere",
             "trader_upgrade_crystalline_biosphere_credit_rate",
-            "trader_upgrade_culture_ship_max_linear_speed_bonus",
             "trader_upgrade_desert_biosphere",
             "trader_upgrade_experience_gain_0",
             "trader_upgrade_experience_gain_1",
@@ -1098,6 +1095,9 @@
             "trader_wormhole_travel",
             "trader_unlock_commodity_exchange_unit_item",
             "shadow_unlock_build_constructor",
+            "shadow_upgrade_build_constructor_count_0",
+            "shadow_upgrade_build_constructor_count_1",
+            "shadow_upgrade_build_constructor_count_2", 
             "trader_unlock_population_growth_ability"
         ],
         "faction_research_subjects": [
@@ -5191,24 +5191,6 @@
                 ["trader_improve_culture_propagation"]
             ],
             "propagation_rate_scalar": -1.0
-        }],
-        "friendly_unit_modifiers": [
-        {
-            "modifier_type": "max_linear_speed",
-            "value_behavior": "scalar",
-            "values": [
-            {
-                "value": 0.05,
-                "prerequisites": [
-                    ["trader_unlock_culture_ship_max_linear_speed_bonus"]
-                ]
-            },
-            {
-                "value": 0.15,
-                "prerequisites": [
-                    ["trader_upgrade_culture_ship_max_linear_speed_bonus"]
-                ]
-            }]
         }],
         "enemy_planet_modifiers": [
         {

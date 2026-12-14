@@ -1,5 +1,8 @@
 {
     "ids": [
-        "shadow_unlock_build_constructor"
+        "shadow_unlock_build_constructor",
+        "shadow_upgrade_build_constructor_count_0",
+        "shadow_upgrade_build_constructor_count_1",
+        "shadow_upgrade_build_constructor_count_2"
     ]
 }

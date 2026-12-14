@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "인근 행성의 주민들을 보호하는 임시 방어 벙커입니다.",
     "shadow_unlock_build_constructor_research_subject_name": "민간 동원",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "민간 동원",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "향상된 대비 태세",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "향상된 대비 태세",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "강화된 대비 태세",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "강화된 대비 태세",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "극한 대비 태세",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "극한 대비 태세",
 
     "end": "끝"
 }

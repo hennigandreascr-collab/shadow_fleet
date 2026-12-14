@@ -3,13 +3,13 @@
     "domain": "civilian",
     "tier": 0,
     "field": "civilian_policy",
-    "field_coord": [0, 3],
+    "field_coord": [0, 7],
     "research_time": 75.0,
     "price":
     {
-        "credits": 450.0,
-        "metal": 50.0,
-        "crystal": 75.0
+        "credits": 400.0,
+        "metal": 25.0,
+        "crystal": 50.0
     },
     "name": "shadow_unlock_build_constructor_research_subject_name",
     "name_uppercase": "shadow_unlock_build_constructor_research_subject_name_uppercase",

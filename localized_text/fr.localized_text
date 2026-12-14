@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "Un bunker défensif provisoire qui protège la population de la planète voisine.",
     "shadow_unlock_build_constructor_research_subject_name": "Mobilisation civile",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "MOBILISATION CIVILE",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "Préparation avancée",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "PRÉPARATION AVANCÉE",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "Préparation renforcée",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "PRÉPARATION RENFORCÉE",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Préparation extrême",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PRÉPARATION EXTRÊME",
 
     "end": "La Fin"
 }

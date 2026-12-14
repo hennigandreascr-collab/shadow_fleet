@@ -15,6 +15,12 @@
     "trader_civil_bunker.description": "Ideiglenes védelmi bunker, amely megóvja a közeli bolygó lakosságát.",
     "shadow_unlock_build_constructor_research_subject_name": "Polgári mozgósítás",
     "shadow_unlock_build_constructor_research_subject_name_uppercase": "POLGÁRI MOZGÓSÍTÁS",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name": "Fejlett készültség",
+    "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "FEJLETT KÉSZÜLTSÉG",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name": "Erős készültség",
+    "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "ERŐS KÉSZÜLTSÉG",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Extrém készültség",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EXTRÉM KÉSZÜLTSÉG",
 
     "end": "Vége"
 }
