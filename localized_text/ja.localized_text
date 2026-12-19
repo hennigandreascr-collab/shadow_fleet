@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "高度な準備態勢",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "強化準備態勢",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "強化準備態勢",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "究極の準備態勢",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "究極の準備態勢",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "熱心な準備態勢",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "熱心な準備態勢",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "究極の準備態勢",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "究極の準備態勢",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "完全な準備態勢",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "完全な準備態勢",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "絶対的な準備態勢",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "絶対的な準備態勢",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "環極地バンカー",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "環極地バンカー",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "惑星で通常使用されていない区域に、隠蔽性の高いバンカーを建設し、惑星の防衛力を向上させます。",
 
     "end": "終了"
 }

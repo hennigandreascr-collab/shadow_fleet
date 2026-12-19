@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "FEJLETT KÉSZÜLTSÉG",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Erős készültség",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "ERŐS KÉSZÜLTSÉG",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Extrém készültség",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EXTRÉM KÉSZÜLTSÉG",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Lelkes készültség",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "LELKES KÉSZÜLTSÉG",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Extrém készültség",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "EXTRÉM KÉSZÜLTSÉG",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Teljes készültség",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "TELJES KÉSZÜLTSÉG",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Abszolút készültség",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "ABSZOLÚT KÉSZÜLTSÉG",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Circumpoláris bunkerek",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "CIRCUMPOLÁRIS BUNKEREK",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "A bolygó általában kihasználatlan területein jól rejtett bunkereket építenek, amelyek javítják a bolygó védelmét.",
 
     "end": "Vége"
 }

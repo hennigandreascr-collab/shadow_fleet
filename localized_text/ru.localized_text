@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "ПОВЫШЕННАЯ ГОТОВНОСТЬ",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Сильная готовность",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "СИЛЬНАЯ ГОТОВНОСТЬ",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Экстремальная готовность",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "ЭКСТРЕМАЛЬНАЯ ГОТОВНОСТЬ",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Рьяная готовность",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "РЬЯНАЯ ГОТОВНОСТЬ",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Экстремальная готовность",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "ЭКСТРЕМАЛЬНАЯ ГОТОВНОСТЬ",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Полная готовность",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "ПОЛНАЯ ГОТОВНОСТЬ",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Абсолютная готовность",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "АБСОЛЮТНАЯ ГОТОВНОСТЬ",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Приполярные бункеры",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "ПРИПОЛЯРНЫЕ БУНКЕРЫ",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "В обычно неиспользуемых районах планеты строятся хорошо замаскированные бункеры, укрепляющие её оборону.",
 
     "end": "Конец"
 }

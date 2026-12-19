@@ -19,8 +19,17 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "ERWEITERTE BEREITSCHAFT",
     "shadow_upgrade_build_constructor_count_1_research_subject_name" : "starke Bereitschaft",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "STARKE BEREITSCHAFT",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name" : "extreme Bereitschaft",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EXTREME BEREITSCHAFT",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name" : "eifrige Bereitschaft",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EIFRIGE BEREITSCHAFT",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name" : "extreme Bereitschaft",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "EXTREME BEREITSCHAFT",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "totale Bereitschaft",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "TOTALE BEREITSCHAFT",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "absolute Bereitschaft",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "ABSOLUTE BEREITSCHAFT",
 
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Zirkum polare Bunker",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "ZIRKUM POLARE BUNKER",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "In normalerweise ungenutzten Gebieten des Planeten werden gut getarten Bunker errichtet, die die Verteidigung des Planeten verbessern.",
     "end": "Das Ende"
 }

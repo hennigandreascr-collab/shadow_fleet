@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "ZAAWANSOWANA GOTOWOŚĆ",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Silna gotowość",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "SILNA GOTOWOŚĆ",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Ekstremalna gotowość",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EKSTREMALNA GOTOWOŚĆ",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Gorliwa gotowość",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "GORLIWA GOTOWOŚĆ",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Ekstremalna gotowość",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "EKSTREMALNA GOTOWOŚĆ",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Całkowita gotowość",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "CAŁKOWITA GOTOWOŚĆ",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Absolutna gotowość",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "ABSOLUTNA GOTOWOŚĆ",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Bunkry okołobiegunowe",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BUNKRY OKOŁOBIEGUNOWE",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "W zwykle niewykorzystywanych rejonach planety budowane są dobrze zamaskowane bunkry, wzmacniające jej obronę.",
 
     "end": "Koniec"
 }

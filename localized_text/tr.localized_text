@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "GELİŞMİŞ HAZIRLIK",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Güçlü Hazırlık",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "GÜÇLÜ HAZIRLIK",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Ekstrem Hazırlık",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EKSTREM HAZIRLIK",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Gayretli Hazırlık",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "GAYRETLİ HAZIRLIK",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Ekstrem Hazırlık",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "EKSTREM HAZIRLIK",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Tam Hazırlık",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "TAM HAZIRLIK",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Mutlak Hazırlık",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "MUTLAK HAZIRLIK",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Kutup Çevresi Sığınakları",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "KUTUP ÇEVRESİ SIĞINAKLARI",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Gezegenin normalde kullanılmayan bölgelerinde iyi gizlenmiş sığınaklar inşa edilerek gezegenin savunması artırılır.",
 
     "end": "Das Ende"
 }

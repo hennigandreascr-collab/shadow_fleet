@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "PRÉPARATION AVANCÉE",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Préparation renforcée",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "PRÉPARATION RENFORCÉE",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Préparation extrême",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PRÉPARATION EXTRÊME",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Préparation zélée",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PRÉPARATION ZÉLÉE",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Préparation extrême",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "PRÉPARATION EXTRÊME",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Préparation totale",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "PRÉPARATION TOTALE",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Préparation absolue",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "PRÉPARATION ABSOLUE",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Bunkers circumpolaires",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BUNKERS CIRCUMPOLAIRES",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Dans les zones normalement inutilisées de la planète, des bunkers bien camouflés sont construits pour améliorer la défense planétaire.",
 
     "end": "La Fin"
 }

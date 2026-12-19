@@ -1097,7 +1097,11 @@
             "shadow_unlock_build_constructor",
             "shadow_upgrade_build_constructor_count_0",
             "shadow_upgrade_build_constructor_count_1",
-            "shadow_upgrade_build_constructor_count_2", 
+            "shadow_upgrade_build_constructor_count_2",
+            "shadow_upgrade_build_constructor_count_2a",
+            "shadow_upgrade_build_constructor_count_3",
+            "shadow_upgrade_build_constructor_count_4",
+            "shadow_upgrade_command_bunker_unit_item", 
             "trader_unlock_population_growth_ability"
         ],
         "faction_research_subjects": [
@@ -1214,7 +1218,7 @@
         "trader_media_conglomerate",
         "trader_regional_government_office",
         "trader_civil_bunker",        
-        "trader_command_bunker",
+        "shadow_command_bunker",
         "trader_munitions_plant",
         "trader_industrial_complex",
         "trader_auxiliary_supply_depot",

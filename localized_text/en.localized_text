@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "ADVANCED READINESS",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Strong Readiness",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "STRONG READINESS",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Extreme Readiness",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EXTREME READINESS",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Eager Readiness",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "EAGER READINESS",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Extreme Readiness",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "EXTREME READINESS",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Total Readiness",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "TOTAL READINESS",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Absolute Readiness",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "ABSOLUTE READINESS",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Circumpolar Bunkers",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "CIRCUMPOLAR BUNKERS",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Well-concealed bunkers are constructed in normally unused areas of the planet, improving the planet's defenses.",
 
    "end": "The End"
 }

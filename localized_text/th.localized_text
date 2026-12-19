@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "ความพร้อมขั้นสูง",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "ความพร้อมขั้นเข้มแข็ง",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "ความพร้อมขั้นเข้มแข็ง",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "ความพร้อมขั้นสุดขีด",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "ความพร้อมขั้นสุดขีด",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "ความพร้อมอย่างกระตือรือร้น",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "ความพร้อมอย่างกระตือรือร้น",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "ความพร้อมขั้นสุดขีด",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "ความพร้อมขั้นสุดขีด",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "ความพร้อมอย่างสมบูรณ์",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "ความพร้อมอย่างสมบูรณ์",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "ความพร้อมอย่างแน่นอน",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "ความพร้อมอย่างแน่นอน",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "บังเกอร์รอบขั้วโลก",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "บังเกอร์รอบขั้วโลก",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "ในพื้นที่ที่ดาวเคราะห์ไม่เคยใช้งาน จะมีการสร้างบังเกอร์ที่พรางตัวไว้อย่างดีเพื่อเพิ่มการป้องกันของดาวเคราะห์",
 
     "end": "สิ้นสุด"
 }

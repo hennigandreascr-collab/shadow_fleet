@@ -1,6 +1,7 @@
 {
     "ids": [
         "trader_civil_bunker",
+        "shadow_command_bunker",
         "shadow_self_destruct"
     ]
 }

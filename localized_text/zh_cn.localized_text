@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "高级准备状态",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "强化准备状态",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "强化准备状态",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "极限准备状态",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "极限准备状态",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "热切准备状态",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "热切准备状态",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "极限准备状态",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "极限准备状态",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "全面准备状态",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "全面准备状态",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "绝对准备状态",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "绝对准备状态",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "环极地掩体",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "环极地掩体",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "在行星通常未使用的区域建造隐蔽良好的掩体，以加强行星防御。",
 
     "end": "结束"
 }

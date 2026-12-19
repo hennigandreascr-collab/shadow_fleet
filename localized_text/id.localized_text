@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "KESIAPSIAGAAN LANJUTAN",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Kesiapsiagaan kuat",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "KESIAPSIAGAAN KUAT",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Kesiapsiagaan ekstrim",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "KESIAPSIAGAAN EKSTRIM",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Kesiapsiagaan bersemangat",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "KESIAPSIAGAAN BERSEMANGAT",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Kesiapsiagaan ekstrim",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "KESIAPSIAGAAN EKSTRIM",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Kesiapsiagaan total",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "KESIAPSIAGAAN TOTAL",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Kesiapsiagaan mutlak",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "KESIAPSIAGAAN MUTLAK",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Bunker sirkumpolar",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BUNKER SIRKUMPOLAR",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Di area planet yang biasanya tidak digunakan dibangun bunker yang disamarkan dengan baik untuk meningkatkan pertahanan planet.",
 
     "end": "Selesai"
 }

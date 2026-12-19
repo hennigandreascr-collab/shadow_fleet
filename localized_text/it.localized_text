@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "PRONTEZZA AVANZATA",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Prontezza elevata",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "PRONTEZZA ELEVATA",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Prontezza estrema",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PRONTEZZA ESTREMA",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Prontezza fervente",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PRONTEZZA FERVENTE",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Prontezza estrema",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "PRONTEZZA ESTREMA",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Prontezza totale",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "PRONTEZZA TOTALE",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Prontezza assoluta",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "PRONTEZZA ASSOLUTA",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Bunker circumpolari",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BUNKER CIRCUMPOLARI",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Nelle zone normalmente inutilizzate del pianeta vengono costruiti bunker ben mimetizzati, migliorando le difese planetarie.",
 
     "end": "Fine"
 }

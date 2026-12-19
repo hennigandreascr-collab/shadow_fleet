@@ -3,6 +3,10 @@
         "shadow_unlock_build_constructor",
         "shadow_upgrade_build_constructor_count_0",
         "shadow_upgrade_build_constructor_count_1",
-        "shadow_upgrade_build_constructor_count_2"
+        "shadow_upgrade_build_constructor_count_2",
+        "shadow_upgrade_build_constructor_count_2a",
+        "shadow_upgrade_build_constructor_count_3",
+        "shadow_upgrade_build_constructor_count_4",
+        "shadow_upgrade_command_bunker_unit_item"
     ]
 }

@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "PRONTIDÃO AVANÇADA",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Prontidão reforçada",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "PRONTIDÃO REFORÇADA",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Prontidão extrema",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PRONTIDÃO EXTREMA",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Prontidão zelosa",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PRONTIDÃO ZELOSA",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Prontidão extrema",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "PRONTIDÃO EXTREMA",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Prontidão total",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "PRONTIDÃO TOTAL",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Prontidão absoluta",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "PRONTIDÃO ABSOLUTA",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Bunkers circumpolares",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BUNKERS CIRCUMPOLARES",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Em áreas normalmente não utilizadas do planeta são construídos bunkers bem camuflados, aprimorando as defesas planetárias.",
 
     "end": "Fim"
 }

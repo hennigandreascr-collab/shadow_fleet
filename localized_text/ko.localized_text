@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "향상된 대비 태세",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "강화된 대비 태세",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "강화된 대비 태세",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "극한 대비 태세",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "극한 대비 태세",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "적극적 대비 태세",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "적극적 대비 태세",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "극한 대비 태세",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "극한 대비 태세",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "총체적 대비 태세",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "총체적 대비 태세",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "절대적 대비 태세",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "절대적 대비 태세",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "극지 방어 벙커",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "극지 방어 벙커",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "행성에서 일반적으로 사용되지 않는 지역에 은폐가 뛰어난 벙커를 건설하여 행성 방어력을 향상시킵니다.",
 
     "end": "끝"
 }

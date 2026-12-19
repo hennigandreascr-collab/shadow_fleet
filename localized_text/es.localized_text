@@ -19,8 +19,18 @@
     "shadow_upgrade_build_constructor_count_0_research_subject_name_uppercase": "PREPARACIÓN AVANZADA",
     "shadow_upgrade_build_constructor_count_1_research_subject_name": "Preparación reforzada",
     "shadow_upgrade_build_constructor_count_1_research_subject_name_uppercase": "PREPARACIÓN REFORZADA",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Preparación extrema",
-    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PREPARACIÓN EXTREMA",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name": "Preparación entusiasta",
+    "shadow_upgrade_build_constructor_count_2_research_subject_name_uppercase": "PREPARACIÓN ENTUSIASTA",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name": "Preparación extrema",
+    "shadow_upgrade_build_constructor_count_2a_research_subject_name_uppercase": "PREPARACIÓN EXTREMA",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name": "Preparación total",
+    "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "PREPARACIÓN TOTAL",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name": "Preparación absoluta",
+    "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "PREPARACIÓN ABSOLUTA",
+
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Búnkeres circumpolares",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BÚNKERES CIRCUMPOLARES",
+    "shadow_upgrade_command_bunker_unit_item_research_subject_description": "En zonas normalmente no utilizadas del planeta se construyen búnkeres bien camuflados que mejoran las defensas planetarias.",
 
     "end": "El Fin"
 }

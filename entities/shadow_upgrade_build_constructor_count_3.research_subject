@@ -1,0 +1,35 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_policy",
+    "field_coord": [7,8],
+    "research_time": 420.0,
+    "price":
+    {
+        "credits": 1750.0,
+        "metal": 325.0,
+        "crystal": 550.0
+    },
+    "exotic_price": [
+    {
+        "exotic_type": "economic",
+        "count": 2
+    }],
+    "prerequisites": [
+        ["shadow_upgrade_build_constructor_count_2a"]
+    ],
+    "planet_modifiers": [
+    {
+        "modifier_type": "structure_builder_count",
+        "value_behavior": "additive",
+        "value": 25.0
+    }],
+    "name": "shadow_upgrade_build_constructor_count_3_research_subject_name",
+    "name_uppercase": "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase",
+    "hud_icon": "trader_capital_ship_starting_level_1_research_subject_hud_icon",
+    "tooltip_picture": "trader_capital_ship_starting_level_1_research_subject_tooltip_picture",
+    "extra_text_filter_strings": [
+        "research_text_filter_faction",
+        "research_text_filter_rebel"]
+}

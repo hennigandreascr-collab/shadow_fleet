@@ -1,25 +1,7 @@
 2.1.4
-Found errors for C:\Users\a_hen\AppData\Local\sins2\mods\shadow_fleet\entities\shadow.player
 
-- Overlapping field_coord found. 'dlc3_trader_shroud_reduction_0' and 'shadow_upgrade_build_constructor_count_2' both use 3, 9.
-- research_subject(trader_unlock_culture_ship_max_linear_speed_bonus.research_subject) not found in player(shadow)
-- research_subject(trader_upgrade_culture_ship_max_linear_speed_bonus.research_subject) not found in player(shadow)
-
-Found errors for C:\Users\a_hen\AppData\Local\sins2\mods\shadow_fleet\entities\shadow.player
-
-- Overlapping field_coord found. 'dlc3_trader_shroud_reduction_0' and 'shadow_upgrade_build_constructor_count_2' both use 3, 9.
-
-
-
-
-version=2.20.0 (333)
-log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_18940.txt
-
-
-
-version=2.20.0 (333)
-log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_18940.txt
-
+shadow_command_bunker.unit_item
+shadow_upgrade_command_bunker_unit_item.research_subject
 
 "structure_builder_count"
 +

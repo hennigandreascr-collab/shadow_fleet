@@ -85,11 +85,9 @@
         "selection_priority": 400,
         "selection_group_unit_type": "combat_ship",
         "can_move": true,
-        "can_rotate": true,
         "can_attack": true,
-        "can_show_max_weapon_range_in_tactical_view": true,
         "can_show_distance_to_plane_line": true,
-        "bar_size": "large"
+        "can_rotate": true
     },
     "weapons":
     {
@@ -354,12 +352,13 @@
     {
         "max_corruption": 3000.0,
         "corruption_decay_rate": 25.0,
-        "corruption_decay_delay_duration_after_gain": 60.0
-    },
-    "antimatter":
-    {
-        "max_antimatter": 0.0,
-        "antimatter_restore_rate": 0.0
+        "corruption_decay_delay_duration_after_gain": 60.0,
+        "corruption_thresholds": [0.1, 0.5, 0.9],
+        "negative_corruption_buffs": [
+            "trader_ship_corruption_penalty_mild",
+            "trader_ship_corruption_penalty_moderate",
+            "trader_ship_corruption_penalty_extreme"
+        ]
     },
     "build":
     {
@@ -378,8 +377,6 @@
     "tags": [
         "cruiser"
     ],
-    "is_loot_collector": true,
-    "capture_points": 2,
     "abilities": [
     {
         "abilities": [
@@ -398,6 +395,6 @@
         "skins": [
             "shadow_battle_cruiser"]
     }],
-    "action_effect_size": "medium_unit",
-    "can_join_fleet": true
+    "can_join_fleet": true,
+    "action_effect_size": "medium_unit"
 }
