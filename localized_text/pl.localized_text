@@ -11,6 +11,8 @@
     "shadow_battle_cruiser_description": "Pancernik KOL bez umiejętności, zdobywania doświadczenia ani ulepszeń okrętu, niewymagający egzotycznych zasobów.",
     "trader_constructor_cruiser_name": "Kreuzer konstruktora",
     "trader_constructor_cruiser_description": "Mocny kreuzer odpowiedzialny za budowę struktur i obronę planety w pobliżu.",
+    "trader_constructor_frigate_name": "Fregata konstruktora",
+    "trader_constructor_frigate_description": "Fregata, która nie tylko buduje, ale także broni.",
     "trader_civil_bunker.name": "Bunkier cywilny",
     "trader_civil_bunker.description": "Prowizoryczny bunkier obronny, który osłania ludność pobliskiej planety.",
     "shadow_unlock_build_constructor_research_subject_name": "Mobilizacja cywilna",

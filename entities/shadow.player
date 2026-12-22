@@ -453,7 +453,7 @@
         "trader_support_capital_ship",
         "trader_carrier_capital_ship",
         "trader_siege_capital_ship",
-        "trader_constructor_cruiser",
+        "trader_constructor_frigate",
         "trader_scout_frigate",
         "shadow_battle_cruiser",
         "pirate_king_capital_ship",
@@ -484,7 +484,7 @@
     }],
     "structure_builder":
     {
-        "ship": "trader_constructor_cruiser",
+        "ship": "trader_constructor_frigate",
         "special_operation_unit_kind": "structure_builder"
     },
     "structures": [

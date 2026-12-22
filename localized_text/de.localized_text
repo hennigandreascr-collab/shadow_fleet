@@ -31,5 +31,8 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Zirkum polare Bunker",
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "ZIRKUM POLARE BUNKER",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "In normalerweise ungenutzten Gebieten des Planeten werden gut getarten Bunker errichtet, die die Verteidigung des Planeten verbessern.",
+    "trader_constructor_frigate_name": "Konstruktor-Fregatte",
+    "trader_constructor_frigate_description": "Eine Fregatte, die nicht nur baut, sondern auch verteidigt.",
+
     "end": "Das Ende"
 }

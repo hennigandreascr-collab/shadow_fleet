@@ -1,3 +1,7 @@
+2.1.5
+trader_constructor_frigate - just money.
+
+
 2.1.4
 
 shadow_command_bunker.unit_item

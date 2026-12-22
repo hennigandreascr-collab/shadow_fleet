@@ -11,6 +11,8 @@
     "shadow_battle_cruiser_description": "เรือประจัญบาน KOL ที่ไม่มีความสามารถ ไม่ได้รับค่าประสบการณ์ ไม่มีการอัปเกรดเรือ และไม่ต้องใช้ทรัพยากรหายาก",
     "trader_constructor_cruiser_name": "เรือรบก่อสร้าง",
     "trader_constructor_cruiser_description": "เรือรบที่มีพลังและรับผิดชอบในการสร้างโครงสร้างและป้องกันดาวเคราะห์ใกล้เคียง",
+    "trader_constructor_frigate_name": "เรือฟริเกตก่อสร้าง",
+    "trader_constructor_frigate_description": "เรือฟริเกตที่ไม่เพียงสร้างสิ่งปลูกสร้าง แต่ยังป้องกันได้ด้วย",
     "trader_civil_bunker.name": "บังเกอร์พลเรือน",
     "trader_civil_bunker.description": "บังเกอร์ป้องกันชั่วคราวที่คุ้มครองประชากรของดาวเคราะห์ใกล้เคียง",
     "shadow_unlock_build_constructor_research_subject_name": "การระดมพลพลเรือน",

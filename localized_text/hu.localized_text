@@ -11,6 +11,8 @@
     "shadow_battle_cruiser_description": "KOL csatahajó képességek, tapasztalatszerzés és hajófejlesztések nélkül, egzotikus nyersanyagok igénye nélkül.",
     "trader_constructor_cruiser_name": "Konstruktorcirkáló",
     "trader_constructor_cruiser_description": "Nagy erejű cirkáló, amely építmények létrehozására és a közeli bolygó védelmére szolgál.",
+    "trader_constructor_frigate_name": "Konstruktor fregatt",
+    "trader_constructor_frigate_description": "Egy fregatt, amely nemcsak épít, hanem védekezik is.",
     "trader_civil_bunker.name": "Civil bunker",
     "trader_civil_bunker.description": "Ideiglenes védelmi bunker, amely megóvja a közeli bolygó lakosságát.",
     "shadow_unlock_build_constructor_research_subject_name": "Polgári mozgósítás",

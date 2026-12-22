@@ -11,6 +11,8 @@
     "shadow_battle_cruiser_description": "Una corazzata KOL senza abilità, guadagno di esperienza o potenziamenti della nave, che non richiede risorse esotiche.",
     "trader_constructor_cruiser_name": "Crociere costruttore",
     "trader_constructor_cruiser_description": "Una crociera potente responsabile della costruzione di strutture e della difesa del pianeta vicino.",
+    "trader_constructor_frigate_name": "Fregata costruttrice",
+    "trader_constructor_frigate_description": "Una fregata che non solo costruisce, ma difende anche.",
     "trader_civil_bunker.name": "Bunker civile",
     "trader_civil_bunker.description": "Un bunker difensivo improvvisato che protegge la popolazione del pianeta vicino.",
     "shadow_unlock_build_constructor_research_subject_name": "Mobilitazione civile",
