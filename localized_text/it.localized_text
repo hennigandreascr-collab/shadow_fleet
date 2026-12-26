@@ -34,5 +34,9 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BUNKER CIRCUMPOLARI",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Nelle zone normalmente inutilizzate del pianeta vengono costruiti bunker ben mimetizzati, migliorando le difese planetarie.",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "Evacuazione",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVACUAZIONE",
+    "shadow_planet_health_restore_rate_research_subject_description": "La popolazione del pianeta viene evacuata per aumentare le possibilità di sopravvivenza.",
+
     "end": "Fine"
 }

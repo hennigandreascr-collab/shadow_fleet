@@ -1,0 +1,40 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 0,
+    "field": "civilian_annexation",
+    "field_coord": [1, 11],
+    "is_repeatable": true,
+    "max_repeatable_level": 3,
+    "repeatable_level_cost_multiplier": 1.5,
+    "repeatable_level_time_multiplier": 1.5,
+    "research_time": 75.0,
+    "price":
+    {
+        "credits": 450.0,
+        "metal": 50.0,
+        "crystal": 75.0
+    },
+    "planet_modifiers": [
+    {
+        "modifier_type": "health_points_restore_rate",
+        "value_behavior": "scalar",
+        "value": 0.4
+    },
+    {
+        "modifier_type": "health_points_restore_rate",
+        "value_behavior": "scalar",
+        "value": 0.8
+    },
+    {
+        "modifier_type": "health_points_restore_rate",
+        "value_behavior": "scalar",
+        "value": 1.6
+    }
+    ],
+    "name": "trader_planet_health_restore_rate_research_subject_name",
+    "name_uppercase": "trader_planet_health_restore_rate_research_subject_name_uppercase",
+    "description": "trader_planet_health_restore_rate_research_subject_description",
+    "hud_icon": "trader_planet_health_restore_rate_research_subject_hud_icon",
+    "tooltip_picture": "trader_planet_health_restore_rate_research_subject_tooltip_picture"
+}

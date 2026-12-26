@@ -34,5 +34,9 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "극지 방어 벙커",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "행성에서 일반적으로 사용되지 않는 지역에 은폐가 뛰어난 벙커를 건설하여 행성 방어력을 향상시킵니다.",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "대피",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "대피",
+    "shadow_planet_health_restore_rate_research_subject_description": "행성의 생존 가능성을 높이기 위해 주민을 대피시킵니다.",
+
     "end": "끝"
 }

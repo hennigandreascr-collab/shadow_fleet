@@ -34,5 +34,9 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "环极地掩体",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "在行星通常未使用的区域建造隐蔽良好的掩体，以加强行星防御。",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "疏散",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "疏散",
+    "shadow_planet_health_restore_rate_research_subject_description": "为了提高生存几率，疏散行星上的居民。",
+
     "end": "结束"
 }

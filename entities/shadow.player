@@ -454,6 +454,7 @@
         "trader_carrier_capital_ship",
         "trader_siege_capital_ship",
         "trader_constructor_frigate",
+        "trader_constructor_cruiser",
         "trader_scout_frigate",
         "shadow_battle_cruiser",
         "pirate_king_capital_ship",
@@ -898,7 +899,7 @@
             "trader_commercial_district_credit_rate",
             "trader_corvette_speed",
             "trader_culture_insurgency",
-            "trader_counter_deployment",
+            "shadow_counter_deployment",
             "trader_culture_rate_0",
             "trader_culture_rate_1",
             "trader_find_npc_explore",
@@ -940,7 +941,7 @@
             "trader_pervasive_economy",
             "trader_planet_bombing_damage_0",
             "trader_planet_civilian_slots",
-            "trader_planet_health_restore_rate",
+            "shadow_planet_health_restore_rate",
             "trader_planet_track_upgrade_rate",
             "trader_quick_phase_jump",
             "trader_retrofit_bay_repair_rate_0",
@@ -1114,7 +1115,6 @@
             "dlc_trader_triple_fortresses",
             "trader_structure_hull",
             "trader_war_measures_act",
-            "trader_counter_deployment",
             "trader_unlock_home_guard_outpost_unit_item"
         ]
     },

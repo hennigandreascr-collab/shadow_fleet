@@ -29,10 +29,12 @@
     "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "PREPARACIÓN TOTAL",
     "shadow_upgrade_build_constructor_count_4_research_subject_name": "Preparación absoluta",
     "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "PREPARACIÓN ABSOLUTA",
-
     "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Búnkeres circumpolares",
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BÚNKERES CIRCUMPOLARES",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "En zonas normalmente no utilizadas del planeta se construyen búnkeres bien camuflados que mejoran las defensas planetarias.",
+    "shadow_planet_health_restore_rate_research_subject_name": "Evacuación",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVACUACIÓN",
+    "shadow_planet_health_restore_rate_research_subject_description": "Se evacúa a la población del planeta para aumentar las posibilidades de supervivencia.",
 
     "end": "El Fin"
 }

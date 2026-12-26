@@ -34,5 +34,9 @@
     "trader_constructor_frigate_name": "Konstruktor-Fregatte",
     "trader_constructor_frigate_description": "Eine Fregatte, die nicht nur baut, sondern auch verteidigt.",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "Evakuierung",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase" : "EVAKUIERUNG",
+    "shadow_planet_health_restore_rate_research_subject_description": "Die Bevölkerung des Planeten wird evakuiert, um die Überlebenschancen zu erhöhen.",
+
     "end": "Das Ende"
 }

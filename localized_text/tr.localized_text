@@ -34,5 +34,9 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "KUTUP ÇEVRESİ SIĞINAKLARI",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Gezegenin normalde kullanılmayan bölgelerinde iyi gizlenmiş sığınaklar inşa edilerek gezegenin savunması artırılır.",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "Tahliye",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "TAHLİYE",
+    "shadow_planet_health_restore_rate_research_subject_description": "Gezegenin nüfusu hayatta kalma şansını artırmak için tahliye edilir.",
+
     "end": "Das Ende"
 }

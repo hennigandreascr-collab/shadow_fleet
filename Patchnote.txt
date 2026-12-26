@@ -1,3 +1,45 @@
+Found errors for C:\Users\a_hen\AppData\Local\sins2\mods\shadow_fleet\entities\shadow_constructor_corvette.unit
+
+- index(0) : weapon shadow_constructor_corvette_frigate_medium_autocannon.weapon : yaw_arc <= yaw_firing_width (10 vs 10). weapon instances linked to weapons with yaw_speed must have a yaw_arc > the yaw_firing_width otherwise why do they speed to rotate?
+
+
+
+
+version=2.20.0 (333)
+log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_14352.txt
+
+Found errors for C:\Users\a_hen\AppData\Local\sins2\mods\shadow_fleet\entities\shadow_constructor_corvette.unit
+
+- index(0) : weapon shadow_constructor_corvette_frigate_medium_autocannon.weapon : yaw_arc <= yaw_firing_width (10 vs 10). weapon instances linked to weapons with yaw_speed must have a yaw_arc > the yaw_firing_width otherwise why do they speed to rotate?
+- index(0) : weapon shadow_constructor_corvette_frigate_medium_autocannon.weapon : Missing effect_alias_definition.
+   effect_aliases =
+      trader_skirmisher_corvette_frigate_light_autocannon_weapon_muzzle
+      trader_skirmisher_corvette_frigate_light_autocannon_weapon_projectile_travel
+      trader_skirmisher_corvette_frigate_light_autocannon_weapon_hit_hull
+      trader_skirmisher_corvette_frigate_light_autocannon_weapon_hit_shield
+   referenced_by  = shadow_constructor_corvette_frigate_medium_autocannon
+   expected_in    = shadow_constructor_corvette[0].effects.effect_alias_bindings
+
+
+
+
+
+version=2.20.0 (333)
+log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_14352.txt
+
+
+
+version=2.20.0 (333)
+log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_14352.txt
+In trader_skirmisher_corvette_frigate_medium_autocannon.weapon
+-- > shadow_constructor_corvette_frigate_medium_autocannon
+
+trader_skirmisher_corvette_frigate_light_autocannon
+--> shadow_constructor_corvette_frigate_light_autocannon
+
+version=2.20.0 (333)
+log=C:\Users\a_hen\AppData\Local\sins2\logs\sins2_log_14352.txt
+
 2.1.5
 trader_constructor_frigate - just money.
 

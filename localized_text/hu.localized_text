@@ -34,5 +34,9 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "CIRCUMPOLÁRIS BUNKEREK",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "A bolygó általában kihasználatlan területein jól rejtett bunkereket építenek, amelyek javítják a bolygó védelmét.",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "Evakuálás",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVAKUÁLÁS",
+    "shadow_planet_health_restore_rate_research_subject_description": "A bolygó lakosságát evakuálják, hogy növeljék a túlélési esélyeket.",
+
     "end": "Vége"
 }

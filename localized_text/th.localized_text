@@ -34,5 +34,9 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "บังเกอร์รอบขั้วโลก",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "ในพื้นที่ที่ดาวเคราะห์ไม่เคยใช้งาน จะมีการสร้างบังเกอร์ที่พรางตัวไว้อย่างดีเพื่อเพิ่มการป้องกันของดาวเคราะห์",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "การอพยพ",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "การอพยพ",
+    "shadow_planet_health_restore_rate_research_subject_description": "ประชากรบนดาวเคราะห์ถูกอพยพเพื่อเพิ่มโอกาสรอดชีวิต",
+
     "end": "สิ้นสุด"
 }

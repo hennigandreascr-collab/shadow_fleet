@@ -34,5 +34,9 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BUNKERS CIRCUMPOLARES",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Em áreas normalmente não utilizadas do planeta são construídos bunkers bem camuflados, aprimorando as defesas planetárias.",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "Evacuação",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVACUAÇÃO",
+    "shadow_planet_health_restore_rate_research_subject_description": "A população do planeta é evacuada para aumentar as chances de sobrevivência.",
+
     "end": "Fim"
 }

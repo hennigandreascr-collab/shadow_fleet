@@ -34,5 +34,9 @@
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "BUNKER SIRKUMPOLAR",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "Di area planet yang biasanya tidak digunakan dibangun bunker yang disamarkan dengan baik untuk meningkatkan pertahanan planet.",
 
+    "shadow_planet_health_restore_rate_research_subject_name": "Evakuasi",
+    "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVAKUASI",
+    "shadow_planet_health_restore_rate_research_subject_description": "Penduduk planet dievakuasi untuk meningkatkan peluang bertahan hidup.",
+
     "end": "Selesai"
 }

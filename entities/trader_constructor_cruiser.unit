@@ -259,7 +259,7 @@
             "crystal": 50.0
         },
         "prerequisites": [
-            ["shadow_unlock_build_constructor"]
+            ["trader_unlock_carrier_cruiser"]
         ],
         "build_kind": "cruiser",
         "build_group_id": "cruiser"
