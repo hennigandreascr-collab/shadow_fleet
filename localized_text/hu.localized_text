@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVAKUÁLÁS",
     "shadow_planet_health_restore_rate_research_subject_description": "A bolygó lakosságát evakuálják, hogy növeljék a túlélési esélyeket.",
 
+    "shadow_extreme_deployment_research_subject_name": "szélsőséges bevetés",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "SZÉLSŐSÉGES BEVETÉS",
+    "shadow_extreme_deployment_research_subject_description": "Gyorsabb hajóépítés minden eszközzel.",
     "end": "Vége"
 }

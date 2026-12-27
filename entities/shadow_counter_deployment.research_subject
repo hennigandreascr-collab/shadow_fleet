@@ -32,9 +32,9 @@
         "value": -0.75
     }
     ],
-    "name": "trader_counter_deployment_research_subject_name",
-    "name_uppercase": "trader_counter_deployment_research_subject_name_uppercase",
-    "description": "trader_counter_deployment_research_subject_description",
+    "name": "shadow_extreme_deployment_research_subject_name",
+    "name_uppercase": "shadow_extreme_deployment_research_subject_name_uppercase",
+    "description": "shadow_extreme_deployment_research_subject_description",
     "hud_icon": "trader_counter_deployment_research_subject_hud_icon",
     "tooltip_picture": "trader_counter_deployment_research_subject_tooltip_picture",
     "extra_text_filter_strings": [

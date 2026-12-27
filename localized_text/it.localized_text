@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVACUAZIONE",
     "shadow_planet_health_restore_rate_research_subject_description": "La popolazione del pianeta viene evacuata per aumentare le possibilità di sopravvivenza.",
 
+    "shadow_extreme_deployment_research_subject_name": "dispiegamento estremo",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "DISPIEGAMENTO ESTREMO",
+    "shadow_extreme_deployment_research_subject_description": "Costruzione navale più veloce con ogni mezzo.",
     "end": "Fine"
 }

@@ -36,5 +36,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVACUACIÓN",
     "shadow_planet_health_restore_rate_research_subject_description": "Se evacúa a la población del planeta para aumentar las posibilidades de supervivencia.",
 
+    "shadow_extreme_deployment_research_subject_name": "despliegue extremo",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "DESPLIEGUE EXTREMO",
+    "shadow_extreme_deployment_research_subject_description": "Construcción naval más rápida por todos los medios.",
     "end": "El Fin"
 }

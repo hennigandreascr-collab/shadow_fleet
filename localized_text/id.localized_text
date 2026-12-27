@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVAKUASI",
     "shadow_planet_health_restore_rate_research_subject_description": "Penduduk planet dievakuasi untuk meningkatkan peluang bertahan hidup.",
 
+    "shadow_extreme_deployment_research_subject_name": "penempatan ekstrim",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "PENEMPATAN EKSTRIM",
+    "shadow_extreme_deployment_research_subject_description": "Pembangunan kapal lebih cepat dengan segala cara.",
     "end": "Selesai"
 }

@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EWAKUACJA",
     "shadow_planet_health_restore_rate_research_subject_description": "Ludność planety zostaje ewakuowana, aby zwiększyć szanse na przetrwanie.",
 
+    "shadow_extreme_deployment_research_subject_name": "ekstremalne rozmieszczenie",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "EKSTREMALNE ROZMIESZCZENIE",
+    "shadow_extreme_deployment_research_subject_description": "Szybsza budowa statków wszelkimi sposobami.",
     "end": "Koniec"
 }

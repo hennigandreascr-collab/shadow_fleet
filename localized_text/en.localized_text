@@ -36,5 +36,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "EVACUATION",
     "shadow_planet_health_restore_rate_research_subject_description": "The planet's population is evacuated to increase the chances of survival.",
 
-   "end": "The End"
+    "shadow_extreme_deployment_research_subject_name": "extreme deployment",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "EXTREME DEPLOYMENT",
+    "shadow_extreme_deployment_research_subject_description": "Faster ship building by all means.",
+  "end": "The End"
 }

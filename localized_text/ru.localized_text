@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "ЭВАКУАЦИЯ",
     "shadow_planet_health_restore_rate_research_subject_description": "Население планеты эвакуируется для повышения шансов на выживание.",
 
+    "shadow_extreme_deployment_research_subject_name": "экстремальное развёртывание",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "ЭКСТРЕМАЛЬНОЕ РАЗВЁРТЫВАНИЕ",
+    "shadow_extreme_deployment_research_subject_description": "Ускоренная постройка кораблей всеми возможными средствами.",
     "end": "Конец"
 }

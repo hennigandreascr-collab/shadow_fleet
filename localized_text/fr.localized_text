@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "ÉVACUATION",
     "shadow_planet_health_restore_rate_research_subject_description": "La population de la planète est évacuée pour augmenter les chances de survie.",
 
+    "shadow_extreme_deployment_research_subject_name": "déploiement extrême",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "DÉPLOIEMENT EXTRÊME",
+    "shadow_extreme_deployment_research_subject_description": "Construction navale plus rapide par tous les moyens.",
     "end": "La Fin"
 }

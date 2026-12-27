@@ -27,16 +27,17 @@
     "shadow_upgrade_build_constructor_count_3_research_subject_name_uppercase": "TOTALE BEREITSCHAFT",
     "shadow_upgrade_build_constructor_count_4_research_subject_name": "absolute Bereitschaft",
     "shadow_upgrade_build_constructor_count_4_research_subject_name_uppercase": "ABSOLUTE BEREITSCHAFT",
-
     "shadow_upgrade_command_bunker_unit_item_research_subject_name": "Zirkum polare Bunker",
     "shadow_upgrade_command_bunker_unit_item_research_subject_name_uppercase": "ZIRKUM POLARE BUNKER",
     "shadow_upgrade_command_bunker_unit_item_research_subject_description": "In normalerweise ungenutzten Gebieten des Planeten werden gut getarten Bunker errichtet, die die Verteidigung des Planeten verbessern.",
     "trader_constructor_frigate_name": "Konstruktor-Fregatte",
     "trader_constructor_frigate_description": "Eine Fregatte, die nicht nur baut, sondern auch verteidigt.",
-
     "shadow_planet_health_restore_rate_research_subject_name": "Evakuierung",
     "shadow_planet_health_restore_rate_research_subject_name_uppercase" : "EVAKUIERUNG",
     "shadow_planet_health_restore_rate_research_subject_description": "Die Bevölkerung des Planeten wird evakuiert, um die Überlebenschancen zu erhöhen.",
 
+    "shadow_extreme_deployment_research_subject_name": "Gewaltbau",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "GEWALTBAU",
+    "shadow_extreme_deployment_research_subject_description": "Schnellerer Schiffbau mit allen Mitteln.",
     "end": "Das Ende"
 }

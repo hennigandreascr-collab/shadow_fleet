@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "避難",
     "shadow_planet_health_restore_rate_research_subject_description": "生存可能性を高めるため、惑星の住民を避難させます。",
 
+    "shadow_extreme_deployment_research_subject_name": "極限展開",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "極限展開",
+    "shadow_extreme_deployment_research_subject_description": "あらゆる手段で艦船建造を高速化します。",
     "end": "終了"
 }

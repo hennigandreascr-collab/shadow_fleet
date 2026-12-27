@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "疏散",
     "shadow_planet_health_restore_rate_research_subject_description": "为了提高生存几率，疏散行星上的居民。",
 
+    "shadow_extreme_deployment_research_subject_name": "极限部署",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "极限部署",
+    "shadow_extreme_deployment_research_subject_description": "用一切手段加快舰船建造。",
     "end": "结束"
 }

@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "การอพยพ",
     "shadow_planet_health_restore_rate_research_subject_description": "ประชากรบนดาวเคราะห์ถูกอพยพเพื่อเพิ่มโอกาสรอดชีวิต",
 
+    "shadow_extreme_deployment_research_subject_name": "การส่งกำลังขั้นสุดขีด",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "การส่งกำลังขั้นสุดขีด",
+    "shadow_extreme_deployment_research_subject_description": "สร้างยานเร็วขึ้นด้วยทุกวิธี",
     "end": "สิ้นสุด"
 }

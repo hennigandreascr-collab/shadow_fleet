@@ -38,5 +38,8 @@
     "shadow_planet_health_restore_rate_research_subject_name_uppercase": "대피",
     "shadow_planet_health_restore_rate_research_subject_description": "행성의 생존 가능성을 높이기 위해 주민을 대피시킵니다.",
 
+    "shadow_extreme_deployment_research_subject_name": "극한 전개",
+    "shadow_extreme_deployment_research_subject_name_uppercase": "극한 전개",
+    "shadow_extreme_deployment_research_subject_description": "모든 수단을 동원하여 함선 건조 속도를 높입니다.",
     "end": "끝"
 }
